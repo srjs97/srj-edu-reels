@@ -1818,6 +1818,319 @@ def V_towers(fr, v, tl, kind, ent):
 VIS.update({"wires": V_wires, "wave": V_wave, "home": V_home, "transformer": V_transformer, "towers": V_towers})
 
 
+# ---------------- circular motion diagrams (centripetal / centrifugal) ----------------
+IN_C = (240, 70, 80)       # centripetal = red, real inward net force
+OUT_C = (60, 150, 255)     # centrifugal = blue, apparent outward force
+VEL_C = (30, 190, 120)     # velocity = green
+ROAD = (78, 78, 96)
+CAR_C = (255, 150, 30)
+
+
+def _car_img(L=150, Wd=82):
+    k = ("car", L, Wd)
+    if k not in _ic:
+        im = Image.new("RGBA", (L + 20, Wd + 30), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        for wx in (0.22, 0.74):
+            for wy in (8, Wd + 6):
+                d.rounded_rectangle((10 + L * wx - 18, wy - 4, 10 + L * wx + 18, wy + 12), 5, fill=(25, 25, 30, 255))
+        d.rounded_rectangle((10, 15, 10 + L, 15 + Wd), 26, fill=CAR_C + (255,), outline=WHITE + (255,), width=4)
+        d.rounded_rectangle((10 + L * 0.56, 24, 10 + L * 0.76, 6 + Wd), 10, fill=(40, 50, 75, 255))   # windscreen
+        d.rounded_rectangle((10 + L * 0.12, 26, 10 + L * 0.26, 4 + Wd), 8, fill=(40, 50, 75, 255))    # rear glass
+        d.ellipse((10 + L - 16, 22, 10 + L - 4, 34), fill=(255, 250, 200, 255))
+        d.ellipse((10 + L - 16, Wd - 4, 10 + L - 4, Wd + 8), fill=(255, 250, 200, 255))
+        _ic[k] = im
+    return _ic[k]
+
+
+def _dash_arrow(d, x0, y0, x1, y1, c, w=12, head=34, on=26, off=16):
+    ang = math.atan2(y1 - y0, x1 - x0)
+    L = math.hypot(x1 - x0, y1 - y0) - head * 0.8
+    s = 0.0
+    while s < L:
+        e = min(s + on, L)
+        d.line((x0 + s * math.cos(ang), y0 + s * math.sin(ang), x0 + e * math.cos(ang), y0 + e * math.sin(ang)), fill=c, width=w)
+        s += on + off
+    _arrow(d, x1 - (head * 0.9) * math.cos(ang), y1 - (head * 0.9) * math.sin(ang), x1, y1, c, w, head)
+
+
+def _ring(d, cx, cy, R, rw, dash_off=0.0, alpha=255, centre=True):
+    d.ellipse((cx - R - rw / 2, cy - R - rw / 2, cx + R + rw / 2, cy + R + rw / 2), outline=ROAD + (alpha,), width=int(rw))
+    n = max(12, int(2 * math.pi * R / 60))
+    for k in range(n):
+        a0 = dash_off + k * 2 * math.pi / n
+        a1 = a0 + math.pi / n * 0.9
+        d.line((cx + R * math.cos(a0), cy + R * math.sin(a0), cx + R * math.cos(a1), cy + R * math.sin(a1)), fill=(255, 255, 255, int(alpha * 0.8)), width=5)
+    if centre:
+        d.ellipse((cx - 12, cy - 12, cx + 12, cy + 12), fill=WHITE + (alpha,), outline=DARK_INK + (alpha,), width=4)
+
+
+def _crossed(d, x0, y0, x1, y1, a):
+    mx, my = (x0 + x1) / 2, (y0 + y1) / 2
+    r = 38
+    d.line((mx - r, my - r, mx + r, my + r), fill=IN_C + (int(255 * a),), width=14)
+    d.line((mx - r, my + r, mx + r, my - r), fill=IN_C + (int(255 * a),), width=14)
+
+
+def _circle_scene(fr, tl, ent, cx, cy, R, rw, v, scale_car=1.0, alpha=1.0):
+    """top-down circular road with a car going round (clockwise on screen). v: arrows list, frame, speed, cross."""
+    rot = v.get("frame") == "rotating"
+    sp = v.get("speed", 0.16)
+    th = v.get("th0", -math.pi / 2) + (0 if rot else 2 * math.pi * sp * (tl + ent))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    A = int(255 * alpha)
+    _ring(d, cx, cy, R, rw, dash_off=(-2 * math.pi * sp * (tl + ent) if rot else 0.0), alpha=A)
+    if rot:   # landscape marks sweep past: show the car's own frame
+        for k in range(10):
+            a = -2 * math.pi * sp * (tl + ent) + k * 2 * math.pi / 10
+            rr = R + rw * 0.95
+            d.ellipse((cx + rr * math.cos(a) - 9, cy + rr * math.sin(a) - 9, cx + rr * math.cos(a) + 9, cy + rr * math.sin(a) + 9), fill=(60, 170, 90, A))
+    px, py = cx + R * math.cos(th), cy + R * math.sin(th)
+    ux, uy = -math.cos(th), -math.sin(th)          # inward unit
+    tx, ty = -math.sin(th), math.cos(th)           # velocity unit (clockwise on screen)
+    arrows = v.get("arrows", [])
+    ats = v.get("arrowAt", {})
+    gap = 52 * scale_car
+    for name in arrows:
+        a = ease_out((tl + ent - ats.get(name, 0.3)) / 0.35) * alpha
+        if a <= 0.02:
+            continue
+        L = v.get("len", 0.62 * R) * a
+        if name == "in":
+            _arrow(d, px + ux * gap, py + uy * gap, px + ux * (gap + L), py + uy * (gap + L), IN_C + (int(255 * min(1, a * 1.2)),), int(16 * scale_car), int(42 * scale_car))
+        elif name == "out":
+            x0, y0 = px - ux * gap, py - uy * gap
+            x1, y1 = px - ux * (gap + L * 0.85), py - uy * (gap + L * 0.85)
+            _dash_arrow(d, x0, y0, x1, y1, OUT_C + (int(255 * min(1, a * 1.2)),), int(14 * scale_car), int(40 * scale_car), int(24 * scale_car), int(14 * scale_car))
+            if v.get("cross"):
+                _crossed(d, x0, y0, x1, y1, ease_out((tl + ent - v.get("crossAt", 1.2)) / 0.3))
+        elif name == "vel":
+            _arrow(d, px + tx * gap, py + ty * gap, px + tx * (gap + L * 0.9), py + ty * (gap + L * 0.9), VEL_C + (int(255 * min(1, a * 1.2)),), int(14 * scale_car), int(40 * scale_car))
+    fr.alpha_composite(lay)
+    car = _car_img()
+    paste(fr, car, px, py, scale_car, alpha, rot=-math.degrees(math.atan2(ty, tx)))
+    return px, py
+
+
+def _legend(fr, v, tl, ent, y=1215):
+    items = v.get("legend", [])
+    if not items:
+        return
+    imgs = [pill(t, col(c, ORANGE), size=v.get("legendSize", 36), padx=20) for t, c, _ in items]
+    if len(items) == 2 and imgs[0].width + imgs[1].width < 1000:
+        xs = [W / 2 - (imgs[1].width + 20) / 2 - 10, W / 2 + (imgs[0].width + 20) / 2 + 10]
+        tot = imgs[0].width + imgs[1].width
+        x0 = W / 2 - tot / 2
+        xs = [x0 + imgs[0].width / 2, x0 + imgs[0].width + imgs[1].width / 2]
+        ys = [y, y]
+    else:
+        xs = [W / 2] * len(items)
+        ys = [y + 78 * k for k in range(len(items))]
+    for k, (t, c, at) in enumerate(items):
+        paste(fr, imgs[k], xs[k], ys[k], back((tl + ent - at) / 0.4))
+
+
+def V_circle(fr, v, tl, kind, ent):
+    cx, cy, R = W / 2, v.get("y", 760), v.get("R", 260)
+    e = ease_out((tl + ent) / 0.4)
+    _circle_scene(fr, tl, ent, cx, cy, R, 104, v, alpha=e)
+    if v.get("centreLabel"):
+        paste(fr, pill(v["centreLabel"], DARK_INK if kind == "light" else (60, 50, 120), size=32, padx=18), cx, cy + 56, back((tl + ent - 0.4) / 0.4))
+    if v.get("eye"):
+        paste(fr, icon(v["eye"], 120), W - 120, cy + R + 40, back((tl + ent - 0.5) / 0.4))
+    _legend(fr, v, tl, ent)
+
+
+def _road_path():
+    pts = []
+    for k in range(21):
+        pts.append((300, 1150 - 350 * k / 20))
+    for k in range(1, 31):
+        a = math.pi + (math.pi / 2) * k / 30
+        pts.append((600 + 300 * math.cos(a), 800 + 300 * math.sin(a)))
+    for k in range(1, 11):
+        pts.append((600 + 330 * k / 10, 500))
+    return pts
+
+
+ROADP = _road_path()
+
+
+def _tangent(pts, p):
+    _, a = _polyline_upto(pts, max(0, p - 0.01))
+    _, b = _polyline_upto(pts, min(1, p + 0.01))
+    L = math.hypot(b[0] - a[0], b[1] - a[1]) or 1
+    return (b[0] - a[0]) / L, (b[1] - a[1]) / L
+
+
+def V_turn(fr, v, tl, kind, ent):
+    """top-down road: straight then a curve. The car's velocity arrow turns; on the curve a red arrow points to the curve centre.
+    v['ghost']: a faint ball keeps going straight from the curve entry (inertia)."""
+    T0, T1 = v.get("drive", [0.3, 3.8])
+    p = 0.08 + 0.84 * clamp((tl + ent - T0) / T1)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    d.line(ROADP, fill=ROAD + (255,), width=120, joint="curve")
+    for k in range(0, len(ROADP) - 1, 2):
+        d.line((ROADP[k], ROADP[k + 1]), fill=(255, 255, 255, 200), width=5)
+    _, tip = _polyline_upto(ROADP, p)
+    tx, ty = _tangent(ROADP, p)
+    PE, PX = 350 / 1151, 821 / 1151     # curve entry / exit as path fractions
+    on_curve = PE < p < PX
+    if v.get("ghost"):
+        # dashed straight-ahead line from the curve entry and a ghost ball that keeps going straight
+        for yy in range(800, 440, -40):
+            d.line((300, yy, 300, yy - 22), fill=(255, 255, 255, 150), width=6)
+        if p > PE:
+            gy = max(450, 800 - (p - PE) * 1151)
+            d.ellipse((300 - 30, gy - 30, 300 + 30, gy + 30), fill=(255, 210, 120, 170), outline=(255, 255, 255, 200), width=4)
+    if v.get("force") and on_curve:
+        a = ease_out((p - PE) / 0.08)
+        cx, cy = 600, 800
+        L = math.hypot(cx - tip[0], cy - tip[1])
+        ux, uy = (cx - tip[0]) / L, (cy - tip[1]) / L
+        _arrow(d, tip[0] + ux * 50, tip[1] + uy * 50, tip[0] + ux * (50 + 170 * a), tip[1] + uy * (50 + 170 * a), IN_C + (255,), 16, 42)
+    fr.alpha_composite(lay)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    _arrow(d, tip[0] + tx * 60, tip[1] + ty * 60, tip[0] + tx * 230, tip[1] + ty * 230, VEL_C + (255,), 14, 40)
+    fr.alpha_composite(lay)
+    paste(fr, _car_img(), tip[0], tip[1], 1, 1, rot=-math.degrees(math.atan2(ty, tx)))
+    _legend(fr, v, tl, ent)
+
+
+def _person(d, px, py, lean, shirt, s=1.0):
+    """passenger seen from behind, pivot at hips (px,py), lean in degrees (+ = to the right)."""
+    a = math.radians(lean)
+    def R(x, y):  # rotate (x, y) about pivot; y up = negative
+        return (px + x * math.cos(a) - y * math.sin(a), py + x * math.sin(a) + y * math.cos(a))
+    torso = [R(-95 * s, 0), R(95 * s, 0), R(100 * s, -170 * s), R(70 * s, -215 * s), R(-70 * s, -215 * s), R(-100 * s, -170 * s)]
+    d.polygon(torso, fill=shirt + (255,))
+    hx, hy = R(0, -290 * s)
+    d.ellipse((hx - 62 * s, hy - 70 * s, hx + 62 * s, hy + 70 * s), fill=(70, 45, 35, 255))      # hair (back of head)
+    d.line([R(-80 * s, -200 * s), R(85 * s, -10 * s)], fill=(30, 30, 40, 255), width=int(16 * s))   # seat belt
+    return R(0, -150 * s)
+
+
+def V_seat(fr, v, tl, kind, ent):
+    """rear view of a car turning left; the passenger leans outward (right). v: arrow (out), label, q."""
+    cx, cy = W / 2, v.get("y", 850)
+    turn = ease_out((tl + ent - v.get("turnAt", 0.4)) / 1.0)
+    sway = turn * (1 + 0.06 * math.sin(tl * 3))
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    # road
+    d.polygon([(cx - 520, cy + 420), (cx + 520, cy + 420), (cx + 140, cy - 60), (cx - 140, cy - 60)], fill=ROAD + (255,))
+    for k in range(5):
+        y0 = cy - 40 + k * 95 + (tl * 120) % 95
+        w0 = 6 + k * 3
+        d.polygon([(cx - w0, y0), (cx + w0, y0), (cx + w0 * 1.3, y0 + 45), (cx - w0 * 1.3, y0 + 45)], fill=(255, 255, 255, 220))
+    fr.alpha_composite(lay)
+    car = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(car)
+    bx0, bx1, by0, by1 = cx - 380, cx + 380, cy - 330, cy + 330
+    d.rounded_rectangle((bx0 + 40, by1 - 30, bx0 + 170, by1 + 60), 20, fill=(25, 25, 30, 255))
+    d.rounded_rectangle((bx1 - 170, by1 - 30, bx1 - 40, by1 + 60), 20, fill=(25, 25, 30, 255))
+    d.rounded_rectangle((bx0, by0 + 120, bx1, by1), 70, fill=(225, 228, 238, 255), outline=(255, 255, 255, 255), width=6)
+    d.rounded_rectangle((bx0 + 60, by0, bx1 - 60, by0 + 330), 60, fill=(225, 228, 238, 255))
+    d.rounded_rectangle((bx0 + 95, by0 + 35, bx1 - 95, by0 + 330), 40, fill=(52, 64, 92, 255))           # rear window
+    # passenger inside the window
+    win = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    wd = ImageDraw.Draw(win)
+    lean = v.get("lean", 16) * sway
+    chest = _person(wd, cx, by0 + 440, lean, CAR_C if kind == "dark" else (255, 120, 60), 1.0)
+    mask = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((bx0 + 95, by0 + 35, bx1 - 95, by0 + 330), 40, fill=255)
+    car.paste(win, (0, 0), Image.composite(win, Image.new("RGBA", (W, H)), mask).getchannel("A"))
+    d = ImageDraw.Draw(car)
+    d.rounded_rectangle((bx0 + 30, by0 + 400, bx0 + 150, by0 + 460), 18, fill=(230, 50, 60, 255))
+    d.rounded_rectangle((bx1 - 150, by0 + 400, bx1 - 30, by0 + 460), 18, fill=(230, 50, 60, 255))
+    d.rounded_rectangle((cx - 110, by0 + 470, cx + 110, by0 + 530), 10, fill=(250, 250, 250, 255), outline=(150, 150, 160, 255), width=3)
+    car = car.rotate(-3 * sway, resample=Image.BICUBIC, center=(cx, by1))
+    fr.alpha_composite(car)
+    # turn sign
+    paste(fr, pill(v.get("turnLabel", "CAR TURNS LEFT ←"), (60, 50, 120) if kind == "dark" else DARK_INK, size=40), cx - 200, cy - 420, back((tl + ent - 0.2) / 0.4))
+    if v.get("arrow"):
+        a = ease_out((tl + ent - v.get("arrowAt", 1.0)) / 0.4)
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        x0 = cx + 180
+        if a > 0.02:
+            if v["arrow"] == "dash":
+                _dash_arrow(d, x0, cy - 120, x0 + 330 * a, cy - 120, OUT_C + (255,), 16, 46)
+            else:
+                _arrow(d, x0, cy - 120, x0 + 330 * a, cy - 120, OUT_C + (255,), 18, 48)
+        fr.alpha_composite(lay)
+    if v.get("label"):
+        paste(fr, pill(v["label"], col(v.get("labelCol"), OUT_C), size=46), cx + 170, cy - 230, back((tl + ent - v.get("labelAt", 1.3)) / 0.4) * (1 + 0.04 * abs(math.sin(tl * 4))))
+    _legend(fr, v, tl, ent)
+
+
+def V_tire(fr, v, tl, kind, ent):
+    """rear view of a tyre gripping the road on a left turn: friction from the road pushes the tyre towards the curve centre."""
+    cx, cy = W / 2 + 60, v.get("y", 740)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    ry = cy + 250
+    d.rectangle((0, ry, W, ry + 170), fill=ROAD + (255,))
+    rs = np.random.default_rng(3)
+    for _ in range(160):
+        x, y = rs.random() * W, ry + 8 + rs.random() * 155
+        d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(110, 110, 130, 255))
+    # car body corner
+    d.rounded_rectangle((cx - 460, cy - 330, cx + 330, cy - 40), 60, fill=(225, 228, 238, 255), outline=(255, 255, 255, 255), width=6)
+    d.pieslice((cx - 175, cy - 210, cx + 175, cy + 140), 180, 360, fill=(20, 20, 26, 255))          # wheel arch
+    d.rounded_rectangle((cx - 420, cy - 300, cx - 220, cy - 220), 20, fill=(230, 50, 60, 255))         # tail light
+    # tyre (squashed a bit at the contact patch)
+    tw, th = 230, 420
+    d.rounded_rectangle((cx - tw / 2, cy - th / 2 + 40, cx + tw / 2, ry + 6), 50, fill=(28, 28, 34, 255))
+    for k in range(9):
+        yy = cy - th / 2 + 80 + k * 44 + (tl * 90) % 44
+        if yy < ry - 10:
+            d.line((cx - tw / 2 + 25, yy, cx + tw / 2 - 25, yy + 18), fill=(70, 70, 80, 255), width=10)
+    d.rounded_rectangle((cx - tw / 2 - 12, ry - 14, cx + tw / 2 + 12, ry + 10), 10, fill=(28, 28, 34, 255))
+    # grip marks
+    for k in range(4):
+        x = cx - tw / 2 - 30 - k * 46 - (tl * 160) % 46
+        d.line((x, ry + 22, x - 30, ry + 22), fill=(200, 200, 210, 160), width=5)
+    fr.alpha_composite(lay)
+    a = ease_out((tl + ent - v.get("arrowAt", 0.8)) / 0.4)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    if a > 0.02:
+        _arrow(d, cx - tw / 2 - 10, ry - 2, cx - tw / 2 - 10 - 360 * a, ry - 2, IN_C + (255,), 20, 52)
+    fr.alpha_composite(lay)
+    paste(fr, pill(v.get("label", "FRICTION"), IN_C, size=52), cx - 330, ry - 110, back((tl + ent - v.get("arrowAt", 0.8) - 0.3) / 0.4))
+    paste(fr, pill(v.get("sub", "← TOWARDS THE CURVE'S CENTRE"), (60, 50, 120) if kind == "dark" else DARK_INK, size=36), W / 2, ry + 205,
+          back((tl + ent - v.get("arrowAt", 0.8) - 0.7) / 0.4))
+
+
+def V_frames(fr, v, tl, kind, ent):
+    """two cards: OUTSIDE VIEW (car goes round, red inward force) and INSIDE VIEW (rotating frame, blue outward apparent force)."""
+    hi = v.get("hi")
+    cy = v.get("y", 830)
+    for i in range(2):
+        x = W * (0.27 if i == 0 else 0.73)
+        e = back((tl + ent - 0.2 * i) / 0.45)
+        dim = 0.4 if (hi is not None and hi != i) else 1.0
+        sc = e * (1 + (0.03 * math.sin(tl * 4) if hi == i else 0))
+        paste(fr, card(470, 660), x, cy, sc, dim)
+        c = IN_C if i == 0 else OUT_C
+        paste(fr, pill(["OUTSIDE VIEW", "INSIDE VIEW"][i], c, size=38, padx=22), x, cy - 330, sc, dim)
+        if e > 0.5:
+            vv = {"arrows": ["in"] if i == 0 else ["out"], "arrowAt": {"in": 0.4, "out": 0.4}, "speed": 0.18, "len": 95}
+            if i == 1:
+                vv["frame"] = "rotating"
+            _circle_scene(fr, tl, ent, x, cy - 50, 135, 58, vv, scale_car=0.6, alpha=dim)
+        paste(fr, icon("👀" if i == 0 else "🧍", 90), x, cy + 175, sc, dim)
+        paste(fr, txt(["REAL NET FORCE", "APPARENT FORCE"][i], 40, c, maxw=420), x, cy + 268, sc, dim)
+    _legend(fr, v, tl, ent)
+
+
+VIS.update({"circle": V_circle, "turn": V_turn, "seat": V_seat, "tire": V_tire, "frames": V_frames})
+
+
 # ---------------- confetti ----------------
 _cr = np.random.default_rng(9)
 CONF = [(255, 90, 90), (255, 190, 40), (60, 170, 255), (80, 200, 120), (190, 110, 255)]

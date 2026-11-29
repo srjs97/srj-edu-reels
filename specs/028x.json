@@ -1,0 +1,587 @@
+{
+ "style": "explainer",
+ "topicNo": 28,
+ "thingA": "CENTRIPETAL",
+ "thingB": "CENTRIFUGAL",
+ "colA": [
+  240,
+  70,
+  80
+ ],
+ "colB": [
+  60,
+  150,
+  255
+ ],
+ "voice": "voice/028.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "CENTRIPETAL vs CENTRIFUGAL",
+   "visual": {
+    "type": "seat",
+    "arrow": "solid",
+    "arrowAt": 0.0,
+    "turnAt": 0.0,
+    "label": "PUSHED OUT?",
+    "labelAt": 0.0,
+    "labelCol": [
+     60,
+     150,
+     255
+    ]
+   },
+   "captions": [
+    "ഒരു വാഹനം വളയുമ്പോൾ നമ്മൾ **പുറത്തേക്ക് തള്ളപ്പെടുന്നതുപോലെ** തോന്നും...",
+    "പക്ഷേ യഥാർത്ഥത്തിൽ നമ്മളെ പുറത്തേക്ക് തള്ളുന്ന ഒരു **ബലം** അവിടെ ഉണ്ടോ?"
+   ],
+   "capAt": [
+    0,
+    3.7
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 8.0
+  },
+  {
+   "bg": "light",
+   "head": "TWO FORCES?",
+   "visual": {
+    "type": "circle",
+    "arrows": [
+     "in",
+     "out"
+    ],
+    "arrowAt": {
+     "in": 0.5,
+     "out": 1.6
+    },
+    "legend": [
+     [
+      "CENTRIPETAL → IN",
+      [
+       240,
+       70,
+       80
+      ],
+      0.7
+     ],
+     [
+      "CENTRIFUGAL → OUT",
+      [
+       60,
+       150,
+       255
+      ],
+      1.8
+     ]
+    ]
+   },
+   "captions": [
+    "ഇതാണ് **സെൻട്രിപീറ്റൽ ഫോഴ്സും** **സെൻട്രിഫ്യൂഗൽ ഫോഴ്സും** തമ്മിലുള്ള വ്യത്യാസം."
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.5,
+     0.4
+    ],
+    [
+     "pop",
+     1.6,
+     0.4
+    ]
+   ],
+   "dur": 5.3
+  },
+  {
+   "bg": "dark",
+   "head": "TURNING NEEDS A FORCE",
+   "visual": {
+    "type": "turn",
+    "force": true,
+    "drive": [
+     0.2,
+     4.6
+    ],
+    "legend": [
+     [
+      "DIRECTION CHANGES",
+      [
+       30,
+       190,
+       120
+      ],
+      1.6
+     ],
+     [
+      "FORCE NEEDED",
+      [
+       240,
+       70,
+       80
+      ],
+      2.6
+     ]
+    ]
+   },
+   "captions": [
+    "ഒരു വാഹനം വളയുമ്പോൾ, അതിന്റെ **സഞ്ചാരദിശ മാറ്റാൻ** ഒരു **ബലം** ആവശ്യമാണ്."
+   ],
+   "sfx": [
+    [
+     "streak",
+     0.2,
+     0.4
+    ]
+   ],
+   "dur": 5.2
+  },
+  {
+   "bg": "light",
+   "head": "CENTRIPETAL FORCE",
+   "headCol": [
+    240,
+    70,
+    80
+   ],
+   "visual": {
+    "type": "circle",
+    "arrows": [
+     "vel",
+     "in"
+    ],
+    "arrowAt": {
+     "vel": 0.3,
+     "in": 1.0
+    },
+    "centreLabel": "CENTRE",
+    "legend": [
+     [
+      "VELOCITY",
+      [
+       30,
+       190,
+       120
+      ],
+      0.5
+     ],
+     [
+      "FORCE → CENTRE",
+      [
+       240,
+       70,
+       80
+      ],
+      1.2
+     ]
+    ]
+   },
+   "captions": [
+    "ആ ബലം വാഹനത്തെ വളവിന്റെ **കേന്ദ്രത്തിലേക്ക്** തിരിക്കുന്നതാണ്,",
+    "ഇതിനെ **സെൻട്രിപീറ്റൽ ഫോഴ്സ്** എന്ന് വിളിക്കുന്നു."
+   ],
+   "capAt": [
+    0,
+    3.75
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     1.0,
+     0.4
+    ]
+   ],
+   "dur": 6.4
+  },
+  {
+   "bg": "dark",
+   "head": "WHO PROVIDES IT?",
+   "visual": {
+    "type": "tire",
+    "arrowAt": 1.2
+   },
+   "captions": [
+    "വാഹനത്തിന്റെ **ടയറും റോഡും** തമ്മിലുള്ള **ഘർഷണമാണ്** പലപ്പോഴും ഈ ബലം നൽകുന്നത്."
+   ],
+   "sfx": [
+    [
+     "streak",
+     1.1,
+     0.45
+    ]
+   ],
+   "dur": 5.0
+  },
+  {
+   "bg": "light",
+   "head": "WHY DO WE LEAN OUT?",
+   "visual": {
+    "type": "seat",
+    "turnAt": 0.6,
+    "label": "WHY?",
+    "labelAt": 3.2,
+    "labelCol": [
+     255,
+     150,
+     30
+    ]
+   },
+   "captions": [
+    "ഇപ്പോൾ, വാഹനത്തിനുള്ളിൽ ഇരിക്കുന്ന നമ്മൾ",
+    "**പുറത്തേക്ക് ചായുന്നതുപോലെ** അനുഭവപ്പെടുന്നത് എന്തുകൊണ്ടാണ്?"
+   ],
+   "capAt": [
+    0,
+    3.1
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.6,
+     0.4
+    ]
+   ],
+   "dur": 6.1
+  },
+  {
+   "bg": "dark",
+   "head": "BODY WANTS TO GO STRAIGHT",
+   "visual": {
+    "type": "turn",
+    "ghost": true,
+    "drive": [
+     0.2,
+     4.2
+    ],
+    "legend": [
+     [
+      "BODY: KEEPS GOING STRAIGHT",
+      [
+       255,
+       150,
+       30
+      ],
+      1.6
+     ]
+    ]
+   },
+   "captions": [
+    "നമ്മുടെ ശരീരം അതിന്റെ **പഴയ സഞ്ചാരദിശയിൽ** തുടരാൻ ശ്രമിക്കുന്നതിനാലാണ്."
+   ],
+   "sfx": [
+    [
+     "streak",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.9
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "remember",
+    "text": "INERTIA",
+    "tag": "ജഡത്വം"
+   },
+   "captions": [
+    "ഇതാണ് **ജഡത്വം,** അഥവാ **ഇൻർഷ്യ.**"
+   ],
+   "dur": 2.8
+  },
+  {
+   "bg": "dark",
+   "head": "VIEW FROM INSIDE THE CAR",
+   "visual": {
+    "type": "seat",
+    "arrow": "dash",
+    "arrowAt": 1.8,
+    "turnAt": 0.3,
+    "label": "FEELS LIKE A PUSH",
+    "labelAt": 2.2
+   },
+   "captions": [
+    "വാഹനത്തിനുള്ളിൽ നിന്ന് നോക്കുമ്പോൾ,",
+    "നമ്മളെ **പുറത്തേക്ക് തള്ളുന്ന** ഒരു ബലം അനുഭവപ്പെടുന്നതുപോലെ തോന്നുന്നു."
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     1.8,
+     0.4
+    ]
+   ],
+   "dur": 5.6
+  },
+  {
+   "bg": "light",
+   "head": "CENTRIFUGAL FORCE",
+   "headCol": [
+    60,
+    150,
+    255
+   ],
+   "visual": {
+    "type": "circle",
+    "frame": "rotating",
+    "th0": 0.0,
+    "arrows": [
+     "out"
+    ],
+    "arrowAt": {
+     "out": 0.5
+    },
+    "legend": [
+     [
+      "APPARENT FORCE",
+      [
+       60,
+       150,
+       255
+      ],
+      1.0
+     ],
+     [
+      "ROTATING FRAME",
+      [
+       60,
+       50,
+       120
+      ],
+      1.8
+     ]
+    ]
+   },
+   "captions": [
+    "ഈ **പ്രത്യക്ഷ ബലത്തെയാണ്** **സെൻട്രിഫ്യൂഗൽ ഫോഴ്സ്** എന്ന് വിളിക്കുന്നത്."
+   ],
+   "sfx": [
+    [
+     "hum",
+     0.3,
+     0.25
+    ]
+   ],
+   "dur": 4.2
+  },
+  {
+   "bg": "dark",
+   "head": "VIEW FROM OUTSIDE",
+   "visual": {
+    "type": "circle",
+    "arrows": [
+     "in",
+     "out"
+    ],
+    "arrowAt": {
+     "in": 0.4,
+     "out": 2.4
+    },
+    "cross": true,
+    "crossAt": 3.4,
+    "eye": "👀",
+    "legend": [
+     [
+      "NO REAL OUTWARD FORCE",
+      [
+       240,
+       70,
+       80
+      ],
+      3.6
+     ]
+    ]
+   },
+   "captions": [
+    "എന്നാൽ **പുറത്തുനിന്നുള്ള** ഒരു നിരീക്ഷകന്,",
+    "നമ്മളെ പുറത്തേക്ക് തള്ളുന്ന ഒരു **യഥാർത്ഥ ബലം** പ്രവർത്തിക്കുന്നതായി കാണേണ്ടതില്ല."
+   ],
+   "capAt": [
+    0,
+    2.35
+   ],
+   "sfx": [
+    [
+     "pop",
+     3.4,
+     0.5
+    ]
+   ],
+   "dur": 6.9
+  },
+  {
+   "bg": "light",
+   "head": "WHAT MAKES IT CURVE",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "🛞",
+      "label": "FRICTION",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     },
+     {
+      "icon": "🎯",
+      "label": "INWARD FORCE",
+      "labelCol": [
+       240,
+       70,
+       80
+      ]
+     },
+     {
+      "icon": "🔄",
+      "label": "CURVED PATH",
+      "labelCol": [
+       30,
+       190,
+       120
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "വാഹനത്തിന്റെ **വളഞ്ഞ സഞ്ചാരത്തെ** വിശദീകരിക്കാൻ",
+    "**കേന്ദ്രത്തിലേക്ക്** പ്രവർത്തിക്കുന്ന ബലമാണ് അവിടെ പ്രധാനമായത്."
+   ],
+   "capAt": [
+    0,
+    2.8
+   ],
+   "dur": 6.2
+  },
+  {
+   "bg": "dark",
+   "head": "TWO POINTS OF VIEW",
+   "visual": {
+    "type": "frames",
+    "hi": 1
+   },
+   "captions": [
+    "അതേസമയം, വാഹനത്തിനുള്ളിലെ **തിരിയുന്ന നിരീക്ഷകന്റെ** കാഴ്ചപ്പാടിൽ",
+    "**സെൻട്രിഫ്യൂഗൽ ഫോഴ്സ്** ഉപയോഗിച്ച് ചലനത്തെ വിശദീകരിക്കാം."
+   ],
+   "capAt": [
+    0,
+    3.9
+   ],
+   "dur": 6.5
+  },
+  {
+   "bg": "light",
+   "head": "THE DIFFERENCE",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "DIRECTION",
+      "INWARD",
+      "OUTWARD"
+     ],
+     [
+      "NATURE",
+      "REAL NET FORCE",
+      "APPARENT"
+     ],
+     [
+      "FRAME",
+      "OUTSIDE VIEW",
+      "ROTATING VIEW"
+     ]
+    ]
+   },
+   "captions": [
+    "അതുകൊണ്ട് **സെൻട്രിപീറ്റൽ ഫോഴ്സ്** യഥാർത്ഥ ബലങ്ങളുടെ **കേന്ദ്രത്തിലേക്കുള്ള ഫലമാണ്,**",
+    "**സെൻട്രിഫ്യൂഗൽ ഫോഴ്സ്** തിരിയുന്ന നിരീക്ഷകന്റെ കാഴ്ചപ്പാടിൽ ഉപയോഗിക്കുന്ന **പ്രത്യക്ഷ ബലമാണ്.**"
+   ],
+   "capAt": [
+    0,
+    5.0
+   ],
+   "dur": 10.1
+  },
+  {
+   "bg": "dark",
+   "head": "SECRET OF CIRCULAR MOTION",
+   "visual": {
+    "type": "circle",
+    "arrows": [
+     "vel",
+     "in",
+     "out"
+    ],
+    "arrowAt": {
+     "vel": 0.3,
+     "in": 0.8,
+     "out": 1.3
+    },
+    "speed": 0.2,
+    "legend": [
+     [
+      "REAL: INWARD",
+      [
+       240,
+       70,
+       80
+      ],
+      1.0
+     ],
+     [
+      "APPARENT: OUTWARD",
+      [
+       60,
+       150,
+       255
+      ],
+      1.5
+     ]
+    ]
+   },
+   "captions": [
+    "ഈ **വ്യത്യാസം** മനസ്സിലാക്കിയാൽ",
+    "**വൃത്താകൃതിയിലുള്ള ചലനത്തിന്റെ രഹസ്യം** നിങ്ങൾക്ക് വ്യക്തമാകും."
+   ],
+   "capAt": [
+    0,
+    5.3
+   ],
+   "sfx": [
+    [
+     "riser",
+     3.4,
+     0.35
+    ]
+   ],
+   "dur": 9.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി",
+    "**SRJ EDU APP** പിന്തുടരൂ!"
+   ],
+   "capAt": [
+    0,
+    1.4
+   ],
+   "dur": 5.46
+  }
+ ]
+}
