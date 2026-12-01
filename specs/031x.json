@@ -1,0 +1,404 @@
+{
+ "style": "explainer",
+ "topicNo": 31,
+ "thingA": "SCALAR",
+ "thingB": "VECTOR",
+ "colA": [
+  255,
+  150,
+  30
+ ],
+ "colB": [
+  60,
+  150,
+  255
+ ],
+ "voice": "voice/031.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "SCALAR VS VECTOR",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "📏",
+      "name": "SCALAR",
+      "label": "MAGNITUDE",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "➡️",
+      "name": "VECTOR",
+      "label": "+ DIRECTION",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഒരു ഫിസിക്കൽ ക്വാണ്ടിറ്റി അളക്കാൻ **മാഗ്നിറ്റ്യൂഡ് മാത്രം** മതിയോ?",
+    "അതോ **ദിശ** കൂടി അറിയേണ്ടതുണ്ടോ?",
+    "ഇതാണ് **Scalar**-ഉം **Vector**-ഉം തമ്മിലുള്ള വ്യത്യാസം!"
+   ],
+   "capAt": [
+    0,
+    3.5,
+    6.1
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 9.73
+  },
+  {
+   "bg": "light",
+   "head": "SCALAR = MAGNITUDE ONLY",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "📏",
+      "label": "SCALAR",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "name": "MAGNITUDE ONLY",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**മാഗ്നിറ്റ്യൂഡ് മാത്രം** ഉള്ള ഫിസിക്കൽ ക്വാണ്ടിറ്റികളെയാണ്",
+    "**Scalar Quantity** എന്ന് പറയുന്നത്."
+   ],
+   "capAt": [
+    0,
+    2.9
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.4
+    ]
+   ],
+   "dur": 5.35
+  },
+  {
+   "bg": "dark",
+   "head": "SCALAR EXAMPLES",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "⚖️",
+      "label": "MASS",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     },
+     {
+      "icon": "⏱️",
+      "label": "TIME",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     },
+     {
+      "icon": "🌡️",
+      "label": "TEMPERATURE",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഉദാഹരണത്തിന്, **മാസ്, സമയം, താപനില, ദൂരം** എന്നിവ.",
+    "ഇവയുടെ **അളവ്** അറിഞ്ഞാൽ മതി, **ദിശ ആവശ്യമില്ല**."
+   ],
+   "capAt": [
+    0,
+    3.7
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.5,
+     0.35
+    ],
+    [
+     "pop",
+     1.2,
+     0.35
+    ],
+    [
+     "pop",
+     1.9,
+     0.35
+    ]
+   ],
+   "dur": 7.46
+  },
+  {
+   "bg": "light",
+   "head": "VECTOR = MAGNITUDE + DIRECTION",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "➡️",
+      "label": "VECTOR",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "name": "MAGNITUDE + DIRECTION",
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "എന്നാൽ മാഗ്നിറ്റ്യൂഡിനൊപ്പം **ദിശ കൂടി** ആവശ്യമായ",
+    "ഫിസിക്കൽ ക്വാണ്ടിറ്റികളാണ് **Vector Quantity**."
+   ],
+   "capAt": [
+    0,
+    3.0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 5.85
+  },
+  {
+   "bg": "dark",
+   "head": "VECTOR EXAMPLES",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🚗",
+      "label": "VELOCITY",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "💪",
+      "label": "FORCE",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "🚀",
+      "label": "ACCELERATION",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഉദാഹരണത്തിന്, **Displacement, Velocity,**",
+    "**Acceleration, Force** എന്നിവ."
+   ],
+   "capAt": [
+    0,
+    1.7
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.35
+    ],
+    [
+     "pop",
+     1.0,
+     0.35
+    ],
+    [
+     "pop",
+     1.7,
+     0.35
+    ]
+   ],
+   "dur": 3.21
+  },
+  {
+   "bg": "light",
+   "head": "DISTANCE = SCALAR",
+   "visual": {
+    "type": "path",
+    "mode": "distance",
+    "label": "5 m WALKED = DISTANCE"
+   },
+   "captions": [
+    "ഒരാൾ **5 മീറ്റർ** നടന്നു എന്ന് പറഞ്ഞാൽ",
+    "അത് **Distance** ആണ്."
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 2.36,
+   "capAt": [
+    0,
+    1.1
+   ]
+  },
+  {
+   "bg": "dark",
+   "head": "DISPLACEMENT = VECTOR",
+   "visual": {
+    "type": "path",
+    "mode": "displacement",
+    "label": "5 m EAST = DISPLACEMENT"
+   },
+   "captions": [
+    "എന്നാൽ **5 മീറ്റർ കിഴക്കോട്ട്** നടന്നു എന്ന് പറഞ്ഞാൽ",
+    "അത് **Displacement** ആണ്."
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.3
+    ],
+    [
+     "ding",
+     2.4,
+     0.3
+    ]
+   ],
+   "dur": 3.87,
+   "capAt": [
+    0,
+    2.2
+   ]
+  },
+  {
+   "bg": "light",
+   "head": "SCALAR VS VECTOR: RECAP",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "MAGNITUDE",
+      "YES",
+      "YES"
+     ],
+     [
+      "DIRECTION",
+      "NO",
+      "YES"
+     ],
+     [
+      "EXAMPLE",
+      "MASS, TIME",
+      "FORCE, VELOCITY"
+     ]
+    ]
+   },
+   "captions": [
+    "ഓർക്കാൻ എളുപ്പമാണ്! **Scalar – Magnitude മാത്രം.**",
+    "**Vector – Magnitude + Direction.**"
+   ],
+   "capAt": [
+    0,
+    4.9
+   ],
+   "dur": 8.51
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "ഇതുപോലെയുള്ള സയൻസ് ഫാക്ടുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ.",
+    "വീഡിയോ **ലൈക്ക്** ചെയ്യാനും **ഷെയർ** ചെയ്യാനും മറക്കല്ലേ!"
+   ],
+   "capAt": [
+    0,
+    3.3
+   ],
+   "dur": 10.39
+  }
+ ]
+}
