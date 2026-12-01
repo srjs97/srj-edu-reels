@@ -14,3 +14,10 @@ Dropped (not two clean sources): Schwann + plasma membrane, Mycoplasma 0.3 µm s
 Poll: "കോശ സിദ്ധാന്തത്തിന് അപവാദമായത് ഏത്?" A) ബാക്ടീരിയ B) അമീബ C) യീസ്റ്റ് D) വൈറസ്. CORRECT: D) വൈറസ് (put this at the top of Day 7's poll caption: viruses have no cell structure, so they do not fit the cell theory).
 Sources: Wikipedia "Cell theory"; National Geographic Education "History of the Cell: Discovering the Cell"; EBSCO Research Starters "Cell theory"; UC Berkeley UCMP "Robert Hooke"; Wikibooks "Cell Biology/History"; PW (pw.live) cell size notes; NCERT Class XI Biology ch. "Cell: The Unit of Life".
 Buffer: carousel IG 6b0d9f346eebcab1d1d10c72, FB 6b0d9f35acb67564556a53f2; poll IG 6b0d9f418caf81c2414d3c56, FB 6b0d9f416a523798124cf113.
+
+## Day 7 – General Science (Physics & Chemistry): Seven SI base units (scheduled for 2026-12-02)
+Carousel 10:00 AM + poll 6:00 PM IST on Instagram and Facebook.
+Facts: SI has 7 base units; SI adopted 1960 at 11th CGPM; length metre (m); mass kilogram (kg), the only base unit with a prefix; time second (s); electric current ampere (A); temperature kelvin (K), °C is not a base unit, no "degree kelvin"; amount of substance mole (mol); luminous intensity candela (cd); since 20 May 2019 all 7 defined by fixed constants, kilogram via Planck constant (h).
+Poll: "താഴെ പറയുന്നവയിൽ SI അടിസ്ഥാന യൂണിറ്റ് അല്ലാത്തത് ഏത്?" A) Kelvin (K) B) Candela (cd) C) Gram (g) D) Mole (mol). CORRECT: C) Gram (put this at the top of Day 8's poll caption: the base unit of mass is the kilogram, not the gram).
+Sources: BIPM SI Brochure and BIPM Resolution 12 of the 11th CGPM (1960); NIST SI units pages and SP 330; NIST "SI redefinition"; Wikipedia "2019 revision of the SI"; APS News May 2019 "Updating le Système International"; NCERT Class XI Physics ch. 1 "Units and Measurement".
+Buffer: carousel IG 6b0ef06e26548dda8f2de953, FB 6b0ef06f72f2be03056ddf3c; poll IG 6b0ef06f7123d0e666a8d762, FB 6b0ef07072f2be03056ddfe4.
