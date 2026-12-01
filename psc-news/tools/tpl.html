@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(../../current-affairs/tools/fonts/NSM-800.ttf);font-weight:800}
+@font-face{font-family:L;src:url(../../current-affairs/tools/fonts/NS-800.ttf);font-weight:800}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1350px;font-family:L,M,sans-serif;font-weight:800;position:relative;overflow:hidden;color:#fff;
+background:radial-gradient(circle at 85% 8%,rgba(244,185,66,.22),transparent 32%),linear-gradient(180deg,#0f2a52 0%,#0b1d3a 45%,#060e1d 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px}
+.pill{position:absolute;top:40px;height:66px;border-radius:33px;display:flex;align-items:center;justify-content:center;font-size:29px;color:#14233d;padding:0 32px}
+.p1{left:48px;background:#fff}.p2{right:48px;background:#e5484d;color:#fff;gap:14px}
+.dot{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 0 6px rgba(255,255,255,.3)}
+.meta{position:absolute;left:48px;right:48px;top:136px;display:flex;justify-content:space-between;align-items:center}
+.tag{background:#f4b942;color:#14233d;border-radius:14px;padding:10px 24px;font-size:30px}
+.date{font-size:28px;color:#b9cbe6}
+.hl{position:absolute;left:48px;right:48px;top:216px;height:300px;display:flex;flex-direction:column;justify-content:center}
+.hl h1{font-size:62px;line-height:1.38;color:#fff}
+.hl h1 em{font-style:normal;color:#f4b942}
+.bar{width:120px;height:8px;border-radius:4px;background:#f4b942;margin-top:18px}
+.sub{position:absolute;left:48px;right:48px;top:540px;height:150px;font-size:33px;line-height:1.5;color:#d6e2f3;display:flex;align-items:center}
+.facts{position:absolute;left:48px;right:48px;top:712px;height:390px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.f{display:flex;align-items:center;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);border-radius:24px;padding:16px 26px;min-height:96px}
+.f.hi{background:#f4b942;border-color:#f4b942;color:#14233d}
+.ic{width:62px;height:62px;flex:none;border-radius:16px;background:rgba(244,185,66,.16);display:flex;align-items:center;justify-content:center;margin-right:24px}
+.f.hi .ic{background:rgba(20,35,61,.12)}
+.ic svg{width:36px;height:36px}
+.k{font-size:25px;color:#9fb4d3;line-height:1.3}.f.hi .k{color:#3a2a05}
+.v{font-size:33px;line-height:1.35}
+.src{position:absolute;left:48px;right:48px;top:1126px;display:flex;align-items:center;gap:14px;font-size:27px;color:#b9cbe6}
+.badge{background:#1f9d68;color:#fff;border-radius:12px;padding:6px 16px;font-size:24px}
+.badge.news{background:#5b6b86}
+.foot{position:absolute;left:0;right:0;bottom:0;height:150px;background:#f4b942;color:#14233d;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.foot .a{font-size:34px}.foot .b{font-size:25px;margin-top:6px}
+</style></head><body><div class="grid"></div>
+<div class="pill p1">SRJ EDU APP</div><div class="pill p2"><span class="dot"></span>PSC NEWS</div>
+<div class="meta"><span class="tag">%%TAG%%</span><span class="date">%%DATE%%</span></div>
+<div class="hl"><h1 id="h">%%HEAD%%</h1><div class="bar"></div></div>
+<div class="sub" id="s">%%SUB%%</div>
+<div class="facts" id="fx">%%FACTS%%</div>
+<div class="src">%%BADGE%%<span>%%SRC%%</span></div>
+<div class="foot"><div class="a">ദിവസവും PSC അപ്ഡേറ്റുകൾക്ക് ഫോളോ ചെയ്യൂ</div><div class="b">@srj_edu_app • SRJ EDU APP</div></div>
+<script>
+document.fonts.ready.then(()=>{
+function fit(el,box,min){let fs=parseFloat(getComputedStyle(el).fontSize);while((el.scrollHeight>box.clientHeight||el.scrollWidth>box.clientWidth)&&fs>min){fs-=1;el.style.fontSize=fs+'px'}}
+const h=document.getElementById('h');const hb=h.parentElement;let fs=62;while(hb.scrollHeight>hb.clientHeight+1&&fs>36){fs--;h.style.fontSize=fs+'px'}
+const s=document.getElementById('s');fit(s,s,24);
+const fx=document.getElementById('fx');let vs=33;while(fx.scrollHeight>fx.clientHeight+1&&vs>22){vs--;fx.querySelectorAll('.v').forEach(e=>e.style.fontSize=vs+'px')}
+window.FITOK=(hb.scrollHeight<=hb.clientHeight+1)&&(fx.scrollHeight<=fx.clientHeight+1)&&(s.scrollHeight<=s.clientHeight+1);
+});
+</script></body></html>
