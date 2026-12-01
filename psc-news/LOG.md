@@ -1,2 +1,3 @@
 # Daily Kerala PSC news post log (newest last). Read before picking: no repeats unless there is a new development.
 # Format: date | tag | headline | official source | why selected | Buffer IDs / status
+2026-12-01 | അവസാന തീയതി | 10 തസ്തികകൾക്ക് അപേക്ഷിക്കാൻ നാളെ അവസാന ദിവസം (Cat.No.162/2026 to 173/2026, gazette 30/10/2026, last date 02-12-2026) | https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30102026 | only application deadline in the next 7 days, falls tomorrow (top priority rule); other new items were district ranked lists | Buffer IG 6b0edc5ec4b03d54f5fd6881 + FB 6b0edc5f8083b9c2f07b11ba, scheduled 2026-12-01 20:30 IST
