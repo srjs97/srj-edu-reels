@@ -1,0 +1,449 @@
+{
+ "style": "explainer",
+ "topicNo": 32,
+ "thingA": "CONDUCTION",
+ "thingB": "CONVECTION",
+ "colA": [
+  255,
+  150,
+  30
+ ],
+ "colB": [
+  60,
+  150,
+  255
+ ],
+ "voice": "voice/032.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "CONDUCTION VS CONVECTION",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🥄",
+      "name": "SPOON",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "🍲",
+      "name": "BOILING WATER",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഒരു **സ്പൂണും** **തിളയ്ക്കുന്ന വെള്ളവും!**",
+    "രണ്ടിലും ചൂട് പകരുന്നത് **ഒരേ രീതിയിലാണോ?**",
+    "**അല്ല!**"
+   ],
+   "capAt": [
+    0,
+    2.2,
+    5.25
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ],
+    [
+     "boom",
+     5.3,
+     0.4
+    ]
+   ],
+   "dur": 5.86
+  },
+  {
+   "bg": "light",
+   "head": "TWO WAYS HEAT TRAVELS",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🔩",
+      "label": "CONDUCTION",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "♨️",
+      "label": "CONVECTION",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ചൂട് ഒരു വസ്തുവിൽ നിന്ന് മറ്റൊന്നിലേക്ക് സഞ്ചരിക്കുന്നതിന്",
+    "പ്രധാനമായും **രണ്ട് വ്യത്യസ്ത രീതികളുണ്ട്**."
+   ],
+   "capAt": [
+    0,
+    3.1
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.4
+    ],
+    [
+     "pop",
+     1.0,
+     0.4
+    ]
+   ],
+   "dur": 6.16
+  },
+  {
+   "bg": "dark",
+   "head": "CONDUCTION",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🔩",
+      "label": "CONDUCTION",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "name": "HEAT THROUGH TOUCH",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യത്തേത് **കണ്ടക്ഷൻ**, അഥവാ **താപചാലനം**."
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.4
+    ]
+   ],
+   "dur": 3.43
+  },
+  {
+   "bg": "light",
+   "head": "HEAT TRAVELS ALONG THE ROD",
+   "visual": {
+    "type": "heatrod",
+    "spread": 3.6
+   },
+   "captions": [
+    "ഒരു ലോഹക്കമ്പിയുടെ **ഒരറ്റം ചൂടാക്കിയാൽ**,",
+    "ആ ചൂട് പതുക്കെ **മറ്റേ അറ്റത്തേക്കും** എത്തും."
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [
+    [
+     "hum",
+     0.3,
+     0.3
+    ],
+    [
+     "riser",
+     0.5,
+     0.25
+    ]
+   ],
+   "dur": 4.53
+  },
+  {
+   "bg": "dark",
+   "head": "PARTICLES PASS ENERGY ALONG",
+   "visual": {
+    "type": "lattice",
+    "spread": 3.8
+   },
+   "captions": [
+    "ഇവിടെ വസ്തുവിന്റെ **കണങ്ങൾ** പരസ്പരം",
+    "**ഊർജ്ജം കൈമാറുകയാണ്** ചെയ്യുന്നത്."
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [
+    [
+     "hum",
+     0.3,
+     0.3
+    ]
+   ],
+   "dur": 4.74
+  },
+  {
+   "bg": "light",
+   "head": "CONVECTION",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "♨️",
+      "label": "CONVECTION",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "name": "HEAT BY FLOW",
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "രണ്ടാമത്തേത് **കൺവെക്ഷൻ**, അഥവാ **സംവഹനം**."
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.4
+    ]
+   ],
+   "dur": 3.37
+  },
+  {
+   "bg": "dark",
+   "head": "CONVECTION HAPPENS IN",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💧",
+      "label": "LIQUIDS",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     },
+     {
+      "icon": "💨",
+      "label": "GASES",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇത് **ദ്രാവകങ്ങളിലും** **വാതകങ്ങളിലുമാണ്** സംഭവിക്കുന്നത്."
+   ],
+   "sfx": [
+    [
+     "pop",
+     0.4,
+     0.4
+    ],
+    [
+     "pop",
+     1.0,
+     0.4
+    ]
+   ],
+   "dur": 3.38
+  },
+  {
+   "bg": "light",
+   "head": "WARM WATER RISES",
+   "visual": {
+    "type": "loop",
+    "emph": "rise"
+   },
+   "captions": [
+    "വെള്ളം ചൂടാകുമ്പോൾ ചൂടുള്ള ഭാഗം **സാന്ദ്രത കുറഞ്ഞ്**",
+    "**മുകളിലേക്ക് ഉയരുന്നു**."
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.5,
+     0.35
+    ]
+   ],
+   "dur": 4.02
+  },
+  {
+   "bg": "dark",
+   "head": "COOL WATER SINKS",
+   "visual": {
+    "type": "loop",
+    "emph": "sink"
+   },
+   "captions": [
+    "അതേസമയം **തണുത്ത വെള്ളം** കൂടുതൽ **സാന്ദ്രതയുള്ളതിനാൽ**",
+    "**താഴേക്ക്** വരുന്നു."
+   ],
+   "capAt": [
+    0,
+    2.8
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.5,
+     0.35
+    ]
+   ],
+   "dur": 4.19
+  },
+  {
+   "bg": "light",
+   "head": "CONVECTION CURRENT",
+   "visual": {
+    "type": "loop",
+    "emph": "full"
+   },
+   "captions": [
+    "ഇങ്ങനെ ദ്രാവകത്തിന്റെ **ചലനത്തിലൂടെ**",
+    "ചൂട് **ഒരിടത്തുനിന്ന് മറ്റൊരിടത്തേക്ക്** എത്തുന്നു."
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [
+    [
+     "ding",
+     3.2,
+     0.3
+    ]
+   ],
+   "dur": 4.5
+  },
+  {
+   "bg": "dark",
+   "head": "CONDUCTION VS CONVECTION",
+   "visual": {
+    "type": "split",
+    "swapAt": 3.73
+   },
+   "captions": [
+    "ലോഹത്തിലൂടെ നേരിട്ടുള്ള **ഊർജ്ജകൈമാറ്റം** **കണ്ടക്ഷൻ;**",
+    "ദ്രാവകത്തിന്റെയോ വാതകത്തിന്റെയോ",
+    "**ഒഴുക്കിലൂടെയുള്ള** താപകൈമാറ്റം **കൺവെക്ഷൻ!**"
+   ],
+   "capAt": [
+    0.2,
+    3.73,
+    6.4
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.2,
+     0.4
+    ],
+    [
+     "whoosh",
+     3.6,
+     0.4
+    ]
+   ],
+   "dur": 10.61
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** പിന്തുടരൂ!"
+   ],
+   "dur": 4.34
+  }
+ ]
+}
