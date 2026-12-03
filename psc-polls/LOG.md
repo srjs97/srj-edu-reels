@@ -9,3 +9,8 @@
 1. 6:30 PM | മനുഷ്യശരീരത്തിലെ ഏറ്റവും വലിയ ഗ്രന്ഥി ഏത്? | A) ഹൃദയം B) വൃക്ക C) കരൾ D) ആഗ്നേയഗ്രന്ഥി | C | General science (human body) | standard GK (liver = largest gland); no exam/year claimed | Buffer IG 6b0ffebae555b876c8c92efb, FB 6b0ffebbf15b5e1147c4ca6d (caption starts with A) ഗംഗാ ഡോൾഫിൻ)
 2. 7:30 PM | കേരളത്തിലെ ഏറ്റവും ചെറിയ ജില്ല ഏത്? | A) വയനാട് B) ആലപ്പുഴ C) കാസർഗോഡ് D) പത്തനംതിട്ട | B | Kerala geography | standard Kerala GK (Alappuzha, smallest by area); no exam/year claimed | Buffer IG 6b0ffebbb7370d9bdffe983b, FB 6b0ffebce555b876c8c92f4b (caption starts with C) കരൾ)
 Note: Google Sheet MASTER TRACKER returned "Permission denied" on 2026-12-02, so these 2 rows are NOT yet in the sheet; add them on the next run if access is back.
+
+## 2026-12-03
+1. 6:30 PM | ഇന്ത്യൻ ഭരണഘടനയുടെ ശില്പി എന്നറിയപ്പെടുന്നത് ആര്? | A) ജവഹർലാൽ നെഹ്റു B) ഡോ. ബി.ആർ. അംബേദ്കർ C) ഡോ. രാജേന്ദ്രപ്രസാദ് D) സർദാർ വല്ലഭായ് പട്ടേൽ | B | Indian Constitution | standard GK (Ambedkar, chairman of Drafting Committee); no exam/year claimed | Buffer IG 6b11504a9bed717b12309ccb, FB 6b11504a118f894239fece13 (caption starts with B) ആലപ്പുഴ)
+2. 7:30 PM | വിറ്റാമിൻ സി-യുടെ രാസനാമം എന്ത്? | A) അസ്കോർബിക് ആസിഡ് B) സിട്രിക് ആസിഡ് C) ടാർടാറിക് ആസിഡ് D) ഫോളിക് ആസിഡ് | A | General science (vitamins) | standard GK (ascorbic acid); no exam/year claimed | Buffer IG 6b11504b0708799a64bb5931, FB 6b11504b6b5fa474019dd85f (caption starts with B) ഡോ. ബി.ആർ. അംബേദ്കർ)
+Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-03; 2 Dec and 3 Dec rows (4 total) are NOT in the sheet yet.
