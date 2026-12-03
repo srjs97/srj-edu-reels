@@ -1,0 +1,508 @@
+{
+ "style": "explainer",
+ "topicNo": 33,
+ "thingA": "STATIC FRICTION",
+ "thingB": "KINETIC FRICTION",
+ "colA": [
+  255,
+  150,
+  30
+ ],
+ "colB": [
+  60,
+  150,
+  255
+ ],
+ "voice": "voice/033.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "PUSHING A HEAVY BOX",
+   "visual": {
+    "type": "crate",
+    "mode": "match",
+    "T": 4.8
+   },
+   "captions": [
+    "ഭാരമുള്ള പെട്ടി തള്ളുമ്പോൾ **ആദ്യം അനക്കാനാണ്** ബുദ്ധിമുട്ട്,",
+    "നീങ്ങിത്തുടങ്ങിയാൽ **എളുപ്പമാകും**."
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 4.85
+  },
+  {
+   "bg": "light",
+   "head": "WHY?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🤔",
+      "name": "WHY?",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 520
+     }
+    ]
+   },
+   "captions": [
+    "**എന്തുകൊണ്ടെന്ന്** അറിയാമോ?"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 2.2
+  },
+  {
+   "bg": "dark",
+   "head": "TWO TYPES OF FRICTION",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🛑",
+      "name": "STATIC",
+      "label": "AT REST",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "➡️",
+      "name": "KINETIC",
+      "label": "MOVING",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇതിന് പിന്നിൽ **രണ്ട് തരം ഘർഷണമുണ്ട്:**",
+    "**സ്റ്റാറ്റിക് ഫ്രിക്ഷനും**",
+    "**കൈനറ്റിക് ഫ്രിക്ഷനും!**"
+   ],
+   "capAt": [
+    0,
+    1.6,
+    3.6
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 7.02
+  },
+  {
+   "bg": "light",
+   "head": "STATIC FRICTION",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🛑",
+      "name": "STATIC FRICTION",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480,
+      "label": "AT REST",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യത്തേത്, **സ്റ്റാറ്റിക് ഫ്രിക്ഷൻ.**",
+    "**നിശ്ചലമായ** വസ്തുവിനെ ചലിക്കാൻ അനുവദിക്കാത്ത ബലം."
+   ],
+   "capAt": [
+    0,
+    1.0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 2.47
+  },
+  {
+   "bg": "dark",
+   "head": "PUSH MORE, FRICTION MATCHES",
+   "visual": {
+    "type": "crate",
+    "mode": "match",
+    "T": 3.9
+   },
+   "captions": [
+    "നിങ്ങൾ തള്ളുന്ന ബലം കൂടുന്തോറും",
+    "ഈ ഘർഷണവും **കൂടും**, ഒരു **പരമാവധി പരിധി** വരെ."
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [],
+   "dur": 3.96
+  },
+  {
+   "bg": "light",
+   "head": "THE LIMIT",
+   "visual": {
+    "type": "crate",
+    "mode": "peak",
+    "T": 3.9
+   },
+   "captions": [
+    "ആ **പരിധി കടക്കുമ്പോൾ മാത്രം**",
+    "വസ്തു **നീങ്ങിത്തുടങ്ങുന്നു.**"
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [
+    [
+     "boom",
+     2.2,
+     0.4
+    ]
+   ],
+   "dur": 3.88
+  },
+  {
+   "bg": "dark",
+   "head": "KINETIC FRICTION",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💨",
+      "name": "KINETIC FRICTION",
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "MOVING",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "രണ്ടാമത്തേത്, **കൈനറ്റിക് ഫ്രിക്ഷൻ.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.4
+    ]
+   ],
+   "dur": 2.06
+  },
+  {
+   "bg": "light",
+   "head": "OPPOSES MOTION",
+   "visual": {
+    "type": "crate",
+    "mode": "slide"
+   },
+   "captions": [
+    "വസ്തു **ചലിച്ചുതുടങ്ങിയാൽ**",
+    "ആ ചലനത്തെ **എതിർക്കുന്ന ബലം.**"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [],
+   "dur": 3.92
+  },
+  {
+   "bg": "dark",
+   "head": "KINETIC IS USUALLY LESS",
+   "visual": {
+    "type": "cmp"
+   },
+   "captions": [
+    "സാധാരണയായി ഇത് സ്റ്റാറ്റിക് ഫ്രിക്ഷന്റെ",
+    "**പരമാവധി മൂല്യത്തേക്കാൾ** **കുറവായിരിക്കും.**"
+   ],
+   "capAt": [
+    0,
+    3.2
+   ],
+   "sfx": [],
+   "dur": 6.64
+  },
+  {
+   "bg": "light",
+   "head": "EASIER ONCE MOVING",
+   "visual": {
+    "type": "crate",
+    "mode": "slide"
+   },
+   "captions": [
+    "അതുകൊണ്ടാണ് പെട്ടി നീങ്ങിത്തുടങ്ങിയാൽ",
+    "തള്ളാൻ **എളുപ്പമാകുന്നത്.**"
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [],
+   "dur": 4.55
+  },
+  {
+   "bg": "dark",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🛑",
+      "name": "RESTING",
+      "label": "STATIC",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "➡️",
+      "name": "MOVING",
+      "label": "KINETIC",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**ഓർക്കുക:** നിശ്ചലമായാൽ **സ്റ്റാറ്റിക്,**",
+    "ചലിക്കുമ്പോൾ **കൈനറ്റിക്!**"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.07
+  },
+  {
+   "bg": "light",
+   "head": "LOCKED WHEEL SKIDS",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🚗",
+      "name": "SKIDDING",
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "KINETIC GRIP",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ബ്രേക്ക് ചവിട്ടി ടയർ **ലോക്കായി തെന്നുമ്പോൾ**",
+    "**ഗ്രിപ്പ് കുറയുന്നതും** ഇതുകൊണ്ടാണ്."
+   ],
+   "capAt": [
+    0,
+    3.8
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 8.18
+  },
+  {
+   "bg": "dark",
+   "head": "ABS",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🚗",
+      "name": "WHEELS KEEP ROLLING",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480,
+      "label": "ABS",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**അതൊഴിവാക്കാനാണ് ABS.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 3.04
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** പിന്തുടരൂ!"
+   ],
+   "dur": 4.03
+  }
+ ]
+}
