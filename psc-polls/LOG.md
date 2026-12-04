@@ -14,3 +14,8 @@ Note: Google Sheet MASTER TRACKER returned "Permission denied" on 2026-12-02, so
 1. 6:30 PM | ഇന്ത്യൻ ഭരണഘടനയുടെ ശില്പി എന്നറിയപ്പെടുന്നത് ആര്? | A) ജവഹർലാൽ നെഹ്റു B) ഡോ. ബി.ആർ. അംബേദ്കർ C) ഡോ. രാജേന്ദ്രപ്രസാദ് D) സർദാർ വല്ലഭായ് പട്ടേൽ | B | Indian Constitution | standard GK (Ambedkar, chairman of Drafting Committee); no exam/year claimed | Buffer IG 6b11504a9bed717b12309ccb, FB 6b11504a118f894239fece13 (caption starts with B) ആലപ്പുഴ)
 2. 7:30 PM | വിറ്റാമിൻ സി-യുടെ രാസനാമം എന്ത്? | A) അസ്കോർബിക് ആസിഡ് B) സിട്രിക് ആസിഡ് C) ടാർടാറിക് ആസിഡ് D) ഫോളിക് ആസിഡ് | A | General science (vitamins) | standard GK (ascorbic acid); no exam/year claimed | Buffer IG 6b11504b0708799a64bb5931, FB 6b11504b6b5fa474019dd85f (caption starts with B) ഡോ. ബി.ആർ. അംബേദ്കർ)
 Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-03; 2 Dec and 3 Dec rows (4 total) are NOT in the sheet yet.
+
+## 2026-12-04
+1. 6:30 PM | ചന്ദ്രനിൽ ആദ്യമായി കാലുകുത്തിയ വ്യക്തി ആര്? | A) യൂറി ഗഗാറിൻ B) നീൽ ആംസ്ട്രോങ് C) എഡ്വിൻ ആൽഡ്രിൻ D) രാകേഷ് ശർമ | B | Space / general science | standard GK (Neil Armstrong, Apollo 11, 1969); no exam/year claimed | Buffer IG 6b12a1bae15760e45b665304, FB 6b12a1bae15760e45b665345 (caption starts with A) അസ്കോർബിക് ആസിഡ്)
+2. 7:30 PM | ഇന്ത്യയുടെ ദേശീയഗാനമായ 'ജനഗണമന' രചിച്ചത് ആര്? | A) ബങ്കിം ചന്ദ്ര ചാറ്റർജി B) മുഹമ്മദ് ഇഖ്ബാൽ C) രവീന്ദ്രനാഥ ടാഗോർ D) സരോജിനി നായിഡു | C | India GK (national symbols) | standard GK (Rabindranath Tagore); no exam/year claimed | Buffer IG 6b12a1bb1aff23c60e68102d, FB 6b12a1bbc9d39a7dab2eeeb7 (caption starts with B) നീൽ ആംസ്ട്രോങ്)
+Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-04; 2, 3 and 4 Dec rows (6 total) are NOT in the sheet yet.
