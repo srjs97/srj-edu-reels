@@ -37,3 +37,11 @@ Each pair is listed the same way in at least 2 sources (most in 4-6), including 
 Poll: "താഴെ കൊടുത്തവയിൽ ശരിയായ പദം ഏത്?" A) അനുഗ്രഹീതൻ B) അനുഗൃഹീതൻ C) അനുഗ്രിഹീതൻ D) അനുഗൃഹിതൻ. CORRECT: B) അനുഗൃഹീതൻ (put this at the top of Day 10's poll caption: the noun is അനുഗ്രഹം, but the adjective form is അനുഗൃഹീതൻ with ഗൃ and long ീ).
 Sources: Kerala govt Official Language dept glossary "തെറ്റും ശരിയും" (glossary.kerala.gov.in/t_and_f.php); pscpqsonline.com "പദങ്ങളും അവയുടെ ശരി രൂപങ്ങളും"; psc.bibimohanan.com "പദശുദ്ധി"; pscarivukal.com "പദശുദ്ധി"; gkstudygroup.in "Common Words Spelt Incorrectly"; pscquestion.in "Malayalam Grammar Correct Words"; testbook.com Kerala PSC 10th level Malayalam (വിദ്യുച്ഛക്തി); Kerala PSC keys 103/2025 (കവയിത്രി) and 126/2026 (മുതലാളിത്തം).
 Buffer: carousel IG 6b1195115e5ebff5ecff8982, FB 6b1195270e4296bf98f8d0fb; poll IG 6b1195280e4296bf98f8d15a, FB 6b1195280b6844dfee25aa66.
+
+## Day 10 – English, Maths & PSC Strategy: Question tags, 'I am ..., aren't I?' (scheduled for 2026-12-05)
+Carousel 10:00 AM + poll 6:00 PM IST on Instagram and Facebook.
+Facts: positive statement takes a negative tag and negative takes positive; no auxiliary in simple present/past -> do/does/did; never/nobody make the sentence negative, so positive tag; nobody/someone/everyone -> they; this/that -> it; these/those -> they; there is/was -> there in the tag; Let's -> shall we?; imperative -> will you?; I am -> aren't I? (amn't I is wrong).
+Dropped (fewer than 2 clean sources): nothing/everything -> it (PW only); hardly/scarcely -> positive tag (PW only); used to -> didn't (UVic only, PW table only); intonation rising vs falling (sources frame it differently, left out).
+Poll: "ശരിയായ Question Tag ഏത്? I am a teacher, ______?" A) am I? B) amn't I? C) aren't I? D) isn't it?. CORRECT: C) aren't I? (put this at the top of Day 11's poll caption: the negative tag for "I am" is "aren't I?"; "amn't I" is not standard and "am I?" is only for "I am not").
+Sources: British Council LearnEnglish "Question tags" (B1-B2 grammar); University of Victoria Continuing Studies ELC Study Zone 410 "Tag questions"; PW (pw.live) "SSC English Question Tag rules"; Wikipedia "Tag question".
+Buffer: carousel IG 6b12e522aff190f1c33b24f9, FB 6b12e5221417299ecc0412d3; poll IG 6b12e52310d0500bceb41786, FB 6b12e52341f94409ba106f4f.
