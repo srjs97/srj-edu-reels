@@ -19,3 +19,8 @@ Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-03; 2 Dec
 1. 6:30 PM | ചന്ദ്രനിൽ ആദ്യമായി കാലുകുത്തിയ വ്യക്തി ആര്? | A) യൂറി ഗഗാറിൻ B) നീൽ ആംസ്ട്രോങ് C) എഡ്വിൻ ആൽഡ്രിൻ D) രാകേഷ് ശർമ | B | Space / general science | standard GK (Neil Armstrong, Apollo 11, 1969); no exam/year claimed | Buffer IG 6b12a1bae15760e45b665304, FB 6b12a1bae15760e45b665345 (caption starts with A) അസ്കോർബിക് ആസിഡ്)
 2. 7:30 PM | ഇന്ത്യയുടെ ദേശീയഗാനമായ 'ജനഗണമന' രചിച്ചത് ആര്? | A) ബങ്കിം ചന്ദ്ര ചാറ്റർജി B) മുഹമ്മദ് ഇഖ്ബാൽ C) രവീന്ദ്രനാഥ ടാഗോർ D) സരോജിനി നായിഡു | C | India GK (national symbols) | standard GK (Rabindranath Tagore); no exam/year claimed | Buffer IG 6b12a1bb1aff23c60e68102d, FB 6b12a1bbc9d39a7dab2eeeb7 (caption starts with B) നീൽ ആംസ്ട്രോങ്)
 Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-04; 2, 3 and 4 Dec rows (6 total) are NOT in the sheet yet.
+
+## 2026-12-05
+1. 6:30 PM | കേരളത്തിന്റെ ഔദ്യോഗിക പക്ഷി ഏത്? | A) മയിൽ B) മലമുഴക്കി വേഴാമ്പൽ C) തത്ത D) കാക്ക | B | Kerala GK (state symbols) | standard Kerala GK (Great Hornbill); no exam/year claimed | Buffer IG 6b13f3280b7acc2b3aa2c5eb, FB 6b13f3294720f9280133368e (caption starts with C) രവീന്ദ്രനാഥ ടാഗോർ)
+2. 7:30 PM | ഗാന്ധിജി ദണ്ഡി യാത്ര ആരംഭിച്ചത് ഏത് വർഷം? | A) 1920 B) 1942 C) 1930 D) 1919 | C | Indian freedom struggle | standard GK (Dandi March from Sabarmati, 12 March 1930); no exam/year claimed | Buffer IG 6b13f32924addd1d9497665d, FB 6b13f32a24addd1d9497668b (caption starts with B) മലമുഴക്കി വേഴാമ്പൽ)
+Note: Google Sheet MASTER TRACKER still "Permission denied" on 2026-12-05; 2-5 Dec rows (8 total) are NOT in the sheet yet. Next Poll 1 caption starts with C) 1930.
