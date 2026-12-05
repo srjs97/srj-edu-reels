@@ -1,0 +1,417 @@
+{
+ "style": "explainer",
+ "topicNo": 34,
+ "thingA": "SERIES CIRCUIT",
+ "thingB": "PARALLEL CIRCUIT",
+ "colA": [
+  255,
+  150,
+  30
+ ],
+ "colB": [
+  60,
+  150,
+  255
+ ],
+ "voice": "voice/034.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "SERIES VS PARALLEL",
+   "visual": {
+    "type": "circ",
+    "mode": "both",
+    "failAt": 4.0,
+    "failIdx": 1
+   },
+   "captions": [
+    "ഒരു ബൾബ് കേടായാൽ **എല്ലാ ബൾബുകളും അണയുന്ന** സർക്യൂട്ടും,",
+    "ഒരു ബൾബ് കേടായാലും **മറ്റുള്ളവ പ്രകാശിക്കുന്ന** സർക്യൂട്ടും ഉണ്ട്!"
+   ],
+   "capAt": [
+    0,
+    3.6
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ],
+    [
+     "boom",
+     4.0,
+     0.4
+    ]
+   ],
+   "dur": 7.13
+  },
+  {
+   "bg": "light",
+   "head": "TWO TYPES OF CIRCUITS",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🔗",
+      "name": "SERIES",
+      "label": "ONE PATH",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "🔀",
+      "name": "PARALLEL",
+      "label": "MANY PATHS",
+      "labelCol": [
+       60,
+       150,
+       255
+      ],
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇവയാണ് **സീരീസ് സർക്യൂട്ടും** **പാരലൽ സർക്യൂട്ടും.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 2.84
+  },
+  {
+   "bg": "dark",
+   "head": "SERIES CIRCUIT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💡",
+      "name": "SERIES CIRCUIT",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       210,
+       90
+      ],
+      "size": 480,
+      "label": "FIRST",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യം **സീരീസ് സർക്യൂട്ട്** നോക്കാം."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 2.15
+  },
+  {
+   "bg": "light",
+   "head": "ALL BULBS ON ONE PATH",
+   "visual": {
+    "type": "circ",
+    "mode": "series",
+    "tag": "SAME PATH FOR ALL"
+   },
+   "captions": [
+    "ഇതിൽ **എല്ലാ ബൾബുകളും** ഒരേ പാതയിലാണ്",
+    "ബന്ധിപ്പിച്ചിരിക്കുന്നത്."
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [],
+   "dur": 3.54
+  },
+  {
+   "bg": "dark",
+   "head": "ONLY ONE ROUTE",
+   "visual": {
+    "type": "circ",
+    "mode": "series",
+    "tag": "ONLY ONE ROUTE FOR CURRENT"
+   },
+   "captions": [
+    "അതായത്, വൈദ്യുതിക്ക് സഞ്ചരിക്കാൻ",
+    "**ഒരേയൊരു വഴിയേയുള്ളൂ.**"
+   ],
+   "capAt": [
+    0,
+    1.8
+   ],
+   "sfx": [],
+   "dur": 3.39
+  },
+  {
+   "bg": "light",
+   "head": "ONE BULB FAILS, ALL GO DARK",
+   "visual": {
+    "type": "circ",
+    "mode": "series",
+    "failAt": 1.6,
+    "tag": "CIRCUIT BREAKS",
+    "tagAt": 2.0,
+    "tagCol": [
+     240,
+     70,
+     70
+    ]
+   },
+   "captions": [
+    "ഇവിടെ ഒരു ബൾബ് കേടായാൽ **സർക്യൂട്ട് മുറിയുകയും**",
+    "**എല്ലാ ബൾബുകളും അണയുകയും** ചെയ്യും."
+   ],
+   "capAt": [
+    0,
+    2.8
+   ],
+   "sfx": [
+    [
+     "boom",
+     1.6,
+     0.4
+    ]
+   ],
+   "dur": 5.23
+  },
+  {
+   "bg": "dark",
+   "head": "PARALLEL: SEPARATE PATHS",
+   "visual": {
+    "type": "circ",
+    "mode": "parallel",
+    "tag": "EACH BULB, OWN PATH"
+   },
+   "captions": [
+    "എന്നാൽ **പാരലൽ സർക്യൂട്ടിൽ** ഓരോ ബൾബിനും",
+    "**പ്രത്യേകം വൈദ്യുതിപാതയുണ്ട്.**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.6
+  },
+  {
+   "bg": "light",
+   "head": "ONE FAILS, OTHERS KEEP GLOWING",
+   "visual": {
+    "type": "circ",
+    "mode": "parallel",
+    "failAt": 1.2,
+    "failIdx": 1,
+    "tag": "OTHERS KEEP WORKING",
+    "tagAt": 1.6,
+    "tagCol": [
+     60,
+     200,
+     120
+    ]
+   },
+   "captions": [
+    "അതുകൊണ്ട് ഒരു ബൾബ് കേടായാലും",
+    "**മറ്റുള്ളവയ്ക്ക് പ്രവർത്തിക്കാൻ കഴിയും.**"
+   ],
+   "capAt": [
+    0,
+    1.6
+   ],
+   "sfx": [],
+   "dur": 3.63
+  },
+  {
+   "bg": "dark",
+   "head": "SAME VOLTAGE ON EVERY BRANCH",
+   "visual": {
+    "type": "circ",
+    "mode": "parallel",
+    "showV": true
+   },
+   "captions": [
+    "മാത്രമല്ല, പാരലൽ സർക്യൂട്ടിൽ",
+    "ഓരോ ബൾബിനും **ഒരേ വോൾട്ടേജ്** ലഭിക്കുന്നു."
+   ],
+   "capAt": [
+    0,
+    1.4
+   ],
+   "sfx": [],
+   "dur": 4.53
+  },
+  {
+   "bg": "light",
+   "head": "HOME WIRING IS PARALLEL",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🏠",
+      "name": "HOME WIRING",
+      "nameCol": [
+       60,
+       150,
+       255
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "PARALLEL",
+      "labelCol": [
+       60,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "അതുകൊണ്ടാണ് നമ്മുടെ **വീടുകളിലെ** വൈദ്യുത",
+    "കണക്ഷനുകളിൽ **പാരലൽ സംവിധാനം** ഉപയോഗിക്കുന്നത്."
+   ],
+   "capAt": [
+    0,
+    2.4
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.72
+  },
+  {
+   "bg": "dark",
+   "head": "REMEMBER: SERIES",
+   "visual": {
+    "type": "circ",
+    "mode": "series",
+    "tag": "SERIES = ONE PATH",
+    "tagCol": [
+     255,
+     150,
+     30
+    ]
+   },
+   "captions": [
+    "ഇനി **ഓർക്കുക,** സീരീസ് എന്നാൽ **ഒരേയൊരു പാത,**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 3.53
+  },
+  {
+   "bg": "light",
+   "head": "REMEMBER: PARALLEL",
+   "visual": {
+    "type": "circ",
+    "mode": "parallel",
+    "tag": "PARALLEL = MANY PATHS",
+    "tagCol": [
+     60,
+     150,
+     255
+    ]
+   },
+   "captions": [
+    "പാരലൽ എന്നാൽ **ഒന്നിലധികം പാതകൾ!**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.2,
+     0.4
+    ]
+   ],
+   "dur": 2.6
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** പിന്തുടരൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.96
+  }
+ ]
+}
