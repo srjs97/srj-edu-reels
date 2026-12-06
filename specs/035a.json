@@ -1,0 +1,516 @@
+{
+ "style": "explainer",
+ "topicNo": 35,
+ "thingA": "COHESION",
+ "thingB": "ADHESION",
+ "colA": [
+  60,
+  150,
+  245
+ ],
+ "colB": [
+  255,
+  150,
+  30
+ ],
+ "voice": "voice/035b.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "WATER CLIMBS THE GLASS",
+   "visual": {
+    "type": "glass",
+    "mode": "water"
+   },
+   "captions": [
+    "ഒരു ഗ്ലാസിൽ വെള്ളം ഒഴിച്ചുനോക്കൂ,",
+    "**അരികിൽ വെള്ളം** ചെറുതായി **മുകളിലേക്ക്** കയറിനിൽക്കുന്നത് കാണാം."
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 4.99
+  },
+  {
+   "bg": "light",
+   "head": "WHY?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🤔",
+      "name": "WHY?",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 520
+     }
+    ]
+   },
+   "captions": [
+    "**എന്തുകൊണ്ടെന്ന്** അറിയാമോ?"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 1.33
+  },
+  {
+   "bg": "dark",
+   "head": "TWO ATTRACTION FORCES",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "💧",
+      "name": "COHESION",
+      "label": "SAME",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     },
+     {
+      "icon": "🥛",
+      "name": "ADHESION",
+      "label": "DIFFERENT",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇതിന് പിന്നിൽ **രണ്ട് ആകർഷണബലങ്ങളുണ്ട്:**",
+    "**കൊഹീഷനും** **അഡ്ഹീഷനും!**"
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.47
+  },
+  {
+   "bg": "light",
+   "head": "COHESION",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💧",
+      "name": "COHESION",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "FIRST",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യത്തേത്, **കൊഹീഷൻ.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 1.66
+  },
+  {
+   "bg": "dark",
+   "head": "SAME MOLECULES ATTRACT",
+   "visual": {
+    "type": "mol",
+    "mode": "coh"
+   },
+   "captions": [
+    "**ഒരേ തരം** തന്മാത്രകൾ തമ്മിലുള്ള",
+    "**ആകർഷണമാണിത്.**"
+   ],
+   "capAt": [
+    0,
+    1.3
+   ],
+   "sfx": [],
+   "dur": 2.7
+  },
+  {
+   "bg": "light",
+   "head": "ONE ROUND DROP",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💧",
+      "name": "ONE ROUND DROP",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "COHESION",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**വെള്ളത്തുള്ളി** ഉരുണ്ട് ഒറ്റ തുള്ളിയായി",
+    "നിൽക്കുന്നത് ഈ ബലം കൊണ്ടാണ്."
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [],
+   "dur": 3.97
+  },
+  {
+   "bg": "dark",
+   "head": "ADHESION",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🥛",
+      "name": "ADHESION",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480,
+      "label": "SECOND",
+      "labelCol": [
+       255,
+       150,
+       30
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "രണ്ടാമത്തേത്, **അഡ്ഹീഷൻ.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 1.74
+  },
+  {
+   "bg": "light",
+   "head": "DIFFERENT MATERIALS ATTRACT",
+   "visual": {
+    "type": "mol",
+    "mode": "adh"
+   },
+   "captions": [
+    "**വ്യത്യസ്ത വസ്തുക്കളുടെ** തന്മാത്രകൾ",
+    "തമ്മിലുള്ള **ആകർഷണമാണിത്.**"
+   ],
+   "capAt": [
+    0,
+    1.6
+   ],
+   "sfx": [],
+   "dur": 3.24
+  },
+  {
+   "bg": "dark",
+   "head": "WATER STICKS TO GLASS",
+   "visual": {
+    "type": "glass",
+    "mode": "water",
+    "tag": "ADHESION",
+    "tagCol": [
+     255,
+     150,
+     30
+    ]
+   },
+   "captions": [
+    "**വെള്ളം** ഗ്ലാസിന്റെ ഭിത്തിയിൽ",
+    "പറ്റിപ്പിടിക്കുന്നത് **അഡ്ഹീഷൻ** കാരണമാണ്."
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [],
+   "dur": 3.89
+  },
+  {
+   "bg": "light",
+   "head": "ADHESION > COHESION",
+   "visual": {
+    "type": "glass",
+    "mode": "water",
+    "tag": "ADHESION > COHESION",
+    "tagCol": [
+     255,
+     150,
+     30
+    ]
+   },
+   "captions": [
+    "ഗ്ലാസിൽ വെള്ളത്തിന്റെ **അഡ്ഹീഷൻ**",
+    "**കൊഹീഷനേക്കാൾ കൂടുതലായതുകൊണ്ടാണ്**",
+    "അരികിൽ വെള്ളം **മുകളിലേക്ക് കയറുന്നത്.**"
+   ],
+   "capAt": [
+    0,
+    1.8,
+    3.9
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 5.86
+  },
+  {
+   "bg": "dark",
+   "head": "MERCURY STAYS ROUNDED",
+   "visual": {
+    "type": "glass",
+    "mode": "compare"
+   },
+   "captions": [
+    "എന്നാൽ **മെർക്കുറിയിൽ** **കൊഹീഷനാണ് കൂടുതൽ,**",
+    "അതുകൊണ്ട് മെർക്കുറി ഗ്ലാസിൽ പറ്റിപ്പിടിക്കാതെ **ഉരുണ്ട് നിൽക്കുന്നു.**"
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 6.11
+  },
+  {
+   "bg": "light",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "💧",
+      "name": "SAME",
+      "label": "COHESION",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     },
+     {
+      "icon": "🥛",
+      "name": "DIFFERENT",
+      "label": "ADHESION",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**ഓർക്കുക:** ഒരേ തരം തമ്മിൽ **കൊഹീഷൻ,**",
+    "വ്യത്യസ്ത തരം തമ്മിൽ **അഡ്ഹീഷൻ!**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.49
+  },
+  {
+   "bg": "dark",
+   "head": "PLANTS USE BOTH",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🌱",
+      "name": "PLANTS",
+      "nameCol": [
+       80,
+       210,
+       120
+      ],
+      "glow": [
+       120,
+       230,
+       150
+      ],
+      "size": 480,
+      "label": "BOTH FORCES HELP",
+      "labelCol": [
+       80,
+       210,
+       120
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**ചെടികൾ** വേരിൽ നിന്ന് വെള്ളം",
+    "മുകളിലേക്ക് വലിക്കുന്നതിലും **ഈ രണ്ട് ബലങ്ങൾക്കും** പങ്കുണ്ട്."
+   ],
+   "capAt": [
+    0,
+    2.4
+   ],
+   "sfx": [],
+   "dur": 5.75
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.53
+  }
+ ]
+}
