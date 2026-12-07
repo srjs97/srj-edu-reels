@@ -1,0 +1,679 @@
+{
+ "style": "explainer",
+ "topicNo": 36,
+ "thingA": "EVAPORATION",
+ "thingB": "BOILING",
+ "colA": [
+  60,
+  150,
+  245
+ ],
+ "colB": [
+  240,
+  70,
+  70
+ ],
+ "voice": "voice/036.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "WET CLOTH DRIES",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "👕",
+      "name": "WET CLOTH",
+      "label": "DRIES",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     },
+     {
+      "icon": "🍲",
+      "name": "WATER",
+      "label": "NO BOILING",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**നനഞ്ഞ തുണി** വെയിലത്ത് ഇട്ടാൽ ഉണങ്ങും,",
+    "പക്ഷേ അതിൽ വെള്ളം **തിളയ്ക്കുന്നില്ല.**"
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 4.32
+  },
+  {
+   "bg": "light",
+   "head": "WHY?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🤔",
+      "name": "WHY?",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 520
+     }
+    ]
+   },
+   "captions": [
+    "ഇത് **എങ്ങനെ** സംഭവിക്കുന്നു?"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 1.99
+  },
+  {
+   "bg": "dark",
+   "head": "TWO WAYS TO BECOME VAPOUR",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "💨",
+      "name": "EVAPORATION",
+      "label": "SURFACE",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 380
+     },
+     {
+      "icon": "♨️",
+      "name": "BOILING",
+      "label": "THROUGHOUT",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ],
+      "size": 380
+     }
+    ]
+   },
+   "captions": [
+    "ഇതിന് പിന്നിൽ **രണ്ട് രീതികളുണ്ട്,**",
+    "**ബാഷ്പീകരണവും** **തിളയ്ക്കലും.**"
+   ],
+   "capAt": [
+    0,
+    2.2,
+    3.6
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.37
+  },
+  {
+   "bg": "light",
+   "head": "EVAPORATION",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💨",
+      "name": "EVAPORATION",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "FIRST",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യത്തേത്, **ബാഷ്പീകരണം.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 2.02
+  },
+  {
+   "bg": "dark",
+   "head": "ONLY AT THE SURFACE",
+   "visual": {
+    "type": "evap",
+    "tag": "ONLY AT THE SURFACE"
+   },
+   "captions": [
+    "ദ്രാവകത്തിന്റെ **ഉപരിതലത്തിൽ മാത്രം**",
+    "നടക്കുന്ന പ്രക്രിയയാണിത്."
+   ],
+   "capAt": [
+    0,
+    1.6
+   ],
+   "sfx": [],
+   "dur": 3.49
+  },
+  {
+   "bg": "light",
+   "head": "AT ANY TEMPERATURE",
+   "visual": {
+    "type": "evap",
+    "tag": "AT ANY TEMPERATURE"
+   },
+   "captions": [
+    "**ഏത് താപനിലയിലും** ഇത് നടക്കും."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 2.16
+  },
+  {
+   "bg": "dark",
+   "head": "FAST MOLECULES ESCAPE",
+   "visual": {
+    "type": "evap",
+    "tag": "FAST MOLECULES ESCAPE"
+   },
+   "captions": [
+    "വെള്ളത്തിന്റെ **ഉപരിതലത്തിലുള്ള** ചില തന്മാത്രകൾ",
+    "വേഗത കൂടി **വായുവിലേക്ക് രക്ഷപ്പെടുന്നു.**"
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [],
+   "dur": 4.87
+  },
+  {
+   "bg": "light",
+   "head": "BOILING",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "♨️",
+      "name": "BOILING",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ],
+      "size": 480,
+      "label": "SECOND",
+      "labelCol": [
+       240,
+       70,
+       70
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "രണ്ടാമത്തേത്, **തിളയ്ക്കൽ.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "riser",
+     0.2,
+     0.3
+    ]
+   ],
+   "dur": 1.78
+  },
+  {
+   "bg": "dark",
+   "head": "THROUGHOUT THE LIQUID",
+   "visual": {
+    "type": "boil",
+    "tag": "THROUGHOUT THE LIQUID"
+   },
+   "captions": [
+    "ദ്രാവകത്തിന്റെ **ഉള്ളിലുടനീളം** നടക്കുന്ന",
+    "പ്രക്രിയയാണിത്."
+   ],
+   "capAt": [
+    0,
+    1.6
+   ],
+   "sfx": [],
+   "dur": 3.23
+  },
+  {
+   "bg": "light",
+   "head": "ONLY AT BOILING POINT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🌡️",
+      "name": "BOILING POINT",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ],
+      "size": 480,
+      "label": "ONLY THERE",
+      "labelCol": [
+       240,
+       70,
+       70
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇത് നടക്കുന്നത് **തിളനിലയിൽ** മാത്രമാണ്."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 2.58
+  },
+  {
+   "bg": "dark",
+   "head": "WATER BOILS AT 100°C",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "🌡️",
+      "name": "100 °C",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ],
+      "size": 480,
+      "label": "WATER, NORMAL PRESSURE",
+      "labelCol": [
+       240,
+       70,
+       70
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "സാധാരണ മർദ്ദത്തിൽ വെള്ളത്തിന്റെ തിളനില",
+    "**നൂറ് ഡിഗ്രി സെൽഷ്യസ്** ആണ്."
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [],
+   "dur": 3.9
+  },
+  {
+   "bg": "light",
+   "head": "BUBBLES FROM INSIDE",
+   "visual": {
+    "type": "boil",
+    "tag": "BUBBLES FROM INSIDE"
+   },
+   "captions": [
+    "അപ്പോൾ വെള്ളത്തിനുള്ളിൽ നിന്നുതന്നെ",
+    "**നീരാവിയുടെ കുമിളകൾ** ഉയർന്നുവരുന്നു."
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [],
+   "dur": 4.06
+  },
+  {
+   "bg": "dark",
+   "head": "BOILING IS FAST",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "♨️",
+      "name": "BOILING",
+      "label": "FAST",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ]
+     },
+     {
+      "icon": "💨",
+      "name": "EVAPORATION",
+      "label": "SLOW",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "തിളയ്ക്കുമ്പോൾ **വേഗത്തിൽ** നീരാവി ഉണ്ടാകും,",
+    "ബാഷ്പീകരണം **പതുക്കെയാണ്.**"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [],
+   "dur": 4.13
+  },
+  {
+   "bg": "light",
+   "head": "EVAPORATION COOLS",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "❄️",
+      "name": "COOLING",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "EVAPORATION",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ബാഷ്പീകരണം ദ്രാവകത്തെ **തണുപ്പിക്കുകയും** ചെയ്യും."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.12
+  },
+  {
+   "bg": "dark",
+   "head": "SWEAT DRIES, BODY COOLS",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "💦",
+      "name": "SWEAT",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 480,
+      "label": "BODY COOLS",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**വിയർപ്പ്** ഉണങ്ങുമ്പോൾ",
+    "ശരീരം തണുക്കുന്നത് അതുകൊണ്ടാണ്."
+   ],
+   "capAt": [
+    0,
+    1.6
+   ],
+   "sfx": [],
+   "dur": 3.98
+  },
+  {
+   "bg": "light",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "💨",
+      "name": "SURFACE",
+      "label": "EVAPORATION",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       130,
+       180,
+       255
+      ],
+      "size": 380
+     },
+     {
+      "icon": "♨️",
+      "name": "THROUGHOUT",
+      "label": "BOILING",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       150,
+       130
+      ],
+      "size": 380
+     }
+    ]
+   },
+   "captions": [
+    "**ഓർക്കുക:** ഉപരിതലത്തിൽ മാത്രം **ബാഷ്പീകരണം,**",
+    "ഉള്ളിലുടനീളം **തിളയ്ക്കൽ!**"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 3.78
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 6.17
+  }
+ ]
+}
