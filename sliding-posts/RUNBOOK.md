@@ -3,7 +3,7 @@
 Runs once a day at about 9:30 PM IST in a fresh session. Goal: take the next topic from the Google Sheet "Days_Poll_Topics" (id 1AkOLTOcld3VlXaowb8qmUxx8iKof3FFPqSpWQizP4l4, tab 1000_Topics, columns A Day, B Subject/Category, C Poll Topic, D Comment Hook Type, E Status), make ONE 10-slide "10 PSC Facts" carousel and ONE daily poll, and schedule them in Buffer for the next day on Instagram and Facebook.
 
 ## Slots (IST)
-Let D = today's date in IST. Carousel at (D+1) 10:00 AM, poll at (D+1) 6:00 PM. Both on Instagram (id 6b05ce018541f09ecb8d735d) and Facebook (id 6b05ce598541f09ecb8d768f). Organization "My organization" id 6b05ccaa5c3cdf93679ea380. Do NOT touch YouTube.
+Let D = today's date in IST. Carousel at (D+1) 8:00 AM, poll at (D+1) 4:00 PM (changed from 10 AM and 6 PM by Suraj on 2026-12-07). Both on Instagram (id 6b05ce018541f09ecb8d735d) and Facebook (id 6b05ce598541f09ecb8d768f). Organization "My organization" id 6b05ccaa5c3cdf93679ea380. Do NOT touch YouTube.
 Before creating anything, `list_posts` (scheduled) for those exact slots on both channels. If a slot already has a post, skip it. Never duplicate.
 
 ## Steps
