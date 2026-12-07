@@ -1,6 +1,6 @@
 # SRJ EDU APP – Daily Kerala PSC News & Updates runbook
 
-Runs daily at 8:00 PM IST (scheduled task, fresh session). Goal: ONE verified Kerala PSC / Kerala govt-job update, as a 1080x1350 Malayalam news graphic, scheduled in Buffer on Instagram + Facebook for **20:30 IST the same evening** (D = today's date in IST).
+Runs daily at 8:00 PM IST (scheduled task, fresh session). Goal: ONE verified Kerala PSC / Kerala govt-job update, as a 1080x1350 Malayalam news graphic, scheduled in Buffer on Instagram + Facebook for **22:00 IST the same night** (D = today's date in IST).
 Set up 2026-12-01 at Suraj's request. Suraj approved auto-scheduling for this slot; do not ask again.
 
 ## Hard rules
@@ -43,14 +43,14 @@ Set up 2026-12-01 at Suraj's request. Suraj approved auto-scheduling for this sl
    ```
    For a news report source write `(റിപ്പോർട്ട്: <outlet>)` instead of "ഔദ്യോഗിക വിവരം".
 8. **Buffer** (org "My organization" 6b05ccaa5c3cdf93679ea380, Asia/Kolkata):
-   - `list_posts` status scheduled. If a post with `psc-news/images/` already exists at D 20:30, stop (already done).
+   - `list_posts` status scheduled. If a post with `psc-news/images/` already exists at D 22:00, stop (already done).
    - Count scheduled posts per channel: free plan = max 10 per channel. If a channel already has 10, skip that channel and report it as skipped (never delete or move posts).
-   - `create_post`, schedulingType automatic, mode customScheduled, dueAt `D T20:30:00+05:30`:
+   - `create_post`, schedulingType automatic, mode customScheduled, dueAt `D T22:00:00+05:30`:
      - Instagram srj_edu_app 6b05ce018541f09ecb8d735d, metadata {instagram:{type:"post",shouldShareToFeed:true}}
      - Facebook page 6b05ce598541f09ecb8d768f, metadata {facebook:{type:"post"}}
      - asset image url = raw URL, altText = short English description.
-   - If the run is so late that 20:30 has passed (or is < 5 min away), use the next quarter hour that is at least 10 min ahead and report the changed time.
+   - If the run is so late that 22:00 has passed (or is < 5 min away), use the next quarter hour that is at least 10 min ahead and report the changed time.
    - Verify both posts show status "scheduled" with the right dueAt.
-9. **Tracker**: append one row to Google Sheet MASTER TRACKER (id 1CrtGdllAutSYPUEAPgZ4y2cRIY2iY4-PpipS4MOtWa8, range `MASTER TRACKER!A:O`): Date `DD Mon YYYY`, `SRJ Education`, `PSC News`, Topic (headline), `Instagram + Facebook`, `Written`, `Ready`, Schedule Date, Publish Status `Scheduled` only if verified (else `Not Scheduled`), Post Link blank, Notes (summary, official URL, caption, Buffer IDs, skipped channels), `SCHEDULED`/`READY` (or `READY`/`DRAFT` if not scheduled), `IG + FB 8:30 PM`, `psc-news/LOG.md (repo srj-edu-reels)`.
+9. **Tracker**: append one row to Google Sheet MASTER TRACKER (id 1CrtGdllAutSYPUEAPgZ4y2cRIY2iY4-PpipS4MOtWa8, range `MASTER TRACKER!A:O`): Date `DD Mon YYYY`, `SRJ Education`, `PSC News`, Topic (headline), `Instagram + Facebook`, `Written`, `Ready`, Schedule Date, Publish Status `Scheduled` only if verified (else `Not Scheduled`), Post Link blank, Notes (summary, official URL, caption, Buffer IDs, skipped channels), `SCHEDULED`/`READY` (or `READY`/`DRAFT` if not scheduled), `IG + FB 10:00 PM`, `psc-news/LOG.md (repo srj-edu-reels)`.
 10. **LOG.md**: append the entry (date, tag, headline, official URL, why selected, Buffer IDs/status), commit + push.
 11. **Final message** (short internal report, plain text): Date; News selected; Official source link; Why selected; Caption; Publishing status (Buffer verified / skipped channels / skipped day and why); Scheduled date and time. Attach nothing else.
