@@ -3,8 +3,9 @@
 Run once a day at about 8:47 PM IST (fresh session). Goal: create the next 3 Kerala PSC current affairs MCQ posts and schedule them in Buffer on Instagram and Facebook.
 
 ## Slots (IST) – one MCQ per slot, both Instagram and Facebook
-Let D = today's date in IST. New set = Q1 at (D+1) 1:00 PM, Q2 at (D+1) 5:00 PM, Q3 at (D+2) 8:00 AM.
-Before creating anything, check Buffer `list_posts` (scheduled) for these exact slots. If a slot already has a post, skip it. Never create duplicates.
+Daily slots since 2026-12-07 (Suraj): 6:00 AM, 12:00 PM (noon), 5:00 PM. Older sets used 8 AM / 1 PM / 5 PM; do not touch their already scheduled posts.
+New set = the next three free slots in the sequence 6 AM, 12 PM, 5 PM after the LAST scheduled current affairs post (look at Buffer `list_posts`, scheduled, Instagram and Facebook, posts whose text contains "#CurrentAffairs"; ignore sliding post, reel and maths posts). Normally that means all three slots of tomorrow (D+1) in order Q1 6 AM, Q2 12 PM, Q3 5 PM. Never schedule in the past and never put two current affairs posts in one slot.
+Before creating anything, re-check Buffer for these exact slots. If a slot already has a current affairs post, skip it. Never create duplicates.
 
 ## Steps
 1. Read `current-affairs/LOG.md` (all earlier questions; no repeats of topics or answers) and note the last logged question's answer: it goes at the top of Q1's caption.
