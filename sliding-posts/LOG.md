@@ -70,10 +70,11 @@ Poll: "നെഹ്‌റുവിന്റെ ലക്ഷ്യപ്രമേ
 Sources: constitutionofindia.net "This Month in Constitution-Making (January 1947)"; constitutionofindia.net CAD 16 and 17 Dec 1946; GKToday "Objectives Resolution"; Vajiram & Ravi "Objective Resolution"; Unacademy BPSC "Objective Resolution of the Constituent Assembly"; Odisha Review Jan 2014 (pp 29-31); Wikipedia "Preamble to the Constitution of India"; bharatnotes.com "Objectives Resolution".
 Buffer: carousel IG 6b16d9d1b0836c702cff2263, FB 6b16d9ddb0836c702cff2873; poll IG 6b16d9e9d2b93f464ce39a37, FB 6b16d9ea6e5e5c39660b4d06.
 
-## Day 14 – Kerala Geography & Rivers: Largest vs smallest district (for 2026-12-09) – NOT SCHEDULED, Buffer upload_asset blocked (connector needs reconnect with more permissions)
+## Day 14 – Kerala Geography & Rivers: Largest vs smallest district (scheduled for 2026-12-09)
 Images pushed: sliding-posts/images/2026-12-09-s01..s10.png and -poll.png. Intended slots: carousel 8:00 AM, poll 4:00 PM IST, IG + FB.
 Facts: largest = Idukki (~4,612 km²) since Sept 2023 gazette notification moving Kuttampuzha (Ernakulam) land to Edamalakkudy; Palakkad now 2nd (~4,482); earlier Palakkad largest after Kuttampuzha was moved to Ernakulam (sheet topic text "Palakkad largest" is outdated); smallest = Alappuzha (~1,414); smallest four Alappuzha 1,415, Kasaragod 1,989, Wayanad 2,130, Thiruvananthapuram 2,189; Malappuram 3rd largest (3,554); most populous Malappuram (41,12,920, 2011); least populous Wayanad (8,17,420).
 Dropped: population density extremes (sources conflict TVM vs Alappuzha vs Malappuram), exact year of Kuttampuzha transfer (1997 vs 1998), Idukki 4,356 (outdated).
 Poll: "വിസ്തീർണ്ണത്തിൽ കേരളത്തിലെ ഏറ്റവും ചെറിയ ജില്ല ഏത്?" A) Wayanad B) Alappuzha C) Kasaragod D) Thiruvananthapuram. CORRECT: B) Alappuzha (top of Day 15's poll caption: Alappuzha ~1,414 km² is smallest by area; Wayanad is least populous).
 Sources: Wikipedia List of districts of Kerala; Wikipedia Alappuzha, Idukki, Palakkad districts; Testbook Districts of Kerala; Asianet Newsable "Idukki regains status of largest district"; inkl/Onmanorama "Idukki once again becomes the biggest district"; GKToday (2011 population).
 Previous poll answer line used in draft caption: Day 13 = C) 22 January 1947.
+Buffer (scheduled after connector reconnect, 8 Dec ~9:47 PM IST): carousel 8:00 AM IG 6b182d9bebda253c6404812b, FB 6b182d9b5f2570310379dd30; poll 4:00 PM IG 6b182d9b4e4e60248b511132, FB 6b182d9c4e4e60248b511183. Note: Buffer now needs images uploaded via upload_asset (asset id), URL sources are rejected.
