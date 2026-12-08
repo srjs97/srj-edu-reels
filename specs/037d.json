@@ -1,0 +1,440 @@
+{
+ "style": "explainer",
+ "topicNo": 37,
+ "thingA": "DOPPLER EFFECT",
+ "thingB": "SONIC BOOM",
+ "colA": [
+  60,
+  150,
+  245
+ ],
+ "colB": [
+  240,
+  70,
+  70
+ ],
+ "voice": "voice/037.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\ud83d\ude91",
+      "name": "AMBULANCE",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "SIREN",
+      "labelCol": [
+       60,
+       150,
+       245
+      ]
+     },
+     {
+      "icon": "\u2708\ufe0f",
+      "name": "JET",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "BOOM",
+      "labelCol": [
+       240,
+       70,
+       70
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d06\u0d02\u0d2c\u0d41\u0d32\u0d7b\u0d38\u0d4d** \u0d05\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d35\u0d30\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e \u0d38\u0d48\u0d31\u0d7a \u0d15\u0d42\u0d7c\u0d24\u0d4d\u0d24\u0d24\u0d3e\u0d2f\u0d41\u0d02,",
+    "\u0d26\u0d42\u0d30\u0d47\u0d15\u0d4d\u0d15\u0d4d \u0d2a\u0d4b\u0d15\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e **\u0d24\u0d3e\u0d34\u0d4d\u0d28\u0d4d\u0d28\u0d24\u0d3e\u0d2f\u0d41\u0d02** \u0d24\u0d4b\u0d28\u0d4d\u0d28\u0d3f\u0d2f\u0d3f\u0d1f\u0d4d\u0d1f\u0d41\u0d23\u0d4d\u0d1f\u0d4b?"
+   ],
+   "capAt": [
+    0,
+    3.3
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 6.7,
+   "head": "AMBULANCE SIREN"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udd0a",
+      "name": "DOPPLER",
+      "nameCol": [
+       255,
+       150,
+       30
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "EFFECT",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "size": 500
+     }
+    ]
+   },
+   "captions": [
+    "\u0d05\u0d24\u0d3f\u0d28\u0d4d \u0d2a\u0d3f\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d46 \u0d36\u0d3e\u0d38\u0d4d\u0d24\u0d4d\u0d30\u0d02, **\u0d21\u0d4b\u0d2a\u0d4d\u0d32\u0d7c \u0d07\u0d2b\u0d15\u0d4d\u0d1f\u0d4d.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 3.4,
+   "head": "DOPPLER EFFECT"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "dop",
+    "mode": "toward"
+   },
+   "captions": [
+    "\u0d36\u0d2c\u0d4d\u0d26 \u0d38\u0d4d\u0d30\u0d4b\u0d24\u0d38\u0d4d\u0d38\u0d4d **\u0d05\u0d1f\u0d41\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d4d** \u0d28\u0d40\u0d19\u0d4d\u0d19\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e",
+    "\u0d24\u0d30\u0d02\u0d17\u0d19\u0d4d\u0d19\u0d7e **\u0d1e\u0d46\u0d30\u0d41\u0d19\u0d4d\u0d19\u0d41\u0d28\u0d4d\u0d28\u0d41.**"
+   ],
+   "capAt": [
+    0,
+    3.0
+   ],
+   "sfx": [],
+   "dur": 5.9,
+   "head": "SOURCE MOVES CLOSER"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "dop",
+    "mode": "toward",
+    "tag": "HIGHER PITCH"
+   },
+   "captions": [
+    "**\u0d06\u0d35\u0d43\u0d24\u0d4d\u0d24\u0d3f \u0d15\u0d42\u0d1f\u0d41\u0d02,**",
+    "\u0d36\u0d2c\u0d4d\u0d26\u0d02 **\u0d15\u0d42\u0d7c\u0d24\u0d4d\u0d24\u0d24\u0d3e\u0d15\u0d41\u0d02.**"
+   ],
+   "capAt": [
+    0,
+    1.8
+   ],
+   "sfx": [],
+   "dur": 3.7,
+   "head": "HIGHER FREQUENCY"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "dop",
+    "mode": "away",
+    "tag": "LOWER PITCH"
+   },
+   "captions": [
+    "\u0d05\u0d15\u0d28\u0d4d\u0d28\u0d41 \u0d2a\u0d4b\u0d15\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e \u0d24\u0d30\u0d02\u0d17\u0d19\u0d4d\u0d19\u0d7e **\u0d35\u0d32\u0d3f\u0d2f\u0d41\u0d28\u0d4d\u0d28\u0d41,**",
+    "\u0d36\u0d2c\u0d4d\u0d26\u0d02 **\u0d24\u0d3e\u0d34\u0d4d\u0d28\u0d4d\u0d28\u0d24\u0d3e\u0d15\u0d41\u0d02.**"
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "sfx": [],
+   "dur": 4.8,
+   "head": "SOURCE MOVES AWAY"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\ude80",
+      "name": "FASTER?",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "THAN SOUND",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d35\u0d47\u0d17\u0d24 **\u0d36\u0d2c\u0d4d\u0d26\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d3e\u0d7e** \u0d15\u0d42\u0d1f\u0d3f\u0d2f\u0d3e\u0d32\u0d4b?"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.4
+    ]
+   ],
+   "dur": 4.0,
+   "head": "FASTER THAN SOUND?"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "number",
+    "items": [
+     {
+      "icon": "\ud83d\udd0a",
+      "value": 343,
+      "suffix": " m/s",
+      "label": "\u0d36\u0d2c\u0d4d\u0d26\u0d24\u0d4d\u0d24\u0d3f\u0d28\u0d4d\u0d31\u0d46 \u0d35\u0d47\u0d17\u0d24 (\u0d35\u0d3e\u0d2f\u0d41\u0d35\u0d3f\u0d7d)"
+     }
+    ]
+   },
+   "captions": [
+    "\u0d35\u0d3e\u0d2f\u0d41\u0d35\u0d3f\u0d7d \u0d36\u0d2c\u0d4d\u0d26\u0d02 \u0d38\u0d46\u0d15\u0d4d\u0d15\u0d7b\u0d21\u0d3f\u0d7d \u0d0f\u0d15\u0d26\u0d47\u0d36\u0d02",
+    "**343 \u0d2e\u0d40\u0d31\u0d4d\u0d31\u0d7c** \u0d38\u0d1e\u0d4d\u0d1a\u0d30\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+   ],
+   "capAt": [
+    0,
+    2.4
+   ],
+   "sfx": [],
+   "dur": 5.5,
+   "head": "SPEED OF SOUND"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "boom",
+    "cone": false
+   },
+   "captions": [
+    "\u0d1c\u0d46\u0d31\u0d4d\u0d31\u0d4d **\u0d36\u0d2c\u0d4d\u0d26\u0d24\u0d4d\u0d24\u0d47\u0d15\u0d4d\u0d15\u0d3e\u0d7e \u0d35\u0d47\u0d17\u0d24\u0d4d\u0d24\u0d3f\u0d7d** \u0d2a\u0d31\u0d28\u0d4d\u0d28\u0d3e\u0d7d,",
+    "\u0d24\u0d30\u0d02\u0d17\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d **\u0d2e\u0d41\u0d28\u0d4d\u0d28\u0d4b\u0d1f\u0d4d\u0d1f\u0d4d \u0d13\u0d1f\u0d3f** \u0d30\u0d15\u0d4d\u0d37\u0d2a\u0d4d\u0d2a\u0d46\u0d1f\u0d3e\u0d28\u0d3e\u0d35\u0d3f\u0d32\u0d4d\u0d32."
+   ],
+   "capAt": [
+    0,
+    3.1
+   ],
+   "sfx": [],
+   "dur": 6.2,
+   "head": "JET OUTRUNS THE WAVES"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "boom",
+    "cone": true,
+    "tag": "SHOCK WAVE"
+   },
+   "captions": [
+    "\u0d05\u0d35 \u0d12\u0d28\u0d4d\u0d28\u0d3f\u0d1a\u0d4d\u0d1a\u0d41 \u0d15\u0d42\u0d1f\u0d3f **\u0d37\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d35\u0d47\u0d35\u0d4d** \u0d06\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.6,
+     0.4
+    ]
+   ],
+   "dur": 3.9,
+   "head": "SHOCK WAVE"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udca5",
+      "name": "SONIC BOOM",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "\u0d07\u0d1f\u0d3f\u0d2e\u0d41\u0d34\u0d15\u0d4d\u0d15\u0d02",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d06 \u0d37\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d35\u0d47\u0d35\u0d4d \u0d1a\u0d46\u0d35\u0d3f\u0d2f\u0d3f\u0d7d \u0d0e\u0d24\u0d4d\u0d24\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e",
+    "\u0d07\u0d1f\u0d3f\u0d2e\u0d41\u0d34\u0d15\u0d4d\u0d15\u0d02 \u0d2a\u0d4b\u0d32\u0d46 **\u0d38\u0d4b\u0d23\u0d3f\u0d15\u0d4d \u0d2c\u0d42\u0d02.**"
+   ],
+   "capAt": [
+    0,
+    2.9
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 5.9,
+   "head": "SONIC BOOM"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\ude91",
+      "name": "DOPPLER",
+      "nameCol": [
+       60,
+       150,
+       245
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "PITCH CHANGES",
+      "labelCol": [
+       60,
+       150,
+       245
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d13\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d35\u0d46\u0d15\u0d4d\u0d15\u0d3e\u0d02:** \u0d21\u0d4b\u0d2a\u0d4d\u0d32\u0d7c \u0d07\u0d2b\u0d15\u0d4d\u0d1f\u0d4d",
+    "\u0d36\u0d2c\u0d4d\u0d26\u0d24\u0d4d\u0d24\u0d3f\u0d28\u0d4d\u0d31\u0d46 **\u0d2a\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d** \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d41\u0d28\u0d4d\u0d28\u0d41."
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [],
+   "dur": 4.07,
+   "head": "REMEMBER"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udca5",
+      "name": "SONIC BOOM",
+      "nameCol": [
+       240,
+       70,
+       70
+      ],
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "SHOCK WAVE",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d38\u0d4b\u0d23\u0d3f\u0d15\u0d4d \u0d2c\u0d42\u0d02,** \u0d36\u0d2c\u0d4d\u0d26\u0d24\u0d4d\u0d24\u0d46 \u0d2e\u0d31\u0d3f\u0d15\u0d1f\u0d15\u0d4d\u0d15\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e",
+    "\u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d15\u0d41\u0d28\u0d4d\u0d28 **\u0d37\u0d4b\u0d15\u0d4d\u0d15\u0d4d \u0d35\u0d47\u0d35\u0d4d.**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "sfx": [],
+   "dur": 4.53,
+   "head": "REMEMBER"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.37
+  }
+ ]
+}
