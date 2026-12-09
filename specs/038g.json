@@ -1,0 +1,473 @@
+{
+ "style": "explainer",
+ "topicNo": 38,
+ "thingA": "LUMINOUS",
+ "thingB": "NON-LUMINOUS",
+ "colA": [
+  255,
+  200,
+  40
+ ],
+ "colB": [
+  110,
+  150,
+  255
+ ],
+ "voice": "voice/038.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\u2600\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "LUMINOUS",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     },
+     {
+      "icon": "\ud83c\udf19",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "NON-LUMINOUS",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "\u0d30\u0d3e\u0d24\u0d4d\u0d30\u0d3f\u0d2f\u0d3f\u0d7d \u0d24\u0d3f\u0d33\u0d19\u0d4d\u0d19\u0d41\u0d28\u0d4d\u0d28 **\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b,**",
+    "\u0d38\u0d4d\u0d35\u0d28\u0d4d\u0d24\u0d2e\u0d3e\u0d2f\u0d3f **\u0d35\u0d46\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d02** \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41\u0d23\u0d4d\u0d1f\u0d4b?"
+   ],
+   "capAt": [
+    0,
+    2.4
+   ],
+   "sfx": [
+    [
+     "whoosh_down",
+     0.3,
+     0.5
+    ]
+   ],
+   "dur": 5.4,
+   "head": "LUMINOUS VS NON-LUMINOUS"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83c\udf19",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "OWN LIGHT? NO!",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d07\u0d32\u0d4d\u0d32!**",
+    "\u0d05\u0d24\u0d3e\u0d23\u0d4d \u0d07\u0d28\u0d4d\u0d28\u0d24\u0d4d\u0d24\u0d46 **\u0d30\u0d39\u0d38\u0d4d\u0d2f\u0d02.**"
+   ],
+   "capAt": [
+    0,
+    0.9
+   ],
+   "sfx": [
+    [
+     "boom",
+     0.2,
+     0.4
+    ]
+   ],
+   "dur": 3.0,
+   "head": "THE SECRET"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\u2600\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "LUMINOUS",
+      "nameCol": [
+       255,
+       200,
+       40
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d06\u0d26\u0d4d\u0d2f\u0d02, **\u0d32\u0d42\u0d2e\u0d3f\u0d28\u0d38\u0d4d** \u0d35\u0d38\u0d4d\u0d24\u0d41\u0d15\u0d4d\u0d15\u0d7e."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 2.6,
+   "head": "LUMINOUS"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "lum",
+    "mode": "emit",
+    "icon": "\u2600\ufe0f",
+    "tag": "OWN LIGHT"
+   },
+   "captions": [
+    "**\u0d38\u0d4d\u0d35\u0d28\u0d4d\u0d24\u0d2e\u0d3e\u0d2f\u0d3f** \u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d02 \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d35."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.0,
+   "head": "MAKES ITS OWN LIGHT"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\u2600\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "SUN",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     },
+     {
+      "icon": "\ud83d\udd26",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "TORCH",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     },
+     {
+      "icon": "\ud83d\udd6f\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "CANDLE",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d38\u0d42\u0d30\u0d4d\u0d2f\u0d7b, \u0d28\u0d15\u0d4d\u0d37\u0d24\u0d4d\u0d30\u0d19\u0d4d\u0d19\u0d7e,** \u0d1f\u0d4b\u0d7c\u0d1a\u0d4d\u0d1a\u0d4d,",
+    "**\u0d2e\u0d46\u0d34\u0d41\u0d15\u0d41\u0d24\u0d3f\u0d30\u0d3f, \u0d2e\u0d3f\u0d28\u0d4d\u0d28\u0d3e\u0d2e\u0d3f\u0d28\u0d4d\u0d28\u0d3f.**"
+   ],
+   "capAt": [
+    0,
+    3.4
+   ],
+   "sfx": [],
+   "dur": 6.1,
+   "head": "EXAMPLES"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udd26",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "VISIBLE IN DARK",
+      "labelCol": [
+       255,
+       150,
+       30
+      ],
+      "size": 460
+     }
+    ]
+   },
+   "captions": [
+    "\u0d07\u0d30\u0d41\u0d1f\u0d4d\u0d1f\u0d3f\u0d32\u0d41\u0d02 \u0d28\u0d2e\u0d41\u0d15\u0d4d\u0d15\u0d4d **\u0d15\u0d3e\u0d23\u0d3e\u0d02.**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 1.9,
+   "head": "SEEN IN THE DARK"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83c\udf19",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "NON-LUMINOUS",
+      "nameCol": [
+       110,
+       150,
+       255
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d07\u0d28\u0d3f, **\u0d28\u0d4b\u0d7a \u0d32\u0d42\u0d2e\u0d3f\u0d28\u0d38\u0d4d** \u0d35\u0d38\u0d4d\u0d24\u0d41\u0d15\u0d4d\u0d15\u0d7e."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 2.95,
+   "head": "NON-LUMINOUS"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "lum",
+    "mode": "none",
+    "icon": "\ud83c\udf19",
+    "tag": "NO OWN LIGHT"
+   },
+   "captions": [
+    "**\u0d38\u0d4d\u0d35\u0d28\u0d4d\u0d24\u0d2e\u0d3e\u0d2f\u0d3f** \u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d2e\u0d3f\u0d32\u0d4d\u0d32."
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 2.35,
+   "head": "NO OWN LIGHT"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83c\udf19",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "MOON",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "\ud83d\udcd6",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "BOOK",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "\ud83e\ude9e",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "MIRROR",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b, \u0d2a\u0d41\u0d38\u0d4d\u0d24\u0d15\u0d02,**",
+    "**\u0d2e\u0d47\u0d36, \u0d15\u0d23\u0d4d\u0d23\u0d3e\u0d1f\u0d3f.**"
+   ],
+   "capAt": [
+    0,
+    2.5
+   ],
+   "sfx": [],
+   "dur": 4.8,
+   "head": "EXAMPLES"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "lum",
+    "mode": "reflect",
+    "tag": "LIGHT BOUNCES"
+   },
+   "captions": [
+    "\u0d2e\u0d31\u0d4d\u0d31\u0d4a\u0d30\u0d41 \u0d38\u0d4d\u0d30\u0d4b\u0d24\u0d38\u0d4d\u0d38\u0d3f\u0d7d \u0d28\u0d3f\u0d28\u0d4d\u0d28\u0d41\u0d33\u0d4d\u0d33 **\u0d35\u0d46\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d02**",
+    "**\u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d2b\u0d32\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d** \u0d15\u0d23\u0d4d\u0d23\u0d3f\u0d32\u0d46\u0d24\u0d4d\u0d24\u0d41\u0d2e\u0d4d\u0d2a\u0d4b\u0d7e **\u0d15\u0d3e\u0d23\u0d41\u0d28\u0d4d\u0d28\u0d41.**"
+   ],
+   "capAt": [
+    0,
+    3.6
+   ],
+   "sfx": [],
+   "dur": 6.9,
+   "head": "REFLECTED LIGHT"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "lum",
+    "mode": "reflect",
+    "tag": "MOON = MIRROR FOR SUN"
+   },
+   "captions": [
+    "\u0d1a\u0d28\u0d4d\u0d26\u0d4d\u0d30\u0d7b \u0d24\u0d3f\u0d33\u0d19\u0d4d\u0d19\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d4d **\u0d38\u0d42\u0d30\u0d4d\u0d2f\u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d02**",
+    "\u0d2a\u0d4d\u0d30\u0d24\u0d3f\u0d2b\u0d32\u0d3f\u0d2a\u0d4d\u0d2a\u0d3f\u0d1a\u0d4d\u0d1a\u0d4d."
+   ],
+   "capAt": [
+    0,
+    1.9
+   ],
+   "sfx": [],
+   "dur": 3.75,
+   "head": "MOON'S SECRET"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "remember",
+    "text": "REMEMBER!",
+    "tag": "KEY IDEA"
+   },
+   "captions": [
+    "\u0d13\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d35\u0d46\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d12\u0d30\u0d41 **\u0d35\u0d30\u0d3f:**"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 2.35,
+   "head": "REMEMBER"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "LIGHT",
+      "OWN",
+      "BORROWED"
+     ],
+     [
+      "EXAMPLE",
+      "SUN",
+      "MOON"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**\u0d38\u0d4d\u0d35\u0d28\u0d4d\u0d24\u0d02** \u0d35\u0d46\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d02 \u0d32\u0d42\u0d2e\u0d3f\u0d28\u0d38\u0d4d,",
+    "**\u0d15\u0d1f\u0d02 \u0d35\u0d3e\u0d19\u0d4d\u0d19\u0d3f\u0d2f** \u0d35\u0d46\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d02 \u0d28\u0d4b\u0d7a \u0d32\u0d42\u0d2e\u0d3f\u0d28\u0d38\u0d4d."
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "sfx": [],
+   "dur": 5.0,
+   "head": "RECAP"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro"
+   },
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "capAt": [
+    0
+   ],
+   "sfx": [],
+   "dur": 3.4,
+   "head": null
+  }
+ ]
+}
