@@ -9,3 +9,4 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1824840f1c24f93e946316, FB 6b182
 1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) ദേശീയ പക്ഷി മയിൽ B) ദേശീയ ഗീതം എഴുതിയത് ഇഖ്ബാൽ C) ദേശീയഗാനം എഴുതിയത് ടാഗോർ D) ആദ്യ രാഷ്ട്രപതി രാജേന്ദ്രപ്രസാദ് | ANSWER B (Vande Mataram by Bankim Chandra Chatterjee) | image engage-images/2026-12-10-wrong.png
 2. 2:00 PM GUESS THE NUMBER | ഇന്ത്യയിൽ ആകെ എത്ര സംസ്ഥാനങ്ങളുണ്ട്? | A) 25 B) 28 C) 29 D) 30 | ANSWER B) 28 (plus 8 union territories) | image engage-images/2026-12-10-guess.png
 Next day's Post 1 caption starts with: B) 28. Post 2 caption starts with Post 1's answer B.
+Buffer (all status scheduled): Post1 10:00 IG 6b1976186e7abc6b9414625a, FB 6b19760d3a8bcfc4cfba6904; Post2 14:00 IG 6b1976196e7abc6b941462f6, FB 6b19760e1fe15e9203b903f9. IG channel id is now 6b18be005ead0a865d6555d2 (old one dead). Google Sheet not attempted.
