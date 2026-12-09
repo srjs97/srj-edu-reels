@@ -5,3 +5,7 @@
 2. 2:00 PM GUESS THE YEAR | ഇന്ത്യൻ ഭരണഘടന പ്രാബല്യത്തിൽ വന്ന വർഷം? | A) 1947 B) 1949 C) 1950 D) 1952 | ANSWER C) 1950 (26 Jan 1950; adopted 26 Nov 1949) | image engage-images/2026-12-09-guess.png
 Next day's Post 1 caption starts with: C) 1950. Post 2 caption starts with Post 1's answer B.
 Buffer (all status scheduled): Post1 10:00 IG 6b1824840f1c24f93e946316, FB 6b182485e263ac2910e33730; Post2 14:00 IG 6b1824850f1c24f93e94637b, FB 6b1824860f0d4432bc5ad2ba. Google Sheet not attempted this run.
+## 2026-12-10 (prepared 9 Dec)
+1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) ദേശീയ പക്ഷി മയിൽ B) ദേശീയ ഗീതം എഴുതിയത് ഇഖ്ബാൽ C) ദേശീയഗാനം എഴുതിയത് ടാഗോർ D) ആദ്യ രാഷ്ട്രപതി രാജേന്ദ്രപ്രസാദ് | ANSWER B (Vande Mataram by Bankim Chandra Chatterjee) | image engage-images/2026-12-10-wrong.png
+2. 2:00 PM GUESS THE NUMBER | ഇന്ത്യയിൽ ആകെ എത്ര സംസ്ഥാനങ്ങളുണ്ട്? | A) 25 B) 28 C) 29 D) 30 | ANSWER B) 28 (plus 8 union territories) | image engage-images/2026-12-10-guess.png
+Next day's Post 1 caption starts with: B) 28. Post 2 caption starts with Post 1's answer B.
