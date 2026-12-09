@@ -78,3 +78,11 @@ Poll: "വിസ്തീർണ്ണത്തിൽ കേരളത്തില
 Sources: Wikipedia List of districts of Kerala; Wikipedia Alappuzha, Idukki, Palakkad districts; Testbook Districts of Kerala; Asianet Newsable "Idukki regains status of largest district"; inkl/Onmanorama "Idukki once again becomes the biggest district"; GKToday (2011 population).
 Previous poll answer line used in draft caption: Day 13 = C) 22 January 1947.
 Buffer (scheduled after connector reconnect, 8 Dec ~9:47 PM IST): carousel 8:00 AM IG 6b182d9bebda253c6404812b, FB 6b182d9b5f2570310379dd30; poll 4:00 PM IG 6b182d9b4e4e60248b511132, FB 6b182d9c4e4e60248b511183. Note: Buffer now needs images uploaded via upload_asset (asset id), URL sources are rejected.
+
+## Day 15 – Indian & World Geography: Tropic of Cancer, 8 states (scheduled for 2026-12-10)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook.
+Facts: 23½° N; 8 states west to east: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram; Gujarat westernmost, Mizoram easternmost (Champhai); nearest city Udaipur (Tripura); West Bengal Krishnanagar (Nadia); Lohardaga (Jharkhand), Sonhat (Chhattisgarh), Shajapur (MP); Odisha and Manipur NOT on the line.
+Dropped: Jasdan as Gujarat town (Adda247 lists latitude 22.03°N, wrong), Rajasthan shortest / MP longest stretch (one source), Mahi crosses twice (one source), 15 m/yr southward drift (Wikipedia only), country count (16 vs 17 conflict), solstice date.
+Poll: "കർക്കടകരേഖ കടന്നുപോകാത്ത സംസ്ഥാനം ഏത്?" A) Chhattisgarh B) Odisha C) Tripura D) Jharkhand. CORRECT: B) Odisha (top of Day 16's poll caption: Odisha is not on the line; the 8 states are Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram).
+Sources: Adda247 School "Tropic of Cancer in India"; PSC Arivukal "Tropic of Cancer India"; Oliveboard "Tropic of Cancer in India"; Wikipedia "Tropic of Cancer"; Vajiram & Ravi UPSC page on the Tropic of Cancer; Byju's IAS "Tropic of Cancer passes through how many states".
+Buffer: carousel IG 6b197c870ec17deb39ec1ae3, FB 6b197c88448bb21b6592762b; poll IG 6b197c88c4488e01dbbee09d, FB 6b197c890ec17deb39ec1b69.
