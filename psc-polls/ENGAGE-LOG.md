@@ -14,3 +14,4 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1976186e7abc6b9414625a, FB 6b197
 1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) ജലത്തിന്റെ തിളനില 100°C B) ഹൃദയത്തിന് 4 അറകൾ C) പാൻക്രിയാസ് ഇൻസുലിൻ നൽകുന്നു D) രക്തഗ്രൂപ്പ് കണ്ടെത്തിയത് ജെന്നർ | ANSWER D (ABO blood groups discovered by Karl Landsteiner) | image engage-images/2026-12-11-wrong.png
 2. 2:00 PM GUESS THE NUMBER | മുതിർന്ന മനുഷ്യന്റെ അസ്ഥികളുടെ എണ്ണം? | A) 106 B) 306 C) 206 D) 256 | ANSWER C) 206 | image engage-images/2026-12-11-guess.png
 Next day's Post 1 caption starts with: C) 206. Post 2 caption starts with Post 1's answer D.
+Buffer (all status scheduled): Post1 10:00 IG 6b1ac79c4657cc04eb4c732f, FB 6b1ac79da2cffc165e66e931; Post2 14:00 IG 6b1ac79d4657cc04eb4c7330, FB 6b1ac79dcf3de2e731286c74. Google Sheet not attempted.
