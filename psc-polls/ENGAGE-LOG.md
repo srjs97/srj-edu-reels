@@ -10,3 +10,7 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1824840f1c24f93e946316, FB 6b182
 2. 2:00 PM GUESS THE NUMBER | ഇന്ത്യയിൽ ആകെ എത്ര സംസ്ഥാനങ്ങളുണ്ട്? | A) 25 B) 28 C) 29 D) 30 | ANSWER B) 28 (plus 8 union territories) | image engage-images/2026-12-10-guess.png
 Next day's Post 1 caption starts with: B) 28. Post 2 caption starts with Post 1's answer B.
 Buffer (all status scheduled): Post1 10:00 IG 6b1976186e7abc6b9414625a, FB 6b19760d3a8bcfc4cfba6904; Post2 14:00 IG 6b1976196e7abc6b941462f6, FB 6b19760e1fe15e9203b903f9. IG channel id is now 6b18be005ead0a865d6555d2 (old one dead). Google Sheet not attempted.
+## 2026-12-11 (prepared 10 Dec)
+1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) ജലത്തിന്റെ തിളനില 100°C B) ഹൃദയത്തിന് 4 അറകൾ C) പാൻക്രിയാസ് ഇൻസുലിൻ നൽകുന്നു D) രക്തഗ്രൂപ്പ് കണ്ടെത്തിയത് ജെന്നർ | ANSWER D (ABO blood groups discovered by Karl Landsteiner) | image engage-images/2026-12-11-wrong.png
+2. 2:00 PM GUESS THE NUMBER | മുതിർന്ന മനുഷ്യന്റെ അസ്ഥികളുടെ എണ്ണം? | A) 106 B) 306 C) 206 D) 256 | ANSWER C) 206 | image engage-images/2026-12-11-guess.png
+Next day's Post 1 caption starts with: C) 206. Post 2 caption starts with Post 1's answer D.
