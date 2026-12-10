@@ -1,10 +1,10 @@
 # SRJ EDU APP – Daily Sliding Post + Poll runbook
 
-Runs once a day at about 9:30 PM IST in a fresh session. Goal: take the next topic from the Google Sheet "Days_Poll_Topics" (id 1AkOLTOcld3VlXaowb8qmUxx8iKof3FFPqSpWQizP4l4, tab 1000_Topics, columns A Day, B Subject/Category, C Poll Topic, D Comment Hook Type, E Status), make ONE 10-slide "10 PSC Facts" carousel and ONE daily poll, and schedule them in Buffer for the next day on Instagram and Facebook.
+Runs once a day at about 5:45 AM IST in a fresh session (changed from the night before by Suraj on 2026-12-11). Goal: take the next topic from the Google Sheet "Days_Poll_Topics" (id 1AkOLTOcld3VlXaowb8qmUxx8iKof3FFPqSpWQizP4l4, tab 1000_Topics, columns A Day, B Subject/Category, C Poll Topic, D Comment Hook Type, E Status), make ONE 10-slide "10 PSC Facts" carousel and ONE daily poll, and schedule them in Buffer for TODAY (the same IST date as the run) on Instagram and Facebook.
 
 ## Slots (IST)
-Let D = today's date in IST. Carousel at (D+1) 8:00 AM, poll at (D+1) 4:00 PM (changed from 10 AM and 6 PM by Suraj on 2026-12-07). Both on Instagram (id 6b18be005ead0a865d6555d2 after the 8 Dec reconnect; always confirm with list_channels) and Facebook (id 6b05ce598541f09ecb8d768f). Organization "My organization" id 6b05ccaa5c3cdf93679ea380. Do NOT touch YouTube.
-Before creating anything, `list_posts` (scheduled) for those exact slots on both channels. If a slot already has a post, skip it. Never duplicate.
+Let D = today's date in IST. Carousel at D 8:00 AM, poll at D 4:00 PM (changed from 10 AM and 6 PM by Suraj on 2026-12-07). Both on Instagram (id 6b18be005ead0a865d6555d2 after the 8 Dec reconnect; always confirm with list_channels) and Facebook (id 6b05ce598541f09ecb8d768f). Organization "My organization" id 6b05ccaa5c3cdf93679ea380. Do NOT touch YouTube.
+Before creating anything, `list_posts` (scheduled) for those exact slots on both channels. If a slot already has a post, skip it. Never duplicate. If BOTH of D's slots are already filled on both channels (e.g. the first morning after the switch, 11 Dec, was made the night before), schedule nothing, do not render or log a new Day, and just report. The Buffer posts must exist before 7:50 AM IST; if 8 AM has passed, schedule at least 10 minutes ahead and say so.
 
 ## Steps
 1. Read `sliding-posts/LOG.md`. Next day number N = last logged day + 1 (do not use the sheet Status to choose; Status is only updated for record). Read row for Day N in the sheet (A:E). If the sheet is unreachable or Day N is missing, stop and report.
