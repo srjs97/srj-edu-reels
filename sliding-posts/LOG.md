@@ -86,3 +86,11 @@ Dropped: Jasdan as Gujarat town (Adda247 lists latitude 22.03°N, wrong), Rajast
 Poll: "കർക്കടകരേഖ കടന്നുപോകാത്ത സംസ്ഥാനം ഏത്?" A) Chhattisgarh B) Odisha C) Tripura D) Jharkhand. CORRECT: B) Odisha (top of Day 16's poll caption: Odisha is not on the line; the 8 states are Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram).
 Sources: Adda247 School "Tropic of Cancer in India"; PSC Arivukal "Tropic of Cancer India"; Oliveboard "Tropic of Cancer in India"; Wikipedia "Tropic of Cancer"; Vajiram & Ravi UPSC page on the Tropic of Cancer; Byju's IAS "Tropic of Cancer passes through how many states".
 Buffer: carousel IG 6b197c870ec17deb39ec1ae3, FB 6b197c88448bb21b6592762b; poll IG 6b197c88c4488e01dbbee09d, FB 6b197c890ec17deb39ec1b69.
+
+## Day 16 – General Science (Biology): Mitochondria, Lysosome, Ribosome (scheduled for 2026-12-11)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook.
+Facts: mitochondria = powerhouse, make ATP; double membrane, inner folds = cristae; own DNA, maternal inheritance; no mitochondria in mature human RBC; lysosome = suicide bag, digestive (hydrolytic) enzymes; lysosome discovered by Christian de Duve (1950s, Nobel 1974); ribosome = site of protein synthesis; ribosome has no membrane, made of rRNA + protein; discovered by George Palade 1955.
+Dropped: Altmann 1890 / Kölliker 1857 mitochondria discoverer (sources differ), 70S/80S detail, "protein factory" as a formal nickname (descriptive only), enzyme counts (40 vs 50 vs 60).
+Poll: "കോശത്തിലെ 'ആത്മഹത്യാ സഞ്ചി' (Suicide Bag) എന്നറിയപ്പെടുന്ന കോശാംഗം ഏത്?" A) Mitochondria B) Lysosome C) Ribosome D) Golgi apparatus. CORRECT: B) Lysosome (top of Day 17's poll caption: lysosome = suicide bag; mitochondria = powerhouse; ribosome = protein synthesis).
+Sources: Wikipedia Mitochondrion, Lysosome, Ribosome; Britannica Mitochondrion, Lysosome, Ribosome; physicscatalyst Cell Organelles Class 9; Prepp "suicidal bag of cell".
+Buffer: carousel IG 6b1ace06debf858b01a684d4, FB 6b1ace07debf858b01a684d5; poll IG 6b1ace0809500076f0358ca5, FB 6b1ace0877f57f7ee1e15462.
