@@ -1,0 +1,397 @@
+{
+ "style": "explainer",
+ "topicNo": 40,
+ "thingA": "TRANSPARENT",
+ "thingB": "TRANSLUCENT",
+ "colA": [
+  255,
+  200,
+  40
+ ],
+ "colB": [
+  110,
+  150,
+  255
+ ],
+ "voice": "voice/040.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "TRANSPARENT VS TRANSLUCENT",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\ud83e\ude9f",
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "\ud83d\udebf",
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "\u0d2b\u0d4d\u0d30\u0d4b\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d21\u0d4d \u0d17\u0d4d\u0d32\u0d3e\u0d38\u0d4d **\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d2e\u0d4b?**",
+    "\u0d0e\u0d19\u0d4d\u0d15\u0d3f\u0d7d **\u0d24\u0d46\u0d31\u0d4d\u0d31\u0d3f!**"
+   ],
+   "capAt": [
+    0,
+    4.68
+   ],
+   "dur": 5.49
+  },
+  {
+   "bg": "light",
+   "head": "WINDOW VS BATHROOM",
+   "visual": {
+    "type": "light",
+    "mode": "both"
+   },
+   "captions": [
+    "\u0d1c\u0d28\u0d7d \u0d17\u0d4d\u0d32\u0d3e\u0d38\u0d4d: **\u0d35\u0d4d\u0d2f\u0d15\u0d4d\u0d24\u0d02**",
+    "\u0d2c\u0d3e\u0d24\u0d4d\u0d31\u0d42\u0d02 \u0d17\u0d4d\u0d32\u0d3e\u0d38\u0d4d: **\u0d2e\u0d19\u0d4d\u0d19\u0d7d**"
+   ],
+   "capAt": [
+    0,
+    4.5
+   ],
+   "dur": 8.29
+  },
+  {
+   "bg": "dark",
+   "head": "WHAT'S THE DIFFERENCE?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83e\udd14",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d30\u0d23\u0d4d\u0d1f\u0d3f\u0d32\u0d41\u0d02 **\u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d02** \u0d15\u0d1f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41",
+    "\u0d2a\u0d3f\u0d28\u0d4d\u0d28\u0d46 **\u0d0e\u0d28\u0d4d\u0d24\u0d4d** \u0d35\u0d4d\u0d2f\u0d24\u0d4d\u0d2f\u0d3e\u0d38\u0d02?"
+   ],
+   "capAt": [
+    0,
+    2.4
+   ],
+   "dur": 4.42
+  },
+  {
+   "bg": "light",
+   "head": "ANSWER AT THE END",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\u23f3",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d09\u0d24\u0d4d\u0d24\u0d30\u0d02 **\u0d05\u0d35\u0d38\u0d3e\u0d28\u0d02** \u0d2a\u0d31\u0d2f\u0d3e\u0d02!"
+   ],
+   "dur": 3.8
+  },
+  {
+   "bg": "dark",
+   "head": "TRANSPARENT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83e\ude9f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d02",
+      "nameCol": [
+       255,
+       200,
+       40
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f** \u0d35\u0d38\u0d4d\u0d24\u0d41"
+   ],
+   "dur": 3.35
+  },
+  {
+   "bg": "light",
+   "head": "TRANSPARENT",
+   "visual": {
+    "type": "light",
+    "mode": "clear"
+   },
+   "captions": [
+    "\u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d02 **\u0d1a\u0d3f\u0d24\u0d31\u0d3e\u0d24\u0d46** \u0d28\u0d47\u0d30\u0d46 \u0d2a\u0d4b\u0d15\u0d41\u0d02"
+   ],
+   "dur": 3.41
+  },
+  {
+   "bg": "dark",
+   "head": "TRANSPARENT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udc40",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "CLEAR VIEW",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 460
+     }
+    ]
+   },
+   "captions": [
+    "\u0d2e\u0d31\u0d41\u0d35\u0d36\u0d02 **\u0d35\u0d4d\u0d2f\u0d15\u0d4d\u0d24\u0d2e\u0d3e\u0d2f\u0d3f** \u0d15\u0d3e\u0d23\u0d3e\u0d02"
+   ],
+   "dur": 3.32
+  },
+  {
+   "bg": "light",
+   "head": "EXAMPLES",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83e\ude9f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "WINDOW",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     },
+     {
+      "icon": "\ud83d\udca7",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "PURE WATER",
+      "nameCol": [
+       255,
+       200,
+       40
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d1c\u0d28\u0d7d \u0d17\u0d4d\u0d32\u0d3e\u0d38\u0d4d,** \u0d36\u0d41\u0d26\u0d4d\u0d27\u0d1c\u0d32\u0d02"
+   ],
+   "dur": 3.52
+  },
+  {
+   "bg": "dark",
+   "head": "TRANSLUCENT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udebf",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "\u0d05\u0d7c\u0d27\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d02",
+      "nameCol": [
+       110,
+       150,
+       255
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d05\u0d7c\u0d27\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f** \u0d35\u0d38\u0d4d\u0d24\u0d41"
+   ],
+   "dur": 3.75
+  },
+  {
+   "bg": "light",
+   "head": "TRANSLUCENT",
+   "visual": {
+    "type": "light",
+    "mode": "scatter"
+   },
+   "captions": [
+    "\u0d2a\u0d4d\u0d30\u0d15\u0d3e\u0d36\u0d02 **\u0d15\u0d1f\u0d15\u0d4d\u0d15\u0d41\u0d02,**",
+    "\u0d2a\u0d15\u0d4d\u0d37\u0d47 **\u0d1a\u0d3f\u0d24\u0d31\u0d41\u0d02**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "dur": 4.39
+  },
+  {
+   "bg": "dark",
+   "head": "TRANSLUCENT",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83c\udf2b\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "label": "BLURRY VIEW",
+      "labelCol": [
+       240,
+       70,
+       70
+      ],
+      "size": 460
+     }
+    ]
+   },
+   "captions": [
+    "\u0d2e\u0d31\u0d41\u0d35\u0d36\u0d02 **\u0d2e\u0d19\u0d4d\u0d19\u0d3f\u0d2f** \u0d30\u0d42\u0d2a\u0d02"
+   ],
+   "dur": 3.24
+  },
+  {
+   "bg": "light",
+   "head": "EXAMPLES",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\u2744\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "FROSTED GLASS",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "\ud83d\udcc4",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "name": "BUTTER PAPER",
+      "nameCol": [
+       110,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d2b\u0d4d\u0d30\u0d4b\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d21\u0d4d** \u0d17\u0d4d\u0d32\u0d3e\u0d38\u0d4d,",
+    "\u0d2c\u0d1f\u0d4d\u0d1f\u0d7c \u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c"
+   ],
+   "capAt": [
+    0,
+    1.8
+   ],
+   "dur": 3.58
+  },
+  {
+   "bg": "dark",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "LIGHT",
+      "STRAIGHT",
+      "SCATTERED"
+     ],
+     [
+      "VIEW",
+      "CLEAR",
+      "BLURRY"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "\u0d07\u0d24\u0d3e\u0d23\u0d4d **\u0d09\u0d24\u0d4d\u0d24\u0d30\u0d02!**",
+    "**\u0d1a\u0d3f\u0d24\u0d31\u0d3e\u0d24\u0d46** \u0d15\u0d1f\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d02",
+    "**\u0d1a\u0d3f\u0d24\u0d31\u0d3f** \u0d15\u0d1f\u0d28\u0d4d\u0d28\u0d3e\u0d7d \u0d05\u0d7c\u0d27\u0d38\u0d41\u0d24\u0d3e\u0d30\u0d4d\u0d2f\u0d02"
+   ],
+   "capAt": [
+    0,
+    3.6,
+    6.6
+   ],
+   "dur": 9.84
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "dur": 13.88
+  }
+ ]
+}
