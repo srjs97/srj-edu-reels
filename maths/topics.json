@@ -429,7 +429,7 @@
    "hook": "1 + 8 + 27 + 64 = ?",
    "wow": "Cubes flatten into a square of side 1+2+3+4 = 10 -> 100",
    "ending": "What is 1^3+...+10^3? (3025)",
-   "status": ""
+   "status": "scheduled 2026-12-11 19:00 (YT+IG+FB)"
   },
   {
    "n": 44,
@@ -450,6 +450,16 @@
    "wow": "Diagonal streaks appear",
    "ending": "Why do some diagonals have no primes?",
    "status": ""
+  },
+  {
+   "n": 46,
+   "slug": "short_cyclic_142857",
+   "title": "142857 cyclic number",
+   "fact": "142857 x 2..6 rotate the same digits; x7 = 999999",
+   "hook": "Same six digits every time",
+   "wow": "",
+   "ending": "",
+   "status": "scheduled 2026-12-11 18:00 (YT+IG+FB)"
   }
  ]
 }
