@@ -20,9 +20,9 @@ Before creating anything, re-check Buffer for these exact slots. If a slot alrea
    - Hashtags: #SRJEDUAPP #KeralaPSC #CurrentAffairs #PSCQuiz #LDC #LGS #DegreeLevel #GKMalayalam + 1–2 topic tags.
    - No markdown asterisks.
 7. Buffer (organization "My organization", id 6b05ccaa5c3cdf93679ea380): `create_post`, schedulingType automatic, mode customScheduled, dueAt with +05:30.
-   - Instagram channel srj_edu_app id 6b05ce018541f09ecb8d735d, metadata.instagram {type: post, shouldShareToFeed: true}
+   - Instagram channel srj_edu_app id 6b18be005ead0a865d6555d2 (check list_channels), metadata.instagram {type: post, shouldShareToFeed: true}
    - Facebook page channel id 6b05ce598541f09ecb8d768f, metadata.facebook {type: post}
-   - Image asset = raw GitHub URL with altText. Do NOT touch the YouTube channel.
+   - Image asset = upload_asset(url=raw GitHub URL) then pass the asset id with altText. Do NOT touch the YouTube channel.
    - Plan limit is 10 scheduled posts at a time; if creating would exceed it, schedule what fits and say so.
 8. Append the new block to `current-affairs/LOG.md` (questions, correct answers, explanations, sources, slots), commit and push.
 9. Report in the final message: the 3 questions with answers and sources, and the Buffer post IDs.
