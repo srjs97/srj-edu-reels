@@ -429,7 +429,7 @@
    "hook": "1 + 8 + 27 + 64 = ?",
    "wow": "Cubes flatten into a square of side 1+2+3+4 = 10 -> 100",
    "ending": "What is 1^3+...+10^3? (3025)",
-   "status": "scheduled 2026-12-11 19:00 (YT+IG+FB)"
+   "status": "scheduled 2026-12-11 19:00 (IG+FB; YT skipped, daily limit)"
   },
   {
    "n": 44,
