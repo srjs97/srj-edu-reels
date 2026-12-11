@@ -329,7 +329,7 @@
    "hook": "How many folds to reach the Moon?",
    "wow": "Height counter overtakes the Moon at fold 42",
    "ending": "How many folds to reach the Sun? (about 51)",
-   "status": "script sent 2026-12-11"
+   "status": "script sent 2026-12-12"
   },
   {
    "n": 34,
@@ -460,6 +460,16 @@
    "wow": "",
    "ending": "",
    "status": "scheduled 2026-12-11 18:00 (YT+IG+FB)"
+  },
+  {
+   "n": 47,
+   "slug": "short_1089_trick",
+   "title": "The 1089 trick",
+   "fact": "abc-cba then add reverse = 1089 (a>=c+2)",
+   "hook": "Pick any 3-digit number",
+   "wow": "",
+   "ending": "",
+   "status": "scheduled 2026-12-12 19:00 (IG+FB)"
   }
  ]
 }
