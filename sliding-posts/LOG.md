@@ -94,3 +94,11 @@ Dropped: Altmann 1890 / Kölliker 1857 mitochondria discoverer (sources differ),
 Poll: "കോശത്തിലെ 'ആത്മഹത്യാ സഞ്ചി' (Suicide Bag) എന്നറിയപ്പെടുന്ന കോശാംഗം ഏത്?" A) Mitochondria B) Lysosome C) Ribosome D) Golgi apparatus. CORRECT: B) Lysosome (top of Day 17's poll caption: lysosome = suicide bag; mitochondria = powerhouse; ribosome = protein synthesis).
 Sources: Wikipedia Mitochondrion, Lysosome, Ribosome; Britannica Mitochondrion, Lysosome, Ribosome; physicscatalyst Cell Organelles Class 9; Prepp "suicidal bag of cell".
 Buffer: carousel IG 6b1ace06debf858b01a684d4, FB 6b1ace07debf858b01a684d5; poll IG 6b1ace0809500076f0358ca5, FB 6b1ace0877f57f7ee1e15462.
+
+## Day 17 – General Science (Physics): Scalar vs Vector (scheduled for 2026-12-12)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook (made at 5:45 AM same day).
+Facts: scalar = magnitude only, vector = magnitude + direction; scalars: distance, time, temperature, mass, speed, energy, pressure; vectors: displacement, velocity, acceleration, force, weight (directed to Earth's centre), momentum; pairs distance/displacement, speed/velocity, mass/weight.
+Dropped (only one source or unlisted): electric current, work, power as scalars; distance >= |displacement|.
+Poll: "ഇവയിൽ സദിശ അളവ് (Vector) അല്ലാത്തത് ഏത്?" A) Weight B) Momentum C) Pressure D) Force. CORRECT: C) Pressure (top of Day 18's poll caption: pressure is scalar; weight, momentum, force are vectors).
+Sources: sciencenotes.org Scalar vs Vector; Wikibooks A-level Physics Scalars and vectors; BYJU'S Scalars and Vectors; BYJU'S Q&A on pressure/current.
+Buffer: carousel IG 6b1c92aee4127730e130773b, FB 6b1c92ae6424bceeb2ea57f6; poll IG 6b1c92aeeb81417f37de8f5a, FB 6b1c92afe4127730e130773d.
