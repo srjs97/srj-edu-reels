@@ -1,0 +1,244 @@
+{
+ "style": "explainer",
+ "topicNo": 41,
+ "thingA": "ATOM",
+ "thingB": "MOLECULE",
+ "colA": [
+  255,
+  200,
+  40
+ ],
+ "colB": [
+  110,
+  150,
+  255
+ ],
+ "voice": "voice/041.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "ATOM VS MOLECULE",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\u269b\ufe0f",
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     },
+     {
+      "icon": "\ud83e\udec1",
+      "glow": [
+       255,
+       190,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "\u0d36\u0d4d\u0d35\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 \u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b **\u0d12\u0d30\u0d4a\u0d31\u0d4d\u0d31 \u0d06\u0d31\u0d4d\u0d31\u0d2e\u0d32\u0d4d\u0d32!**"
+   ],
+   "dur": 4.2
+  },
+  {
+   "bg": "light",
+   "head": "SAME THING?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83e\udd14",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d06\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d02 \u0d24\u0d28\u0d4d\u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d2f\u0d41\u0d02 **\u0d12\u0d28\u0d4d\u0d28\u0d3e\u0d23\u0d46\u0d28\u0d4d\u0d28\u0d4d** \u0d15\u0d30\u0d41\u0d24\u0d41\u0d02",
+    "\u0d2a\u0d15\u0d4d\u0d37\u0d47 **\u0d35\u0d32\u0d3f\u0d2f \u0d35\u0d4d\u0d2f\u0d24\u0d4d\u0d2f\u0d3e\u0d38\u0d02** \u0d09\u0d23\u0d4d\u0d1f\u0d4d"
+   ],
+   "capAt": [
+    0,
+    3.0
+   ],
+   "dur": 5.9
+  },
+  {
+   "bg": "dark",
+   "head": "MEMORY TRICK AT THE END",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\u23f3",
+      "glow": [
+       255,
+       190,
+       100
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d13\u0d7c\u0d2e\u0d4d\u0d2e\u0d35\u0d3e\u0d15\u0d4d\u0d2f\u0d02** \u0d05\u0d35\u0d38\u0d3e\u0d28\u0d02!"
+   ],
+   "dur": 3.4
+  },
+  {
+   "bg": "light",
+   "head": "ATOM",
+   "visual": {
+    "type": "mol",
+    "mode": "single"
+   },
+   "captions": [
+    "\u0d06\u0d26\u0d4d\u0d2f\u0d02 **\u0d06\u0d31\u0d4d\u0d31\u0d02**",
+    "\u0d2e\u0d42\u0d32\u0d15\u0d24\u0d4d\u0d24\u0d3f\u0d28\u0d4d\u0d31\u0d46 **\u0d0f\u0d31\u0d4d\u0d31\u0d35\u0d41\u0d02 \u0d1a\u0d46\u0d31\u0d3f\u0d2f \u0d15\u0d23\u0d02**"
+   ],
+   "capAt": [
+    0,
+    1.8
+   ],
+   "dur": 5.5
+  },
+  {
+   "bg": "dark",
+   "head": "ATOM",
+   "visual": {
+    "type": "mol",
+    "mode": "atoms"
+   },
+   "captions": [
+    "\u0d39\u0d48\u0d21\u0d4d\u0d30\u0d1c\u0d7b \u0d06\u0d31\u0d4d\u0d31\u0d02, \u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b \u0d06\u0d31\u0d4d\u0d31\u0d02",
+    "**\u0d12\u0d31\u0d4d\u0d31\u0d2f\u0d4d\u0d15\u0d4d\u0d15\u0d41\u0d33\u0d4d\u0d33** \u0d06\u0d31\u0d4d\u0d31\u0d19\u0d4d\u0d19\u0d7e"
+   ],
+   "capAt": [
+    0,
+    2.6
+   ],
+   "dur": 5.0
+  },
+  {
+   "bg": "light",
+   "head": "MOLECULE",
+   "visual": {
+    "type": "mol",
+    "mode": "join"
+   },
+   "captions": [
+    "\u0d07\u0d28\u0d3f **\u0d24\u0d28\u0d4d\u0d2e\u0d3e\u0d24\u0d4d\u0d30**",
+    "\u0d06\u0d31\u0d4d\u0d31\u0d19\u0d4d\u0d19\u0d7e **\u0d30\u0d3e\u0d38\u0d2c\u0d28\u0d4d\u0d27\u0d28\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d42\u0d1f\u0d46 \u0d1a\u0d47\u0d7c\u0d28\u0d4d\u0d28\u0d3e\u0d7d**"
+   ],
+   "capAt": [
+    0,
+    1.8
+   ],
+   "dur": 7.0
+  },
+  {
+   "bg": "dark",
+   "head": "MOLECULE",
+   "visual": {
+    "type": "mol",
+    "mode": "o2"
+   },
+   "captions": [
+    "\u0d30\u0d23\u0d4d\u0d1f\u0d4d **\u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b \u0d06\u0d31\u0d4d\u0d31\u0d02**",
+    "= \u0d36\u0d4d\u0d35\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 **\u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "dur": 4.3
+  },
+  {
+   "bg": "light",
+   "head": "MOLECULE",
+   "visual": {
+    "type": "mol",
+    "mode": "h2o"
+   },
+   "captions": [
+    "\u0d30\u0d23\u0d4d\u0d1f\u0d4d **\u0d39\u0d48\u0d21\u0d4d\u0d30\u0d1c\u0d7b** + \u0d12\u0d30\u0d41 **\u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b**",
+    "= **\u0d1c\u0d32\u0d24\u0d28\u0d4d\u0d2e\u0d3e\u0d24\u0d4d\u0d30**"
+   ],
+   "capAt": [
+    0,
+    2.2
+   ],
+   "dur": 4.3
+  },
+  {
+   "bg": "dark",
+   "head": "THE RULE",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "ATOMS",
+      "1",
+      "2 OR MORE"
+     ],
+     [
+      "EXAMPLE",
+      "H, O",
+      "O2, H2O"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "\u0d12\u0d30\u0d47 \u0d2e\u0d42\u0d32\u0d15\u0d2e\u0d3e\u0d2f\u0d3e\u0d32\u0d41\u0d02",
+    "\u0d35\u0d4d\u0d2f\u0d24\u0d4d\u0d2f\u0d38\u0d4d\u0d24 \u0d2e\u0d42\u0d32\u0d15\u0d2e\u0d3e\u0d2f\u0d3e\u0d32\u0d41\u0d02",
+    "\u0d1a\u0d47\u0d7c\u0d28\u0d4d\u0d28\u0d3e\u0d7d **\u0d24\u0d28\u0d4d\u0d2e\u0d3e\u0d24\u0d4d\u0d30**"
+   ],
+   "capAt": [
+    0,
+    2.2,
+    4.4
+   ],
+   "dur": 6.8
+  },
+  {
+   "bg": "light",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "remember",
+    "text": "ATOM = SOLO",
+    "tag": "MEMORY LINE"
+   },
+   "captions": [
+    "**\u0d06\u0d31\u0d4d\u0d31\u0d02** \u0d12\u0d31\u0d4d\u0d31\u0d2f\u0d4d\u0d15\u0d4d\u0d15\u0d4d,",
+    "**\u0d24\u0d28\u0d4d\u0d2e\u0d3e\u0d24\u0d4d\u0d30** \u0d15\u0d42\u0d1f\u0d4d\u0d1f\u0d3e\u0d2f\u0d3f"
+   ],
+   "capAt": [
+    1.4,
+    2.8
+   ],
+   "dur": 4.1
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "dur": 3.39
+  }
+ ]
+}
