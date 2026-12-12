@@ -15,3 +15,7 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1976186e7abc6b9414625a, FB 6b197
 2. 2:00 PM GUESS THE NUMBER | മുതിർന്ന മനുഷ്യന്റെ അസ്ഥികളുടെ എണ്ണം? | A) 106 B) 306 C) 206 D) 256 | ANSWER C) 206 | image engage-images/2026-12-11-guess.png
 Next day's Post 1 caption starts with: C) 206. Post 2 caption starts with Post 1's answer D.
 Buffer (all status scheduled): Post1 10:00 IG 6b1ac79c4657cc04eb4c732f, FB 6b1ac79da2cffc165e66e931; Post2 14:00 IG 6b1ac79d4657cc04eb4c7330, FB 6b1ac79dcf3de2e731286c74. Google Sheet not attempted.
+## 2026-12-12 (prepared 12 Dec 8 AM run, same-day slots)
+1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) തലസ്ഥാനം തിരുവനന്തപുരം B) ഏറ്റവും വലിയ ജില്ല പാലക്കാട് C) ജനസംഖ്യ കൂടിയ ജില്ല തൃശ്ശൂർ D) ഇടുക്കി ഡാം പെരിയാറിൽ | ANSWER C (most populous district is Malappuram) | image engage-images/2026-12-12-wrong.png
+2. 2:00 PM GUESS THE YEAR | ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല നടന്ന വർഷം? | A) 1905 B) 1919 C) 1930 D) 1942 | ANSWER B) 1919 | image engage-images/2026-12-12-guess.png
+Next day's Post 1 caption starts with: B) 1919. Post 2 caption starts with Post 1's answer C.
