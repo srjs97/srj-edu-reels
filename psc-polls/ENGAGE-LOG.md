@@ -19,3 +19,4 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1ac79c4657cc04eb4c732f, FB 6b1ac
 1. 10:00 AM WHICH ONE IS WRONG | ഇവയിൽ തെറ്റായ പ്രസ്താവന ഏത്? | A) തലസ്ഥാനം തിരുവനന്തപുരം B) ഏറ്റവും വലിയ ജില്ല പാലക്കാട് C) ജനസംഖ്യ കൂടിയ ജില്ല തൃശ്ശൂർ D) ഇടുക്കി ഡാം പെരിയാറിൽ | ANSWER C (most populous district is Malappuram) | image engage-images/2026-12-12-wrong.png
 2. 2:00 PM GUESS THE YEAR | ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല നടന്ന വർഷം? | A) 1905 B) 1919 C) 1930 D) 1942 | ANSWER B) 1919 | image engage-images/2026-12-12-guess.png
 Next day's Post 1 caption starts with: B) 1919. Post 2 caption starts with Post 1's answer C.
+Buffer (all status scheduled): Post1 10:00 IG 6b1cb34feb81417f37e64900, FB 6b1cb350f30f22d706a06b97; Post2 14:00 IG 6b1cb350e4127730e13893fd, FB 6b1cb351669944ad5fad837e. Google Sheet not attempted.
