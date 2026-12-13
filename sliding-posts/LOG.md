@@ -102,3 +102,10 @@ Dropped (only one source or unlisted): electric current, work, power as scalars;
 Poll: "ഇവയിൽ സദിശ അളവ് (Vector) അല്ലാത്തത് ഏത്?" A) Weight B) Momentum C) Pressure D) Force. CORRECT: C) Pressure (top of Day 18's poll caption: pressure is scalar; weight, momentum, force are vectors).
 Sources: sciencenotes.org Scalar vs Vector; Wikibooks A-level Physics Scalars and vectors; BYJU'S Scalars and Vectors; BYJU'S Q&A on pressure/current.
 Buffer: carousel IG 6b1c92aee4127730e130773b, FB 6b1c92ae6424bceeb2ea57f6; poll IG 6b1c92aeeb81417f37de8f5a, FB 6b1c92afe4127730e130773d.
+
+## Day 18 – Economy, IT & Static GK: GDP vs GNP vs NNP (scheduled for 2026-12-13)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook (made at 5:45 AM same day).
+Facts: GDP = production within borders; GNP = by residents anywhere; NFIA = income received from abroad minus paid abroad; GNP = GDP + NFIA; NFIA>0 => GNP>GDP; NNP = GNP - depreciation; depreciation = wear and tear of capital; GDPmp = GDPfc + net indirect taxes; net indirect tax = indirect tax - subsidy; NNPfc = NNPmp - net indirect tax; NNP = GDP + NFIA - depreciation.
+Dropped (one source only): NNP at factor cost = National Income (Vedantu only), GDP formula C+I+G+(X-M), India's GNP-to-GDP switch (not found).
+Poll: "GDP-യിൽ നിന്ന് GNP ലഭിക്കാൻ ചേർക്കേണ്ടത് ഏത്?" A) Depreciation B) Net Factor Income from Abroad C) Net indirect taxes D) Subsidies. CORRECT: B) Net Factor Income from Abroad (top of Day 19's poll caption: GNP = GDP + NFIA; NNP = GNP - depreciation).
+Sources: SATHEE (IIT Kanpur) GDP, GNP, NNP; Vedantu National income and related aggregates; Vedantu Net National Product; Lumen/SUNY Macroeconomics "Alternative Ways to Measure the Economy"; Wikipedia Gross national income.
