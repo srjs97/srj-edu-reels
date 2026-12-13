@@ -109,3 +109,4 @@ Facts: GDP = production within borders; GNP = by residents anywhere; NFIA = inco
 Dropped (one source only): NNP at factor cost = National Income (Vedantu only), GDP formula C+I+G+(X-M), India's GNP-to-GDP switch (not found).
 Poll: "GDP-യിൽ നിന്ന് GNP ലഭിക്കാൻ ചേർക്കേണ്ടത് ഏത്?" A) Depreciation B) Net Factor Income from Abroad C) Net indirect taxes D) Subsidies. CORRECT: B) Net Factor Income from Abroad (top of Day 19's poll caption: GNP = GDP + NFIA; NNP = GNP - depreciation).
 Sources: SATHEE (IIT Kanpur) GDP, GNP, NNP; Vedantu National income and related aggregates; Vedantu Net National Product; Lumen/SUNY Macroeconomics "Alternative Ways to Measure the Economy"; Wikipedia Gross national income.
+Buffer: carousel IG 6b1de45acc218f1d977511a2, FB 6b1de45a4e5641fbcc8ff2c9; poll IG 6b1de45b5764005428485a37, FB 6b1de45bbee0e9daaead9eba.
