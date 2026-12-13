@@ -25,9 +25,10 @@ Set up 2026-12-01 at Suraj's request. Suraj approved auto-scheduling for this sl
    - `head`: strong factual Malayalam headline, <= ~60 characters, key words in `<em>`
    - `sub`: 1-2 short lines explaining what happened
    - `facts`: 2-4 rows (cat no., district, important date/deadline...); the most urgent date row gets `"hi":true`
+   - `ico`: optional emoji for the big icon ring (default comes from `tag`: 📋 shortlist, 🏆 rank list, 📢 notification, ⏰ deadline, 📅 exam date, 🎫 admission ticket, 🔑 answer key, 🎯 result); pick a fitting one when the default is not right
    - `official`: true for keralapsc.gov.in / gov sources, false for news reports; `src`: domain shown on the image
    - `file`: `D-psc-news` (add `-2` if a file for D exists; never overwrite)
-5. **Render**: `node psc-news/tools/render.js news.json psc-news/images`. It prints OK or OVERFLOW; on OVERFLOW shorten text. Look at the PNG (Read tool): Malayalam conjuncts correct, nothing clipped, facts exactly match the source.
+5. **Render** (design v2, 13 Dec 2026, Suraj asked for more attractive images: starry nebula background, SRJ logo, big emoji icon ring, gold tag, glass fact cards, amber follow footer; do not revert to the old flat design): `node psc-news/tools/render.js news.json psc-news/images`. It prints OK or OVERFLOW; on OVERFLOW shorten text. Look at the PNG (Read tool): Malayalam conjuncts correct, nothing clipped, facts exactly match the source.
 6. **Host**: commit + push the PNG to `main` of srjs97/srj-edu-reels; `curl -sI` the raw URL `https://raw.githubusercontent.com/srjs97/srj-edu-reels/main/psc-news/images/<file>.png` must be 200.
 7. **Caption** (same text both platforms, no markdown asterisks):
    ```
