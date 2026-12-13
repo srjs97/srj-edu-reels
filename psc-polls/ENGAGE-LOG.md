@@ -25,3 +25,8 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1cb34feb81417f37e64900, FB 6b1cb
 2. 9:30 AM WHICH ONE IS WRONG | A) വലിയ കായൽ അഷ്ടമുടി B) നീളമേറിയ നദി പെരിയാർ C) ആദ്യ സാക്ഷര സംസ്ഥാനം കേരളം D) കേരളം തെക്കേ ഇന്ത്യയിൽ | ANSWER A (largest lake is Vembanad) | engage-images/2026-12-13-wrong-2.png | Buffer IG 6b1e04da2efac0defcf01999, FB 6b1e04da4e5641fbcc983b3e
 3. 10:00 AM WHICH ONE IS WRONG | A) സൂര്യൻ ഒരു നക്ഷത്രമാണ് B) ജലം H2O ആണ് C) മനുഷ്യന് 2 വൃക്കകൾ D) ഭൂമിയുടെ ഉപഗ്രഹം ചൊവ്വ | ANSWER D (Earth's satellite is the Moon) | engage-images/2026-12-13-wrong-3.png | Buffer IG 6b1e04db2efac0defcf0199b, FB 6b1e04db74fb133409290b87
 All 6 status scheduled. Last WRONG answer = D, so the 1 PM Guess caption starts with: D) ചന്ദ്രൻ (Moon). Google Sheet not attempted.
+## 2026-12-13 GUESS task (prepared 13 Dec 12 PM run)
+1. 1:00 PM GUESS THE YEAR | ഇന്ത്യ സ്വാതന്ത്ര്യം നേടിയ വർഷം? | A) 1930 B) 1947 C) 1950 D) 1857 | ANSWER B) 1947 | engage-images/2026-12-13-guess-1.png | caption began D) ചന്ദ്രൻ | Buffer IG 6b1e3c9d2efac0defcfe4d4d, FB 6b1e3c9d57640054285e3916
+2. 2:00 PM GUESS THE NUMBER | ദേശീയ പതാകയിലെ അശോകചക്രത്തിൽ എത്ര ആരക്കാലുകൾ? | A) 12 B) 16 C) 20 D) 24 | ANSWER D) 24 | engage-images/2026-12-13-guess-2.png | caption began B) 1947 | Buffer IG 6b1e3c9d74fb133409371d90, FB 6b1e3c9e57640054285e3917
+3. 3:00 PM GUESS THE NUMBER | ലോകത്തിൽ എത്ര ഭൂഖണ്ഡങ്ങളുണ്ട്? | A) 7 B) 5 C) 6 D) 8 | ANSWER A) 7 | engage-images/2026-12-13-guess-3.png | caption began D) 24 | Buffer IG 6b1e3c9ebee0e9daaec3a946, FB 6b1e3c9ebee0e9daaec3a947
+All 6 status scheduled. Next day's first WRONG caption (9:00 AM) starts with: A) 7 (7 continents). Google Sheet not attempted.
