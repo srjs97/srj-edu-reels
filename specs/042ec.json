@@ -1,0 +1,229 @@
+{
+ "style": "explainer",
+ "topicNo": 42,
+ "thingA": "ELEMENT",
+ "thingB": "COMPOUND",
+ "colA": [
+  255,
+  200,
+  40
+ ],
+ "colB": [
+  110,
+  150,
+  255
+ ],
+ "voice": "voice/042.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "dur": 4.47,
+   "captions": [
+    "\u0d35\u0d46\u0d33\u0d4d\u0d33\u0d02 **\u0d2e\u0d42\u0d32\u0d15\u0d2e\u0d3e\u0d23\u0d4b?**",
+    "**\u0d05\u0d32\u0d4d\u0d32!** \u0d28\u0d3f\u0d19\u0d4d\u0d19\u0d7e\u0d15\u0d4d\u0d15\u0d4d \u0d24\u0d46\u0d31\u0d4d\u0d31\u0d3f"
+   ],
+   "head": "WATER = ELEMENT?",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83d\udca7",
+      "glow": [
+       120,
+       190,
+       255
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "capAt": [
+    0,
+    2.5
+   ]
+  },
+  {
+   "bg": "light",
+   "dur": 4.78,
+   "captions": [
+    "\u0d09\u0d2a\u0d4d\u0d2a\u0d3f\u0d28\u0d4d\u0d31\u0d46 **\u0d1e\u0d46\u0d1f\u0d4d\u0d1f\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 \u0d30\u0d39\u0d38\u0d4d\u0d2f\u0d02**",
+    "**\u0d05\u0d35\u0d38\u0d3e\u0d28\u0d02** \u0d35\u0d30\u0d46 \u0d15\u0d3e\u0d23\u0d42"
+   ],
+   "head": "SALT SECRET",
+   "visual": {
+    "type": "hero",
+    "vs": false,
+    "items": [
+     {
+      "icon": "\ud83e\uddc2",
+      "glow": [
+       120,
+       190,
+       255
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "capAt": [
+    0,
+    2.6
+   ]
+  },
+  {
+   "bg": "dark",
+   "dur": 4.17,
+   "captions": [
+    "**\u0d12\u0d30\u0d47 \u0d24\u0d30\u0d02** \u0d06\u0d31\u0d4d\u0d31\u0d02 \u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d02",
+    "= **\u0d2e\u0d42\u0d32\u0d15\u0d02**"
+   ],
+   "head": "ELEMENT",
+   "visual": {
+    "type": "ec",
+    "mode": "pure"
+   },
+   "capAt": [
+    0,
+    2.2
+   ]
+  },
+  {
+   "bg": "light",
+   "dur": 3.64,
+   "captions": [
+    "**\u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b, \u0d07\u0d30\u0d41\u0d2e\u0d4d\u0d2a\u0d4d, \u0d38\u0d4d\u0d35\u0d7c\u0d23\u0d4d\u0d23\u0d02**"
+   ],
+   "head": "ELEMENT",
+   "visual": {
+    "type": "ec",
+    "mode": "examples"
+   }
+  },
+  {
+   "bg": "dark",
+   "dur": 4.49,
+   "captions": [
+    "\u0d30\u0d3e\u0d38\u0d2a\u0d4d\u0d30\u0d35\u0d7c\u0d24\u0d4d\u0d24\u0d28\u0d02 \u0d15\u0d4a\u0d23\u0d4d\u0d1f\u0d4d",
+    "**\u0d35\u0d3f\u0d2d\u0d1c\u0d3f\u0d15\u0d4d\u0d15\u0d3e\u0d7b \u0d15\u0d34\u0d3f\u0d2f\u0d3f\u0d32\u0d4d\u0d32**"
+   ],
+   "head": "ELEMENT",
+   "visual": {
+    "type": "ec",
+    "mode": "nosplit"
+   },
+   "capAt": [
+    0,
+    2.2
+   ]
+  },
+  {
+   "bg": "light",
+   "dur": 8.21,
+   "captions": [
+    "**\u0d35\u0d4d\u0d2f\u0d24\u0d4d\u0d2f\u0d38\u0d4d\u0d24** \u0d2e\u0d42\u0d32\u0d15\u0d19\u0d4d\u0d19\u0d7e",
+    "\u0d28\u0d3f\u0d36\u0d4d\u0d1a\u0d3f\u0d24 **\u0d05\u0d28\u0d41\u0d2a\u0d3e\u0d24\u0d24\u0d4d\u0d24\u0d3f\u0d7d**",
+    "\u0d30\u0d3e\u0d38\u0d2c\u0d28\u0d4d\u0d27\u0d28\u0d02 = **\u0d38\u0d02\u0d2f\u0d41\u0d15\u0d4d\u0d24\u0d02**"
+   ],
+   "head": "COMPOUND",
+   "visual": {
+    "type": "ec",
+    "mode": "mix"
+   },
+   "capAt": [
+    0,
+    2.7,
+    5.4
+   ]
+  },
+  {
+   "bg": "dark",
+   "dur": 3.81,
+   "captions": [
+    "**2 \u0d39\u0d48\u0d21\u0d4d\u0d30\u0d1c\u0d7b + 1 \u0d13\u0d15\u0d4d\u0d38\u0d3f\u0d1c\u0d7b**",
+    "= **\u0d1c\u0d32\u0d02, \u0d12\u0d30\u0d41 \u0d38\u0d02\u0d2f\u0d41\u0d15\u0d4d\u0d24\u0d02**"
+   ],
+   "head": "COMPOUND",
+   "visual": {
+    "type": "mol",
+    "mode": "h2o"
+   },
+   "capAt": [
+    0,
+    1.9
+   ]
+  },
+  {
+   "bg": "light",
+   "dur": 2.61,
+   "captions": [
+    "**\u0d09\u0d2a\u0d4d\u0d2a\u0d4d** = \u0d38\u0d4b\u0d21\u0d3f\u0d2f\u0d02 + \u0d15\u0d4d\u0d32\u0d4b\u0d31\u0d3f\u0d7b"
+   ],
+   "head": "SALT",
+   "visual": {
+    "type": "ec",
+    "mode": "salt"
+   }
+  },
+  {
+   "bg": "dark",
+   "dur": 10.41,
+   "captions": [
+    "\u0d38\u0d4b\u0d21\u0d3f\u0d2f\u0d02 = **\u0d2a\u0d4a\u0d1f\u0d4d\u0d1f\u0d3f\u0d24\u0d4d\u0d24\u0d46\u0d31\u0d3f\u0d15\u0d4d\u0d15\u0d41\u0d28\u0d4d\u0d28 \u0d32\u0d4b\u0d39\u0d02**",
+    "\u0d15\u0d4d\u0d32\u0d4b\u0d31\u0d3f\u0d7b = **\u0d35\u0d3f\u0d37\u0d35\u0d3e\u0d24\u0d15\u0d02**",
+    "\u0d1a\u0d47\u0d7c\u0d28\u0d4d\u0d28\u0d3e\u0d7d = **\u0d15\u0d31\u0d3f\u0d2f\u0d3f\u0d32\u0d46 \u0d09\u0d2a\u0d4d\u0d2a\u0d4d!**"
+   ],
+   "head": "SALT SECRET",
+   "visual": {
+    "type": "ec",
+    "mode": "saltdanger"
+   },
+   "capAt": [
+    0,
+    5.1,
+    8.2
+   ]
+  },
+  {
+   "bg": "light",
+   "dur": 9.65,
+   "captions": [
+    "**\u0d13\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d35\u0d46\u0d15\u0d4d\u0d15\u0d3e\u0d7b**",
+    "\u0d12\u0d30\u0d41 \u0d24\u0d30\u0d02 \u0d06\u0d31\u0d4d\u0d31\u0d02 = **\u0d2e\u0d42\u0d32\u0d15\u0d02**",
+    "\u0d2a\u0d32 \u0d24\u0d30\u0d02 \u0d06\u0d31\u0d4d\u0d31\u0d02 = **\u0d38\u0d02\u0d2f\u0d41\u0d15\u0d4d\u0d24\u0d02**"
+   ],
+   "head": "REMEMBER",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "ATOM TYPES",
+      "ONE",
+      "MANY"
+     ],
+     [
+      "EXAMPLE",
+      "O, Fe, Au",
+      "H2O, NaCl"
+     ]
+    ],
+    "y": 520
+   },
+   "capAt": [
+    0,
+    3.3,
+    5.4
+   ]
+  },
+  {
+   "bg": "dark",
+   "dur": 3.15,
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "visual": {
+    "type": "outro1"
+   }
+  }
+ ]
+}
