@@ -20,3 +20,8 @@ Buffer (all status scheduled): Post1 10:00 IG 6b1ac79c4657cc04eb4c732f, FB 6b1ac
 2. 2:00 PM GUESS THE YEAR | ജാലിയൻവാലാബാഗ് കൂട്ടക്കൊല നടന്ന വർഷം? | A) 1905 B) 1919 C) 1930 D) 1942 | ANSWER B) 1919 | image engage-images/2026-12-12-guess.png
 Next day's Post 1 caption starts with: B) 1919. Post 2 caption starts with Post 1's answer C.
 Buffer (all status scheduled): Post1 10:00 IG 6b1cb34feb81417f37e64900, FB 6b1cb350f30f22d706a06b97; Post2 14:00 IG 6b1cb350e4127730e13893fd, FB 6b1cb351669944ad5fad837e. Google Sheet not attempted.
+## 2026-12-13 WRONG task (prepared 13 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) ഗംഗ ബംഗാൾ ഉൾക്കടലിൽ ചേരുന്നു B) ഇന്ത്യയുടെ തലസ്ഥാനം ഡൽഹി C) വിസ്തീർണത്തിൽ വലുത് യുപി D) ഹിമാലയം വടക്കാണ് | ANSWER C (largest by area is Rajasthan; UP is most populous) | engage-images/2026-12-13-wrong-1.png | caption began B) 1919 | Buffer IG 6b1e04d95764005428507256, FB 6b1e04dabee0e9daaeb5a877
+2. 9:30 AM WHICH ONE IS WRONG | A) വലിയ കായൽ അഷ്ടമുടി B) നീളമേറിയ നദി പെരിയാർ C) ആദ്യ സാക്ഷര സംസ്ഥാനം കേരളം D) കേരളം തെക്കേ ഇന്ത്യയിൽ | ANSWER A (largest lake is Vembanad) | engage-images/2026-12-13-wrong-2.png | Buffer IG 6b1e04da2efac0defcf01999, FB 6b1e04da4e5641fbcc983b3e
+3. 10:00 AM WHICH ONE IS WRONG | A) സൂര്യൻ ഒരു നക്ഷത്രമാണ് B) ജലം H2O ആണ് C) മനുഷ്യന് 2 വൃക്കകൾ D) ഭൂമിയുടെ ഉപഗ്രഹം ചൊവ്വ | ANSWER D (Earth's satellite is the Moon) | engage-images/2026-12-13-wrong-3.png | Buffer IG 6b1e04db2efac0defcf0199b, FB 6b1e04db74fb133409290b87
+All 6 status scheduled. Last WRONG answer = D, so the 1 PM Guess caption starts with: D) ചന്ദ്രൻ (Moon). Google Sheet not attempted.
