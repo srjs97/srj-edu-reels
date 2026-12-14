@@ -1,8 +1,8 @@
 # SRJ EDU APP – Daily comment-engagement posts runbook (updated by Suraj 2026-12-13)
 
 ONE post per day (Suraj, 2026-12-14), Instagram + Facebook (2 Buffer posts), scheduled same day:
-- WRONG task, runs 8:00 AM IST on Mon, Wed, Fri only: 1 post "WHICH ONE IS WRONG? ❌" at 9:00 AM.
-- GUESS task, runs 12:00 PM IST on Tue, Thu, Sat only: 1 post "GUESS THE NUMBER 🔢" (or "GUESS THE YEAR 📅") at 1:00 PM.
+- WRONG task, runs 9:00 AM IST on Mon, Wed, Fri only: 1 post "WHICH ONE IS WRONG? ❌" at 10:00 AM.
+- GUESS task, runs 1:00 PM IST on Tue, Thu, Sat only: 1 post "GUESS THE NUMBER 🔢" (or "GUESS THE YEAR 📅") at 2:00 PM (Suraj 2026-12-14: original 10 AM and 2 PM times, scheduled 1 hour before publishing).
 - Sunday: no post.
 Which task you are is stated in your prompt. Do only that one. Never schedule a time in the past; check Buffer first and skip a slot that already has a post.
 
