@@ -1,0 +1,382 @@
+{
+ "style": "explainer",
+ "topicNo": 43,
+ "thingA": "PHYSICAL",
+ "thingB": "CHEMICAL",
+ "colA": [
+  30,
+  190,
+  120
+ ],
+ "colB": [
+  225,
+  55,
+  65
+ ],
+ "voice": "voice/043.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "head": "PHYSICAL VS CHEMICAL",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\ud83e\uddca",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "name": "PHYSICAL",
+      "size": 380
+     },
+     {
+      "icon": "\ud83e\udd5b",
+      "glow": [
+       255,
+       200,
+       90
+      ],
+      "name": "CHEMICAL",
+      "size": 380
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d10\u0d38\u0d4d \u0d09\u0d30\u0d41\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d41\u0d02** \u0d2a\u0d3e\u0d32\u0d4d \u0d24\u0d48\u0d30\u0d3e\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d24\u0d41\u0d02",
+    "**\u0d12\u0d30\u0d47 \u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d2e\u0d3e\u0d23\u0d4b?**"
+   ],
+   "capAt": [
+    0,
+    3.6
+   ],
+   "dur": 6.66
+  },
+  {
+   "bg": "light",
+   "head": "WHAT IS THE DIFFERENCE?",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\ud83e\uddca",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "label": "ONLY FORM",
+      "labelCol": [
+       30,
+       150,
+       100
+      ],
+      "size": 360
+     },
+     {
+      "icon": "\ud83e\udd63",
+      "glow": [
+       255,
+       200,
+       90
+      ],
+      "label": "NEW SUBSTANCE",
+      "labelCol": [
+       225,
+       55,
+       65
+      ],
+      "size": 360
+     }
+    ]
+   },
+   "captions": [
+    "\u0d0e\u0d19\u0d4d\u0d15\u0d3f\u0d7d **\u0d24\u0d46\u0d31\u0d4d\u0d31\u0d3f!**",
+    "\u0d12\u0d28\u0d4d\u0d28\u0d4d **\u0d30\u0d42\u0d2a\u0d2e\u0d3e\u0d31\u0d4d\u0d31\u0d02**, \u0d2e\u0d31\u0d4d\u0d31\u0d47\u0d24\u0d4d **\u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d35\u0d38\u0d4d\u0d24\u0d41**"
+   ],
+   "capAt": [
+    0.3,
+    1.9
+   ],
+   "dur": 5.37
+  },
+  {
+   "bg": "dark",
+   "head": "TWIST AT THE END",
+   "headStyle": "pill",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "\ud83e\udd14",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d12\u0d30\u0d41 \u0d1f\u0d4d\u0d35\u0d3f\u0d38\u0d4d\u0d31\u0d4d\u0d31\u0d4d** \u0d09\u0d23\u0d4d\u0d1f\u0d4d",
+    "\u0d06\u0d26\u0d4d\u0d2f\u0d02 **\u0d2b\u0d3f\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d7d \u0d1a\u0d47\u0d1e\u0d4d\u0d1a\u0d4d**"
+   ],
+   "capAt": [
+    0.3,
+    3.0
+   ],
+   "dur": 5.0
+  },
+  {
+   "bg": "light",
+   "head": "PHYSICAL CHANGE",
+   "visual": {
+    "type": "pc",
+    "mode": "states"
+   },
+   "captions": [
+    "**\u0d30\u0d42\u0d2a\u0d02** \u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d02 \u0d2e\u0d3e\u0d31\u0d41\u0d28\u0d4d\u0d28\u0d41",
+    "**\u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d35\u0d38\u0d4d\u0d24\u0d41** \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d3f\u0d32\u0d4d\u0d32"
+   ],
+   "capAt": [
+    0,
+    2.3
+   ],
+   "dur": 4.82
+  },
+  {
+   "bg": "dark",
+   "head": "PHYSICAL CHANGE",
+   "visual": {
+    "type": "pc",
+    "mode": "rev"
+   },
+   "captions": [
+    "\u0d10\u0d38\u0d4d \u0d09\u0d30\u0d41\u0d15\u0d41\u0d02, \u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02 **\u0d10\u0d38\u0d3e\u0d15\u0d41\u0d02**",
+    "\u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c \u0d15\u0d40\u0d31\u0d7d, **\u0d2a\u0d1e\u0d4d\u0d1a\u0d38\u0d3e\u0d30 \u0d05\u0d32\u0d3f\u0d2f\u0d7d**"
+   ],
+   "capAt": [
+    0,
+    3.6
+   ],
+   "dur": 7.12
+  },
+  {
+   "bg": "light",
+   "head": "CHEMICAL CHANGE",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "\ud83e\uddea",
+      "glow": [
+       160,
+       90,
+       240
+      ],
+      "size": 480
+     }
+    ]
+   },
+   "captions": [
+    "\u0d07\u0d28\u0d3f **\u0d15\u0d46\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d7d \u0d1a\u0d47\u0d1e\u0d4d\u0d1a\u0d4d**",
+    "**\u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d35\u0d38\u0d4d\u0d24\u0d41** \u0d09\u0d23\u0d4d\u0d1f\u0d3e\u0d15\u0d41\u0d28\u0d4d\u0d28\u0d41"
+   ],
+   "capAt": [
+    0,
+    1.5
+   ],
+   "dur": 3.08
+  },
+  {
+   "bg": "dark",
+   "head": "NEW SUBSTANCE",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "\ud83e\udd63",
+      "glow": [
+       255,
+       200,
+       90
+      ],
+      "label": "CURD",
+      "labelCol": [
+       225,
+       55,
+       65
+      ],
+      "size": 250
+     },
+     {
+      "icon": "\ud83d\udd29",
+      "glow": [
+       200,
+       110,
+       60
+      ],
+      "label": "RUST",
+      "labelCol": [
+       225,
+       55,
+       65
+      ],
+      "size": 250
+     },
+     {
+      "icon": "\ud83d\udd25",
+      "glow": [
+       255,
+       120,
+       40
+      ],
+      "label": "ASH",
+      "labelCol": [
+       225,
+       55,
+       65
+      ],
+      "size": 250
+     }
+    ]
+   },
+   "captions": [
+    "**\u0d2a\u0d3e\u0d32\u0d4d** \u0d24\u0d48\u0d30\u0d4d, **\u0d07\u0d30\u0d41\u0d2e\u0d4d\u0d2a\u0d4d** \u0d24\u0d41\u0d30\u0d41\u0d2e\u0d4d\u0d2a\u0d4d",
+    "**\u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c** \u0d15\u0d24\u0d4d\u0d24\u0d3f \u0d1a\u0d3e\u0d30\u0d02"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "dur": 3.7
+  },
+  {
+   "bg": "light",
+   "head": "CHEMICAL CHANGE",
+   "visual": {
+    "type": "pc",
+    "mode": "irrev"
+   },
+   "captions": [
+    "\u0d24\u0d3f\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d41 \u0d2a\u0d4b\u0d15\u0d3e\u0d7b **\u0d15\u0d34\u0d3f\u0d2f\u0d3f\u0d32\u0d4d\u0d32**"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 2.22
+  },
+  {
+   "bg": "dark",
+   "head": "SIGNS OF CHEMICAL CHANGE",
+   "visual": {
+    "type": "pc",
+    "mode": "signs"
+   },
+   "captions": [
+    "**\u0d28\u0d3f\u0d31\u0d02 \u0d2e\u0d3e\u0d31\u0d41\u0d02, \u0d35\u0d3e\u0d24\u0d15\u0d02** \u0d35\u0d30\u0d41\u0d02",
+    "**\u0d1a\u0d42\u0d1f\u0d4d, \u0d35\u0d46\u0d33\u0d3f\u0d1a\u0d4d\u0d1a\u0d02, \u0d2e\u0d23\u0d02** \u0d2e\u0d3e\u0d31\u0d41\u0d02"
+   ],
+   "capAt": [
+    0,
+    2.8
+   ],
+   "dur": 5.2
+  },
+  {
+   "bg": "light",
+   "head": "THE TWIST",
+   "headStyle": "pill",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "\u2702\ufe0f",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "label": "TEAR = PHYSICAL",
+      "labelCol": [
+       30,
+       150,
+       100
+      ],
+      "size": 330
+     },
+     {
+      "icon": "\ud83d\udd25",
+      "glow": [
+       255,
+       120,
+       40
+      ],
+      "label": "BURN = CHEMICAL",
+      "labelCol": [
+       225,
+       55,
+       65
+      ],
+      "size": 330
+     }
+    ]
+   },
+   "captions": [
+    "\u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c **\u0d15\u0d40\u0d31\u0d3f\u0d2f\u0d3e\u0d7d** \u0d2b\u0d3f\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d7d",
+    "**\u0d15\u0d24\u0d4d\u0d24\u0d3f\u0d1a\u0d4d\u0d1a\u0d3e\u0d7d** \u0d15\u0d46\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d7d"
+   ],
+   "capAt": [
+    0.3,
+    2.5
+   ],
+   "dur": 4.63
+  },
+  {
+   "bg": "dark",
+   "head": "REMEMBER",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "WHAT CHANGES",
+      "ONLY FORM",
+      "NEW STUFF"
+     ],
+     [
+      "EXAMPLE",
+      "ICE MELT",
+      "CURD"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**\u0d13\u0d7c\u0d24\u0d4d\u0d24\u0d41\u0d35\u0d46\u0d15\u0d4d\u0d15\u0d3e\u0d7b**",
+    "**\u0d30\u0d42\u0d2a\u0d02** \u0d2e\u0d3e\u0d24\u0d4d\u0d30\u0d02 = \u0d2b\u0d3f\u0d38\u0d3f\u0d15\u0d4d\u0d15\u0d7d",
+    "**\u0d2a\u0d41\u0d24\u0d3f\u0d2f \u0d35\u0d38\u0d4d\u0d24\u0d41** = \u0d15\u0d46\u0d2e\u0d3f\u0d15\u0d4d\u0d15\u0d7d"
+   ],
+   "capAt": [
+    0,
+    1.9,
+    3.2
+   ],
+   "dur": 4.78
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
+   ],
+   "dur": 3.06
+  }
+ ]
+}
