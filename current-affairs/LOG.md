@@ -104,3 +104,4 @@ Note: at run time Buffer had no current affairs posts scheduled for 14 Dec; all 
 3. Q: Total FDI equity inflow into India, Apr-Sep 2026 (H1 FY27)? | Answer: C) $42.33 billion | Expl: up 20% from $35.18 bn a year earlier; Singapore top source ($9.31 bn), services top sector ($11.08 bn). | Sources: Deccan Chronicle 7 Dec 2026, ThePrint/PTI 7 Dec | 15 Dec 12:00 PM
 Next run's first caption starts with answer: C) $42.33 billion (Q3). Other candidates: India's first biochar plant Neri (Himachal), Guggenheim Abu Dhabi, Canada North Star policy.
 Note: at run time no CA posts were scheduled for 15 Dec; all 3 slots filled. Chess item ~4 days old, FDI 7 days old (slightly outside 72 h).
+Buffer IDs 2026-12-15 set: Q1 IG 6b201aed1dbe0d41261d0a46, FB 6b201aed0a7a3b3299f65094; Q2 IG 6b201aee9a0d4f4cee2bcc2e, FB 6b201aee9a0d4f4cee2bcc7c; Q3 IG 6b201aefb8cec1aefa9f5dd7, FB 6b201aef1dbe0d41261d0afe.
