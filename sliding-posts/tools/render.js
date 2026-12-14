@@ -16,7 +16,7 @@ body:before{content:'';position:absolute;inset:0;background-image:radial-gradien
 .p1{left:48px;background:#fff}.p2{right:48px;background:#f4b942}
 svg.il{position:absolute;left:0;top:90px;width:1080px;height:420px}
 .day{position:absolute;left:50%;transform:translateX(-50%);top:484px;height:56px;padding:0 30px;border-radius:28px;background:#f4b942;color:#14233d;font-size:28px;display:flex;align-items:center;z-index:3;white-space:nowrap}
-.box{position:absolute;left:48px;right:48px;top:512px;height:486px;border-radius:34px;background:linear-gradient(160deg,#341d49,#24132f);border:4px solid #f4b942;box-shadow:0 0 36px rgba(244,185,66,.28),0 10px 30px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 44px 30px;font-size:50px;line-height:1.55}
+.box{position:absolute;left:48px;right:48px;top:512px;height:486px;border-radius:34px;background:linear-gradient(160deg,#341d49,#24132f);border:4px solid #f4b942;box-shadow:0 0 36px rgba(244,185,66,.28),0 10px 30px rgba(0,0,0,.4);display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 44px 30px;font-size:50px;line-height:1.55;white-space:pre-line}
 .key{position:absolute;left:48px;right:48px;top:1030px;height:96px;border-radius:48px;background:linear-gradient(90deg,#fff,#ffeec2);color:#14233d;box-shadow:0 6px 20px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;font-size:42px;padding:0 30px;text-align:center}
 .f1{position:absolute;left:0;right:0;top:1176px;text-align:center;color:#f4b942;font-size:50px}
 .f2{position:absolute;left:0;right:0;top:1252px;text-align:center;color:#fff;font-size:28px}
