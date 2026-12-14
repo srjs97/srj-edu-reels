@@ -1,0 +1,28 @@
+<html><head><meta charset=utf-8><style>
+@font-face{font-family:Anek;src:url(anek.ttf);font-weight:800}
+@font-face{font-family:Baloo;src:url(baloo.ttf);font-weight:800}
+@font-face{font-family:Mont;src:url(mont.ttf);font-weight:900}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#f4fbf6;font-family:Anek,Baloo,sans-serif;font-weight:800;color:#0b3d24}
+.top{position:absolute;left:0;right:0;top:0;height:230px;background:linear-gradient(135deg,#0f7a43,#16a05a);border-bottom-left-radius:60px;border-bottom-right-radius:60px}
+.top img{position:absolute;left:50px;top:40px;height:150px;border-radius:50%;border:5px solid #fff}
+.brand{position:absolute;left:230px;top:58px;color:#fff;font-family:Mont;font-size:46px}
+.sub{position:absolute;left:230px;top:122px;color:#d8f5e3;font-size:34px}
+.badge{position:absolute;right:50px;top:70px;background:#fff;color:#0f7a43;border-radius:50px;padding:10px 34px;font-size:38px}
+.q{position:absolute;left:50px;right:50px;top:290px;background:#fff;border:4px solid #16a05a;border-radius:36px;padding:44px 40px;font-size:64px;line-height:1.45;text-align:center;box-shadow:0 10px 0 #bfe8cf}
+.q b{color:#0f7a43;font-family:Mont}
+.opts{position:absolute;left:50px;right:50px;top:700px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.o{background:#fff;border:4px solid #16a05a;border-radius:28px;height:120px;display:flex;align-items:center;gap:22px;padding:0 26px;font-family:Mont;font-size:58px}
+.o i{font-style:normal;background:#16a05a;color:#fff;width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px}
+.cta{position:absolute;left:50px;right:50px;top:1040px;background:#0f7a43;color:#fff;border-radius:50px;text-align:center;padding:30px 10px;font-size:46px;white-space:nowrap}
+.ft{position:absolute;bottom:0;left:0;right:0;height:90px;display:flex;align-items:center;justify-content:center;font-size:32px;color:#0f7a43}
+</style></head><body>
+<div class=top><img src=srj-logo.jpg><div class=brand>SRJ EDU APP</div><div class=sub>Kerala PSC Maths</div><div class=badge id=badge></div></div>
+<div class=q id=q></div><div class=opts id=o></div>
+<div class=cta>നിങ്ങളുടെ ഉത്തരം കമന്റ് ചെയ്യൂ 👇</div>
+<div class=ft>ഷെയർ ചെയ്യൂ • സേവ് ചെയ്യൂ • SRJ EDU APP</div>
+<script>
+const D=JSON.parse(new URLSearchParams(location.search).get('d'));
+badge.textContent=D.badge;q.innerHTML=D.q;
+o.innerHTML=D.o.map((t,i)=>`<div class=o><i>${'ABCD'[i]}</i><span>${t}</span></div>`).join('');
+</script></body></html>
