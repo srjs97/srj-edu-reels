@@ -52,7 +52,7 @@
     0,
     3.6
    ],
-   "dur": 6.66
+   "dur": 4.92
   },
   {
    "bg": "light",
@@ -101,7 +101,7 @@
     0.3,
     1.9
    ],
-   "dur": 5.37
+   "dur": 6.0
   },
   {
    "bg": "dark",
@@ -129,7 +129,7 @@
     0.3,
     3.0
    ],
-   "dur": 5.0
+   "dur": 4.49
   },
   {
    "bg": "light",
@@ -146,7 +146,7 @@
     0,
     2.3
    ],
-   "dur": 4.82
+   "dur": 5.67
   },
   {
    "bg": "dark",
@@ -157,13 +157,15 @@
    },
    "captions": [
     "\u0d10\u0d38\u0d4d \u0d09\u0d30\u0d41\u0d15\u0d41\u0d02, \u0d35\u0d40\u0d23\u0d4d\u0d1f\u0d41\u0d02 **\u0d10\u0d38\u0d3e\u0d15\u0d41\u0d02**",
-    "\u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c \u0d15\u0d40\u0d31\u0d7d, **\u0d2a\u0d1e\u0d4d\u0d1a\u0d38\u0d3e\u0d30 \u0d05\u0d32\u0d3f\u0d2f\u0d7d**"
+    "\u0d2a\u0d47\u0d2a\u0d4d\u0d2a\u0d7c \u0d15\u0d40\u0d31\u0d7d, **\u0d2a\u0d1e\u0d4d\u0d1a\u0d38\u0d3e\u0d30 \u0d05\u0d32\u0d3f\u0d2f\u0d7d**",
+    "\u0d2a\u0d34\u0d2f \u0d30\u0d42\u0d2a\u0d24\u0d4d\u0d24\u0d3f\u0d32\u0d47\u0d15\u0d4d\u0d15\u0d4d **\u0d24\u0d3f\u0d30\u0d3f\u0d1a\u0d4d\u0d1a\u0d41 \u0d35\u0d30\u0d41\u0d02**"
    ],
    "capAt": [
     0,
-    3.6
+    5.0,
+    10.0
    ],
-   "dur": 7.12
+   "dur": 13.5
   },
   {
    "bg": "light",
@@ -190,7 +192,7 @@
     0,
     1.5
    ],
-   "dur": 3.08
+   "dur": 5.38
   },
   {
    "bg": "dark",
@@ -253,7 +255,7 @@
     0,
     2.0
    ],
-   "dur": 3.7
+   "dur": 5.29
   },
   {
    "bg": "light",
@@ -268,7 +270,7 @@
    "capAt": [
     0
    ],
-   "dur": 2.22
+   "dur": 2.64
   },
   {
    "bg": "dark",
@@ -285,7 +287,7 @@
     0,
     2.8
    ],
-   "dur": 5.2
+   "dur": 6.81
   },
   {
    "bg": "light",
@@ -335,7 +337,7 @@
     0.3,
     2.5
    ],
-   "dur": 4.63
+   "dur": 6.14
   },
   {
    "bg": "dark",
@@ -366,7 +368,7 @@
     1.9,
     3.2
    ],
-   "dur": 4.78
+   "dur": 4.33
   },
   {
    "bg": "dark",
@@ -376,7 +378,7 @@
    "captions": [
     "\u0d15\u0d42\u0d1f\u0d41\u0d24\u0d7d \u0d05\u0d31\u0d3f\u0d35\u0d41\u0d15\u0d7e\u0d15\u0d4d\u0d15\u0d3e\u0d2f\u0d3f **SRJ EDU APP** \u0d2b\u0d4b\u0d33\u0d4b \u0d1a\u0d46\u0d2f\u0d4d\u0d2f\u0d42!"
    ],
-   "dur": 3.06
+   "dur": 3.44
   }
  ]
 }

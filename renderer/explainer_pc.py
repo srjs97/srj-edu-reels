@@ -52,8 +52,8 @@ def V_pc(fr, v, tl, kind, ent):
         paste(fr, pill("MELT", (240, 110, 60), size=42), W / 2, cy - 70, back((t - 1.2) / 0.4))
         paste(fr, pill("FREEZE", BLU, size=42), W / 2, cy + 80, back((t - 1.6) / 0.4))
         paste(fr, pill("CAN GO BACK", GRN, size=56), W / 2, cy + 330, back((t - 2.2) / 0.4))
-        if t > 3.6:
-            paste(fr, pill("TEAR PAPER  +  DISSOLVE SUGAR", (150, 90, 220), size=40), W / 2, cy - 330, back((t - 3.6) / 0.4))
+        if t > 5.0:
+            paste(fr, pill("TEAR PAPER  +  DISSOLVE SUGAR", (150, 90, 220), size=40), W / 2, cy - 330, back((t - 5.0) / 0.4))
     elif mode == "irrev":
         xl, xr = W * 0.24, W * 0.76
         paste(fr, E.icon("\U0001F95B", 290), xl, cy, back(t / 0.45))
