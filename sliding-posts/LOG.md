@@ -110,3 +110,12 @@ Dropped (one source only): NNP at factor cost = National Income (Vedantu only), 
 Poll: "GDP-യിൽ നിന്ന് GNP ലഭിക്കാൻ ചേർക്കേണ്ടത് ഏത്?" A) Depreciation B) Net Factor Income from Abroad C) Net indirect taxes D) Subsidies. CORRECT: B) Net Factor Income from Abroad (top of Day 19's poll caption: GNP = GDP + NFIA; NNP = GNP - depreciation).
 Sources: SATHEE (IIT Kanpur) GDP, GNP, NNP; Vedantu National income and related aggregates; Vedantu Net National Product; Lumen/SUNY Macroeconomics "Alternative Ways to Measure the Economy"; Wikipedia Gross national income.
 Buffer: carousel IG 6b1de45acc218f1d977511a2, FB 6b1de45a4e5641fbcc8ff2c9; poll IG 6b1de45b5764005428485a37, FB 6b1de45bbee0e9daaead9eba.
+
+## Day 19 – Malayalam Grammar: എതിർലിംഗം / സ്ത്രീലിംഗ രൂപങ്ങൾ (scheduled for 2026-12-14)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook (made at 5:45 AM same day).
+Facts: 3 genders (പുല്ലിംഗം, സ്ത്രീലിംഗം, നപുംസകലിംഗം); pairs: നേതാവ്–നേത്രി, ദാതാവ്–ദാത്രി, ശ്രോതാവ്–ശ്രോത്രി, അഭിനേതാവ്–അഭിനേത്രി, ലേഖകൻ–ലേഖിക, ഗായകൻ–ഗായിക, വിദ്വാൻ–വിദുഷി, പ്രഭു–പ്രഭ്വി, ബുദ്ധിമാൻ–ബുദ്ധിമതി, ഭഗവാൻ–ഭഗവതി, സന്യാസി–സന്യാസിനി, അപരാധി–അപരാധിനി, തേജസ്വി–തേജസ്വിനി, രാജാവ്–രാജ്ഞി.
+Dropped: sheet's "Adhyakshan/Adhyaksha" and Kavi/Kavayithri spelling (no 2 sources; Kavayithri already in Day 9), ഗൃഹസ്ഥൻ–ഗൃഹിണി (one source says ഗൃഹി–ഗൃഹിണി), കർത്താവ്–കർത്രി (spelling differs), ലേഖിനി=പേന note (one source).
+Poll: "ശരിയായ എതിർലിംഗ ജോടി ഏത്?" A) ലേഖകൻ–ലേഖിനി B) ദാതാവ്–ദാതി C) വിദ്വാൻ–വിദുഷി D) പ്രഭു–പ്രഭുവതി. CORRECT: C) വിദ്വാൻ–വിദുഷി (top of Day 20's poll caption: others are wrong; correct are ലേഖകൻ–ലേഖിക, ദാതാവ്–ദാത്രി, പ്രഭു–പ്രഭ്വി).
+Sources: pscpdfbanks.in ലിംഗം mock test; pscpolls.blogspot.com സ്ത്രീലിംഗം-പുല്ലിംഗം list; keralapscquestion.in PSC Malayalam topic; windowedu.in Kerala PSC Malayalam PYQs (parts 1, 2); ml.wikipedia ലിംഗം (വ്യാകരണം); pscarivukal Ethirlingam; pscpqsonline PSC 2022 questions (പ്രഭ്വി).
+Renderer tweak: .box now white-space:pre-line so "\n" in slide text makes a line break.
+Buffer: carousel IG 6b1f363acc218f1d97d83255, FB 6b1f363a5764005428ac945b; poll IG 6b1f363b4e5641fbccf36c2d, FB 6b1f363b5764005428ac945d.
