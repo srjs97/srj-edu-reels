@@ -40,3 +40,6 @@ All 6 status scheduled. Last WRONG answer = B, so the 1 PM Guess caption starts 
 2. 2:00 PM GUESS THE NUMBER | മുതിർന്ന മനുഷ്യന് എത്ര പല്ലുകളുണ്ട്? | A) 28 B) 32 C) 30 D) 36 | ANSWER B) 32 | engage-images/2026-12-14-guess-2.png | caption began C) 1869 | Buffer IG 6b1f8d88bee0e9daae27b9fb, FB 6b1f8d884e5641fbcc0ac958
 3. 3:00 PM GUESS THE NUMBER | കേരളത്തിൽ എത്ര ലോക്സഭാ മണ്ഡലങ്ങളുണ്ട്? | A) 14 B) 18 C) 25 D) 20 | ANSWER D) 20 | engage-images/2026-12-14-guess-3.png | caption began B) 32 | Buffer IG 6b1f8d89409ff95798b71394, FB 6b1f8d894e5641fbcc0ac95b
 All 6 status scheduled. Next day's first WRONG caption (9:00 AM) starts with: D) 20 (Kerala has 20 Lok Sabha seats). Google Sheet not attempted.
+## 2026-12-15 WRONG task (prepared 15 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) വ്യാഴം ഏറ്റവും വലിയ ഗ്രഹം B) സൂര്യനോട് അടുത്തത് ശുക്രൻ C) ചൊവ്വ ചുവന്ന ഗ്രഹം D) ഭൂമി ഒരു ഗ്രഹമാണ് | ANSWER B (closest planet to the Sun is Mercury; Venus is 2nd) | engage-images/2026-12-15-wrong-1.png | caption began D) 20
+2. 9:30 AM WHICH ONE IS WRONG | A) ശബരിമല പത്തനംതിട്ടയിൽ B) ഗുരുവായൂർ തൃശ്ശൂരിൽ C) വൈക്കം ക്ഷേത്രം കോട്ടയത്ത് D) പത്മനാഭസ്വാമി ക്ഷേത്രം കൊച്ചിയിൽ | ANSWER D (Padmanabhaswamy temple is in Thiruvananthapuram) | engage-images/2026-12-15-wrong-2.png | caption began B) സൂര്യനോട് അടുത്തത് ശുക്രൻ
