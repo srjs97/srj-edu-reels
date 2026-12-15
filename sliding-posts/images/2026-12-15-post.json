@@ -1,0 +1,12 @@
+{"day":20,"date":"2026-12-15","tag":"ENGLISH GRAMMAR","slides":[
+{"t":"*Question Tag* = ഒരു വാചകത്തിന്റെ അവസാനം ചേർക്കുന്ന *ചെറിയ ചോദ്യം*. ഉറപ്പിക്കാനാണ് ഇത് ചോദിക്കുന്നത്.","k":"Tag = short question to confirm","ico":"❓"},
+{"t":"വാചകത്തിലെ *Auxiliary* തന്നെ tag-ലും ആവർത്തിക്കും.\nYour parents *have* retired, *haven't they*?","k":"Same auxiliary: have → haven't","ico":"🔁"},
+{"t":"*Modal verb* tag-ലും ആവർത്തിക്കും.\nThey *could* hear me, *couldn't they*?","k":"Modal repeated: could → couldn't","ico":"🎧"},
+{"t":"*Verb 'to be'* ഉണ്ടെങ്കിൽ tag-ലും അതുതന്നെ.\nThis is a book, *isn't it*?","k":"Verb 'be' repeated: is → isn't","ico":"📖"},
+{"t":"Tag-ൽ *പേര് ആവർത്തിക്കില്ല*, *Pronoun* ഉപയോഗിക്കും.\nJohn isn't friendly, *is he*?","k":"Names become pronouns: John → he","ico":"👤"},
+{"t":"*മര്യാദയുള്ള അഭ്യർഥന* (polite request) ആണെങ്കിൽ *won't you?*\nYou'll lend me ₹5, *won't you*?","k":"Polite request → won't you?","ico":"🙏"},
+{"t":"മര്യാദയുള്ള *ആജ്ഞയ്ക്ക്* (imperative) *would you?* ഉപയോഗിക്കാം.\nClose the door, *would you*?","k":"Polite command → would you?","ico":"🚪"},
+{"t":"*Negative word* ഉള്ള വാചകത്തിന് *positive tag*.\nI'm never on time, *am I*?","k":"Negative word (never) → positive tag","ico":"⏰"},
+{"t":"*Positive + Positive* tag-ന് *ആശ്ചര്യം, ദേഷ്യം, വെല്ലുവിളി* എന്നീ ഭാവങ്ങളാണ്.\nOh, I'm lazy, *am I*?","k":"Same polarity = surprise / anger","ico":"😲"},
+{"t":"*Let's ...* ന്റെ tag എപ്പോഴും *shall we?*\nLet's start, *shall we*? ('will we?' തെറ്റ്)","k":"Let's → shall we?","ico":"🤝"}],
+"poll":{"q":"ശരിയായ Question Tag ഏത്? *Let's go out, ______?*","o":["will we?","shall we?","will you?","don't we?"],"ico":"🚶"}}
