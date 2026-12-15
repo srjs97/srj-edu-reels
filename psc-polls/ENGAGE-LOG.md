@@ -48,3 +48,4 @@ Buffer (status scheduled): W1 9:00 IG 6b20a7c6de170f7913c49c89, FB 6b20a7c648a33
 Last WRONG answer = C, so the 1 PM Guess caption starts with: C) ഒളിമ്പിക്സിൽ 6 വളയങ്ങൾ (wrong statement; Olympic flag has 5 rings). Google Sheet not attempted.
 ## 2026-12-15 GUESS task (prepared 15 Dec 12 PM run)
 1. 1:00 PM GUESS THE NUMBER | കേരളത്തിൽ എത്ര ജില്ലകളുണ്ട്? | A) 12 B) 16 C) 14 D) 13 | ANSWER C) 14 | engage-images/2026-12-15-guess-1.png | caption began C) ഒളിമ്പിക്സിൽ 6 വളയങ്ങൾ | Buffer IG 6b20dfcaef0a7640d3d2f2b5, FB 6b20dfca74ffe4dab45efc95 (status scheduled). Next 2 PM caption starts with C) 14. Google Sheet not attempted.
+2. 2:00 PM GUESS THE NUMBER | ഇന്ത്യൻ ഭരണഘടന ഉറപ്പ് നൽകുന്ന മൗലിക അവകാശങ്ങൾ എത്ര? | A) 5 B) 7 C) 6 D) 8 | ANSWER C) 6 | engage-images/2026-12-15-guess-2.png | caption began C) 14 | Buffer IG 6b20ed74b81aed2a3466ca9a, FB 6b20ed74a5cb3e7f610f1c69 (status scheduled, 1 PM run). Next 3 PM caption starts with C) 6. Google Sheet not attempted.
