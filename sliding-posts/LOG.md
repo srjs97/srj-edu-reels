@@ -119,3 +119,11 @@ Poll: "ശരിയായ എതിർലിംഗ ജോടി ഏത്?" A) �
 Sources: pscpdfbanks.in ലിംഗം mock test; pscpolls.blogspot.com സ്ത്രീലിംഗം-പുല്ലിംഗം list; keralapscquestion.in PSC Malayalam topic; windowedu.in Kerala PSC Malayalam PYQs (parts 1, 2); ml.wikipedia ലിംഗം (വ്യാകരണം); pscarivukal Ethirlingam; pscpqsonline PSC 2022 questions (പ്രഭ്വി).
 Renderer tweak: .box now white-space:pre-line so "\n" in slide text makes a line break.
 Buffer: carousel IG 6b1f363acc218f1d97d83255, FB 6b1f363a5764005428ac945b; poll IG 6b1f363b4e5641fbccf36c2d, FB 6b1f363b5764005428ac945d.
+
+## Day 20 – English Grammar: Question Tag rules (scheduled for 2026-12-15)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook (made at 5:45 AM same day).
+Facts: tag = short confirming question after a statement; auxiliary echoed (have→haven't); modal echoed (could→couldn't); verb be echoed; names→pronouns; polite request → won't you; polite command → would you; negative word (never) → positive tag (I'm never on time, am I?); same-polarity tag = surprise/anger/challenge; Let's → shall we (recap of Day 10).
+Dropped: sheet's "Let us go, will you?" (no source; englishclub says let's = let us → shall we), negative imperative→will you (one source), must→mustn't, used to→didn't, have→haven't/don't (one source each).
+Poll: "ശരിയായ Question Tag ഏത്? Let's go out, ______?" A) will we? B) shall we? C) will you? D) don't we?. CORRECT: B) shall we? (top of Day 21's poll caption: Let's → shall we).
+Sources: British Council LearnEnglish Question tags; Wikipedia Tag question; EnglishClub Tag questions; UVic ELC Study Zone 410; Busuu Tag questions.
+Buffer: carousel IG 6b20878bcc963722843bf04f, FB 6b20878ccc963722843bf050; poll IG 6b20878c48a3319c5508cb1a, FB 6b20878dcc963722843bf137.
