@@ -1,5 +1,5 @@
 // Usage: node render_cards.js cards.json OUTDIR   (run from anywhere; needs playwright)
-// cards.json: [{"file":"2026-11-30-ca-q1","q":"...","o":["A","B","C","D"],"svg":"<g>...</g>"}]  (svg drawn in a 1080x380 viewBox)
+// cards.json: [{"file":"2026-11-30-ca-q1","q":"...","o":["A","B","C","D"],"svg":"<g>...</g>"}]  (svg drawn in a 1000x500 viewBox, hero style)
 const fs=require('fs'),path=require('path');const {chromium}=require('playwright');
 const [,,jsonPath,outDir]=process.argv;const cards=JSON.parse(fs.readFileSync(jsonPath,'utf8'));
 const dir=__dirname;const tpl=fs.readFileSync(path.join(dir,'tpl.html'),'utf8');
