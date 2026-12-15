@@ -1,0 +1,318 @@
+{
+ "style": "explainer",
+ "topicNo": 44,
+ "thingA": "ACID",
+ "thingB": "BASE",
+ "colA": [
+  225,
+  55,
+  65
+ ],
+ "colB": [
+  60,
+  110,
+  230
+ ],
+ "voice": "voice/044.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "vs": true,
+    "items": [
+     {
+      "icon": "🍋",
+      "glow": [
+       255,
+       210,
+       60
+      ],
+      "size": 380,
+      "name": "ACID"
+     },
+     {
+      "icon": "🧼",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "size": 380,
+      "name": "BASE"
+     }
+    ]
+   },
+   "captions": [
+    "**ആസിഡ്** എന്ന് കേട്ടാൽ പേടിയാണ്"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 2.5,
+   "head": "ACID VS BASE"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "😮",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "ഈ നിമിഷം വയറ്റിൽ **ആസിഡ്** ഉണ്ട്!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.9,
+   "head": "ACID IN YOUR BODY"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🍽️",
+      "glow": [
+       255,
+       120,
+       60
+      ],
+      "size": 420,
+      "label": "HYDROCHLORIC ACID",
+      "labelCol": [
+       225,
+       55,
+       65
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഭക്ഷണം ദഹിപ്പിക്കുന്ന **ഹൈഡ്രോക്ലോറിക് ആസിഡ്**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.5,
+   "head": "STOMACH ACID"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🔎",
+      "glow": [
+       160,
+       90,
+       240
+      ],
+      "size": 440
+     }
+    ]
+   },
+   "captions": [
+    "**അവസാനം വരെ** കാണൂ",
+    "**ലിറ്റ്മസ്** രഹസ്യം പറയാം"
+   ],
+   "capAt": [
+    0,
+    2.0
+   ],
+   "dur": 3.8,
+   "head": "STAY TILL THE END",
+   "headStyle": "pill"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🍋",
+      "glow": [
+       255,
+       210,
+       60
+      ],
+      "size": 430,
+      "label": "SOUR",
+      "labelCol": [
+       225,
+       55,
+       65
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**ആസിഡ്** = പുളി",
+    "നാരങ്ങയും **പുളിയും**"
+   ],
+   "capAt": [
+    0.2,
+    2.6
+   ],
+   "dur": 5.1,
+   "head": "ACID"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "ab",
+    "mode": "ion",
+    "dir": "out"
+   },
+   "captions": [
+    "വെള്ളത്തിൽ **ഹൈഡ്രജൻ അയോൺ** പുറത്തുവിടും"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.8,
+   "head": "ACID"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "ab",
+    "mode": "litmus",
+    "dir": "toRed"
+   },
+   "captions": [
+    "**നീല** ലിറ്റ്മസ് **ചുവപ്പാകും**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 2.9,
+   "head": "ACID TEST"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧼",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "size": 430,
+      "label": "SLIPPERY",
+      "labelCol": [
+       60,
+       110,
+       230
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇനി **ബേസ്**",
+    "സോപ്പിന്റെ **വഴുവഴുപ്പ്**"
+   ],
+   "capAt": [
+    0.2,
+    2.6
+   ],
+   "dur": 5.0,
+   "head": "BASE"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "ab",
+    "mode": "ion",
+    "dir": "in"
+   },
+   "captions": [
+    "**ഹൈഡ്രജൻ അയോൺ** സ്വീകരിക്കും"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.0,
+   "head": "BASE"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "ab",
+    "mode": "litmus",
+    "dir": "toBlue"
+   },
+   "captions": [
+    "**ചുവപ്പ്** ലിറ്റ്മസ് **നീലയാകും**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.0,
+   "head": "BASE TEST"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "ab",
+    "mode": "ph"
+   },
+   "captions": [
+    "**ഓർത്തിരിക്കാൻ** ഒരു വരി",
+    "ഏഴിൽ താഴെ **ആസിഡ്**",
+    "ഏഴിൽ മുകളിൽ **ബേസ്**, ഏഴ് **ന്യൂട്രൽ**"
+   ],
+   "capAt": [
+    0,
+    1.6,
+    4.0
+   ],
+   "dur": 7.1,
+   "head": "REMEMBER"
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "ab",
+    "mode": "ph",
+    "focus": 7
+   },
+   "captions": [
+    "**pH സ്കെയിലിൽ** വെള്ളം = ഏഴ്"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "dur": 3.3,
+   "head": "PH SCALE"
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 3.48
+  }
+ ]
+}
