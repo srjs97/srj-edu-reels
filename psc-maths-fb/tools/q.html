@@ -24,5 +24,6 @@ body{width:1080px;height:1350px;position:relative;overflow:hidden;background:#f4
 <script>
 const D=JSON.parse(new URLSearchParams(location.search).get('d'));
 badge.textContent=D.badge;q.innerHTML=D.q;
+let fs=64;while(q.getBoundingClientRect().bottom>680&&fs>38){fs-=2;q.style.fontSize=fs+'px';q.style.padding='30px 36px'}
 o.innerHTML=D.o.map((t,i)=>`<div class=o><i>${'ABCD'[i]}</i><span>${t}</span></div>`).join('');
 </script></body></html>
