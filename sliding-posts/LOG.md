@@ -134,4 +134,4 @@ Facts: proclamation 12 Nov 1936 by Maharaja Chithira Thirunal Balarama Varma, Tr
 Dropped (one source or conflicting): Cochin proclamation 22 Dec 1947 (Wikipedia only); Madras proclamation date (12 vs 2 June 1947); Gandhi "great and sweeping reform"/Jan 1937 visit (Better India only); "Magna Carta of Kerala" / Pandara Pattam (Byjus only, which also gave wrong year 1968); birthday/age detail (sources differ); D.Litt/statues.
 Poll: "തിരുവിതാംകൂർ ക്ഷേത്രപ്രവേശന വിളംബരം ഏത് വർഷം?" A) 1924 B) 1931 C) 1936 D) 1947. CORRECT: C) 1936 (top of Day 22's poll caption: 1924 = Vaikom Satyagraha, 1931 = Guruvayur Satyagraha, 1947 = Malabar/Madras law).
 Sources: Wikipedia "Temple Entry Proclamation"; The Better India (Chithira Thirunal proclamation); The South First "The making of a historic decree"; Onmanorama "Greatest Hindu reform in India: temple entry" (2021); Onmanorama 17 May 2026 (Malabar 1947).
-Buffer: (to be added by POST runs)
+Buffer: carousel: (not found scheduled at 15:10 PM check); poll IG 6b225cff49a8613af82ec43d, FB 6b225d0029912208559f0aed (created 3:12 PM for 4:00 PM).
