@@ -127,3 +127,11 @@ Dropped: sheet's "Let us go, will you?" (no source; englishclub says let's = let
 Poll: "ശരിയായ Question Tag ഏത്? Let's go out, ______?" A) will we? B) shall we? C) will you? D) don't we?. CORRECT: B) shall we? (top of Day 21's poll caption: Let's → shall we).
 Sources: British Council LearnEnglish Question tags; Wikipedia Tag question; EnglishClub Tag questions; UVic ELC Study Zone 410; Busuu Tag questions.
 Buffer: carousel IG 6b20878bcc963722843bf04f, FB 6b20878ccc963722843bf050; poll IG 6b20878c48a3319c5508cb1a, FB 6b20878dcc963722843bf137.
+
+## Day 21 – Kerala History & Renaissance: Temple Entry Proclamation, 12 Nov 1936 (scheduled for 2026-12-16)
+Carousel 8:00 AM + poll 4:00 PM IST on Instagram and Facebook (made at 5:45 AM same day).
+Facts: proclamation 12 Nov 1936 by Maharaja Chithira Thirunal Balarama Varma, Travancore; no restriction on any Hindu by birth or religion, ban on avarnas lifted; Dewan C.P. Ramaswami Iyer; Vaikom Satyagraha began March 1924, ended Nov 1925 (north, south, west roads opened, east kept closed); Temple Entry Enquiry Committee appointed Nov 1932, report 1934; applied only to Travancore, Malabar got entry via Madras law in 1947; recap 1924, 1931 (Guruvayur), 1936.
+Dropped (one source or conflicting): Cochin proclamation 22 Dec 1947 (Wikipedia only); Madras proclamation date (12 vs 2 June 1947); Gandhi "great and sweeping reform"/Jan 1937 visit (Better India only); "Magna Carta of Kerala" / Pandara Pattam (Byjus only, which also gave wrong year 1968); birthday/age detail (sources differ); D.Litt/statues.
+Poll: "തിരുവിതാംകൂർ ക്ഷേത്രപ്രവേശന വിളംബരം ഏത് വർഷം?" A) 1924 B) 1931 C) 1936 D) 1947. CORRECT: C) 1936 (top of Day 22's poll caption: 1924 = Vaikom Satyagraha, 1931 = Guruvayur Satyagraha, 1947 = Malabar/Madras law).
+Sources: Wikipedia "Temple Entry Proclamation"; The Better India (Chithira Thirunal proclamation); The South First "The making of a historic decree"; Onmanorama "Greatest Hindu reform in India: temple entry" (2021); Onmanorama 17 May 2026 (Malabar 1947).
+Buffer: (to be added by POST runs)
