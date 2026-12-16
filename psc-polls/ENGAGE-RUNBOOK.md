@@ -22,3 +22,6 @@ Which task you are is stated in your prompt. Do only that one. Never schedule a 
 4. Verify all 6 posts show status scheduled.
 5. Log in `psc-polls/ENGAGE-LOG.md` (date, time, type, question, options, correct answer + letter, explanation, Buffer IDs), commit, push. Try the Google Sheet MASTER TRACKER (id 1CrtGdllAutSYPUEAPgZ4y2cRIY2iY4-PpipS4MOtWa8) too; if "Permission denied", say so.
 6. Final message, few lines.
+
+## UPDATE 2026-12-16 (Suraj)
+- WRONG: only 1 post/day at 9:00 AM. GUESS: only 1 post/day at 1:00 PM (IG+FB), scheduled by the 12:00 PM run only; 1:00 and 2:00 PM runs do nothing. Caption chain: 1 PM Guess starts with the previous 9 AM wrong answer; 9 AM wrong starts with the previous day's last answer (16 Dec: C) 8).
