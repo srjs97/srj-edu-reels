@@ -1,0 +1,380 @@
+{
+ "style": "explainer",
+ "topicNo": 45,
+ "thingA": "EXOTHERMIC",
+ "thingB": "ENDOTHERMIC",
+ "colA": [
+  225,
+  90,
+  50
+ ],
+ "colB": [
+  60,
+  110,
+  230
+ ],
+ "voice": "voice/045.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🔥",
+      "glow": [
+       255,
+       120,
+       50
+      ],
+      "size": 380,
+      "name": "EXO"
+     },
+     {
+      "icon": "🧊",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "size": 380,
+      "name": "ENDO"
+     }
+    ],
+    "vs": true
+   },
+   "captions": [
+    "ഐസ് പാക്ക് **തണുപ്പ്** തരുമോ?"
+   ],
+   "capAt": [
+    0
+   ],
+   "head": "EXO VS ENDO",
+   "dur": 2.9
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "❌",
+      "glow": [
+       255,
+       80,
+       80
+      ],
+      "size": 440
+     }
+    ]
+   },
+   "captions": [
+    "ഇത് **തെറ്റാണ്**!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "WRONG BELIEF",
+   "dur": 2.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "ee",
+    "mode": "pack"
+   },
+   "captions": [
+    "നിങ്ങളുടെ **ചൂട്** വലിച്ചെടുക്കുന്നു"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "ICE PACK",
+   "dur": 3.9
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧊",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "size": 430,
+      "label": "ENDOTHERMIC",
+      "labelCol": [
+       60,
+       110,
+       230
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇതാണ് **എൻഡോതെർമിക്**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "ENDOTHERMIC",
+   "dur": 3.0
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "ee",
+    "mode": "in"
+   },
+   "captions": [
+    "ചൂട് **ഉള്ളിലേക്ക്**",
+    "ചുറ്റും **തണുക്കും**"
+   ],
+   "capAt": [
+    0.2,
+    2.4
+   ],
+   "head": "HEAT IN",
+   "dur": 4.7
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧊",
+      "glow": [
+       80,
+       170,
+       255
+      ],
+      "size": 300,
+      "label": "ICE MELTING",
+      "labelCol": [
+       60,
+       110,
+       230
+      ]
+     },
+     {
+      "icon": "🌱",
+      "glow": [
+       90,
+       200,
+       100
+      ],
+      "size": 300,
+      "label": "PHOTOSYNTHESIS",
+      "labelCol": [
+       30,
+       150,
+       100
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**ഐസ്** ഉരുകുന്നത്",
+    "**പ്രകാശസംശ്ലേഷണം**"
+   ],
+   "capAt": [
+    0.2,
+    2.4
+   ],
+   "head": "ENDO EXAMPLES",
+   "dur": 4.5
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🔥",
+      "glow": [
+       255,
+       120,
+       50
+      ],
+      "size": 430,
+      "label": "EXOTHERMIC",
+      "labelCol": [
+       225,
+       90,
+       50
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇനി **എക്സോതെർമിക്**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "EXOTHERMIC",
+   "dur": 2.5
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "ee",
+    "mode": "out"
+   },
+   "captions": [
+    "ചൂട് **പുറത്തേക്ക്**",
+    "ചുറ്റും **ചൂടാകും**"
+   ],
+   "capAt": [
+    0.2,
+    2.4
+   ],
+   "head": "HEAT OUT",
+   "dur": 4.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🕯️",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 270,
+      "label": "CANDLE",
+      "labelCol": [
+       225,
+       90,
+       50
+      ]
+     },
+     {
+      "icon": "🍚",
+      "glow": [
+       255,
+       170,
+       80
+      ],
+      "size": 270,
+      "label": "DIGESTION",
+      "labelCol": [
+       225,
+       90,
+       50
+      ]
+     },
+     {
+      "icon": "🧱",
+      "glow": [
+       200,
+       200,
+       210
+      ],
+      "size": 270,
+      "label": "LIME + WATER",
+      "labelCol": [
+       225,
+       90,
+       50
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "**മെഴുകുതിരി** കത്തുന്നത്",
+    "ഭക്ഷണ **ദഹനം**",
+    "**കുമ്മായം** + വെള്ളം"
+   ],
+   "capAt": [
+    0.2,
+    1.9,
+    3.6
+   ],
+   "head": "EXO EXAMPLES",
+   "dur": 5.5
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "remember",
+    "text": "EASY TRICK",
+    "tag": "REMEMBER"
+   },
+   "captions": [
+    "ഓർക്കാൻ **എളുപ്പവഴി**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "REMEMBER",
+   "dur": 3.1
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "PREFIX",
+      "EXO",
+      "ENDO"
+     ],
+     [
+      "MEANS",
+      "OUT",
+      "IN"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**എക്സോ** = പുറത്തേക്ക്",
+    "**എൻഡോ** = ഉള്ളിലേക്ക്"
+   ],
+   "capAt": [
+    0.2,
+    1.9
+   ],
+   "head": "EXO VS ENDO",
+   "dur": 3.7
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "ee",
+    "mode": "both"
+   },
+   "captions": [
+    "ചൂട് **പുറത്ത്** = എക്സോ",
+    "ചൂട് **ഉള്ളിൽ** = എൻഡോ"
+   ],
+   "capAt": [
+    0.2,
+    2.7
+   ],
+   "head": "HEAT: OUT OR IN",
+   "dur": 5.5
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 2.73
+  }
+ ]
+}
