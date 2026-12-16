@@ -1,5 +1,8 @@
 # SRJ EDU APP – Daily Sliding Post + Poll runbook
 
+**CHANGE 2026-12-16 (Suraj): CAROUSEL ONLY. The daily poll is STOPPED. The carousel now goes out at 7:30 AM IST (create the Buffer posts at 6:30-7:20 AM by the 6:35 AM POST run). In RUN 1 do NOT write a poll: post.json has no "poll" key, no poll PNG, no poll caption, no poll answer line, no poll entry in LOG.md or the queue file. RUN 3 (POST-POLL) is disabled. Where this runbook says 8:00 AM for the carousel, use 7:30 AM. This note overrides everything below.**
+
+
 Three small runs a day (changed 2026-12-15, Suraj: "Buffer il 1 hr munp mathrame oronnum schedule cheyyan paadullu" = schedule each post in Buffer only about 1 hour before it goes out): BUILD at ~5:45 AM, POST-CAROUSEL at ~7:10 AM, POST-POLL at ~3:10 PM IST. Goal: take the next topic from the Google Sheet "Days_Poll_Topics" (id 1AkOLTOcld3VlXaowb8qmUxx8iKof3FFPqSpWQizP4l4, tab 1000_Topics, columns A Day, B Subject/Category, C Poll Topic, D Comment Hook Type, E Status), make ONE 10-slide "10 PSC Facts" carousel and ONE daily poll, and schedule them in Buffer for TODAY on Instagram and Facebook, but each Buffer post is created only within the hour before its time.
 
 ## Slots (IST) and the 1-hour rule
