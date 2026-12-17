@@ -57,3 +57,4 @@ Last WRONG answer = C, so the 1 PM Guess caption starts with: C) ഒളിമ്
 ## 2026-12-17 WRONG task (prepared 17 Dec 8 AM run)
 1. 9:00 AM WHICH ONE IS WRONG | A) കബനി കിഴക്കോട്ട് ഒഴുകുന്നു B) പെരിയാർ ഇടുക്കിയിൽ ഉദ്ഭവം C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് D) കേരളത്തിൽ 44 നദികൾ | ANSWER C (longest river in Kerala is Periyar; Bharathapuzha is 2nd) | engage-images/2026-12-17-wrong-1.png | caption began C) 8 (UTs)
 Next 1 PM Guess caption starts with: C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് (wrong; Periyar is longest).
+Buffer (status scheduled): IG 6b2349e87f34d5a51fcd64f9, FB 6b2349e8df101201b0c95844. Google Sheet not attempted.
