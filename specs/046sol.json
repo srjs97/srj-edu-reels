@@ -1,0 +1,333 @@
+{
+ "style": "explainer",
+ "topicNo": 46,
+ "thingA": "SOLUTION",
+ "thingB": "SUSPENSION",
+ "colA": [
+  60,
+  130,
+  240
+ ],
+ "colB": [
+  150,
+  100,
+  55
+ ],
+ "voice": "voice/046.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧂",
+      "glow": [
+       110,
+       190,
+       240
+      ],
+      "size": 380,
+      "name": "SOLUTION"
+     },
+     {
+      "icon": "🪨",
+      "glow": [
+       200,
+       140,
+       80
+      ],
+      "size": 380,
+      "name": "SUSPENSION"
+     }
+    ],
+    "vs": true
+   },
+   "captions": [
+    "കലക്കിയത് **ഒരുപോലെയോ**?"
+   ],
+   "capAt": [
+    0
+   ],
+   "head": "SOLUTION VS SUSPENSION",
+   "dur": 3.46
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "❌",
+      "glow": [
+       255,
+       80,
+       80
+      ],
+      "size": 440
+     }
+    ]
+   },
+   "captions": [
+    "ഇത് **തെറ്റാണ്**!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "WRONG BELIEF",
+   "dur": 1.31
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "sol",
+    "mode": "salt"
+   },
+   "captions": [
+    "ഉപ്പ് **അപ്രത്യക്ഷമാകും**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SALT IN WATER",
+   "dur": 4.61
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "sol",
+    "mode": "mud"
+   },
+   "captions": [
+    "മണ്ണ് **അടിയിൽ** അടിയും"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "MUD IN WATER",
+   "dur": 8.37
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "sol",
+    "mode": "both"
+   },
+   "captions": [
+    "രണ്ടും **കലക്കൽ**, പക്ഷേ...",
+    "എന്താണ് **വ്യത്യാസം**?"
+   ],
+   "capAt": [
+    0.2,
+    3.4
+   ],
+   "head": "SAME? NO!",
+   "dur": 6.74
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧂",
+      "glow": [
+       110,
+       190,
+       240
+      ],
+      "size": 300,
+      "label": "SALT WATER",
+      "labelCol": [
+       60,
+       130,
+       240
+      ]
+     },
+     {
+      "icon": "🍬",
+      "glow": [
+       255,
+       150,
+       200
+      ],
+      "size": 300,
+      "label": "SUGAR WATER",
+      "labelCol": [
+       60,
+       130,
+       240
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യം **ലായനി**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SOLUTION",
+   "dur": 3.83
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "sol",
+    "mode": "tiny"
+   },
+   "captions": [
+    "കണികകൾ **വളരെ ചെറുത്**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "TINY PARTICLES",
+   "dur": 5.04
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "sol",
+    "mode": "clear"
+   },
+   "captions": [
+    "**അടിയില്ല**, അരിച്ചാലും വേർപെടില്ല",
+    "എപ്പോഴും **തെളിഞ്ഞത്**"
+   ],
+   "capAt": [
+    0.2,
+    3.9
+   ],
+   "head": "SOLUTION",
+   "dur": 7.87
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🟤",
+      "glow": [
+       200,
+       140,
+       80
+      ],
+      "size": 300,
+      "label": "MUDDY WATER",
+      "labelCol": [
+       150,
+       100,
+       55
+      ]
+     },
+     {
+      "icon": "🖍️",
+      "glow": [
+       255,
+       230,
+       150
+      ],
+      "size": 300,
+      "label": "CHALK WATER",
+      "labelCol": [
+       150,
+       100,
+       55
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ഇനി **സസ്പെൻഷൻ**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SUSPENSION",
+   "dur": 6.53
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "sol",
+    "mode": "settle"
+   },
+   "captions": [
+    "കണികകൾ **വലുത്**",
+    "കുറച്ച് കഴിഞ്ഞാൽ **അടിയും**"
+   ],
+   "capAt": [
+    0.2,
+    2.5
+   ],
+   "head": "SUSPENSION",
+   "dur": 4.96
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "sol",
+    "mode": "filter"
+   },
+   "captions": [
+    "ഫിൽട്ടറിൽ **വേർതിരിക്കാം**",
+    "എപ്പോഴും **കലങ്ങിയത്**"
+   ],
+   "capAt": [
+    0.2,
+    4.2
+   ],
+   "head": "FILTER TEST",
+   "dur": 8.32
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "SETTLES",
+      "NO",
+      "YES"
+     ],
+     [
+      "FILTER",
+      "PASS",
+      "CAUGHT"
+     ],
+     [
+      "LOOK",
+      "CLEAR",
+      "CLOUDY"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**അടിഞ്ഞാൽ** സസ്പെൻഷൻ",
+    "**തെളിഞ്ഞാൽ** ലായനി"
+   ],
+   "capAt": [
+    0.2,
+    2.5
+   ],
+   "head": "REMEMBER",
+   "dur": 4.9
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 2.65
+  }
+ ]
+}
