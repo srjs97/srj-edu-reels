@@ -141,4 +141,4 @@ Carousel only (poll stopped 2026-12-16), 7:30 AM IST on Instagram and Facebook; 
 Facts: Hanumangarh district, Rajasthan, on the Ghaggar; name = "black bangles"; found by L.P. Tessitori, identified as Harappan by Amalananda Ghosh; ASI excavation 1960–69 led by B.B. Lal with B.K. Thapar; earliest known ploughed field, furrows crossing at right angles; citadel west (KLB1), lower town east (KLB2), grid layout; fire altars in citadel and lower town; 3 burial types, child's trepanned skull; camel bones; Ghaggar drying linked to abandonment.
 Dropped (one source or conflicting dates): dates (2800/2700/2600 BCE, 2300–1700 BCE differ), ASI museum 1983, drainage details, Day 12 already covers Ghaggar=Kalibangan.
 Sources: Wikipedia "Kalibangan"; Live History India "Kalibangan: A Harappan City Reveals its Secrets"; Lucknow University PDF "Kalibangan" (B.B. Lal's excavation summary).
-Buffer: carousel IG (pending), FB (pending).
+Buffer: carousel IG 6b2335e255ab2eb5f031645b, FB 6b2335e3b6be098f5946a89b (created 6:38 AM for 7:30 AM).
