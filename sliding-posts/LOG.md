@@ -142,3 +142,10 @@ Facts: Hanumangarh district, Rajasthan, on the Ghaggar; name = "black bangles"; 
 Dropped (one source or conflicting dates): dates (2800/2700/2600 BCE, 2300–1700 BCE differ), ASI museum 1983, drainage details, Day 12 already covers Ghaggar=Kalibangan.
 Sources: Wikipedia "Kalibangan"; Live History India "Kalibangan: A Harappan City Reveals its Secrets"; Lucknow University PDF "Kalibangan" (B.B. Lal's excavation summary).
 Buffer: carousel IG 6b2335e255ab2eb5f031645b, FB 6b2335e3b6be098f5946a89b (created 6:38 AM for 7:30 AM).
+
+## Day 23 – Indian Polity: Constitution adopted (26 Nov 1949) vs enforced (26 Jan 1950) (scheduled for 2026-12-18)
+Carousel only (poll stopped 2026-12-16), 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run.
+Facts: adopted 26 Nov 1949; enforced 26 Jan 1950 (Republic); 26 Nov = Constitution Day (announced 11 Oct 2015, notified 19 Nov 2015; earlier National Law Day); Art 394 = some provisions effective 26 Nov 1949; those include Art 5-9, 60, 324; original 395 Articles, 22 Parts, 8 Schedules; signed 24 Jan 1950 by 284 members, Rajendra Prasad elected first President same day; framing took 2 years 11 months 18 days.
+Dropped (one source): why 26 Jan = Purna Swaraj 1930 (sources conflict/absent), Law Day started 1979, Drafting Committee 29 Aug 1947.
+Sources: PIB factsheet 148584; Wikipedia "Constitution of India" and "Constitution Day (India)"; GKToday Article 394; Drishti IAS (Constitution Day pages); Vedantu enactment.
+Buffer: (not yet created)
