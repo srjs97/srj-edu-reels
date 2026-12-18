@@ -148,4 +148,4 @@ Carousel only (poll stopped 2026-12-16), 7:30 AM IST on Instagram and Facebook; 
 Facts: adopted 26 Nov 1949; enforced 26 Jan 1950 (Republic); 26 Nov = Constitution Day (announced 11 Oct 2015, notified 19 Nov 2015; earlier National Law Day); Art 394 = some provisions effective 26 Nov 1949; those include Art 5-9, 60, 324; original 395 Articles, 22 Parts, 8 Schedules; signed 24 Jan 1950 by 284 members, Rajendra Prasad elected first President same day; framing took 2 years 11 months 18 days.
 Dropped (one source): why 26 Jan = Purna Swaraj 1930 (sources conflict/absent), Law Day started 1979, Drafting Committee 29 Aug 1947.
 Sources: PIB factsheet 148584; Wikipedia "Constitution of India" and "Constitution Day (India)"; GKToday Article 394; Drishti IAS (Constitution Day pages); Vedantu enactment.
-Buffer: (not yet created)
+Buffer: carousel IG 6b248744c0c7ba1de169aba6, FB 6b2487449ad967ec1ee1319a (created 6:37 AM for 7:30 AM).
