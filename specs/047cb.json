@@ -1,0 +1,230 @@
+{
+ "style": "explainer",
+ "topicNo": 47,
+ "thingA": "IONIC",
+ "thingB": "COVALENT",
+ "colA": [
+  60,
+  130,
+  240
+ ],
+ "colB": [
+  255,
+  150,
+  60
+ ],
+ "voice": "voice/047.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧂",
+      "glow": [
+       110,
+       190,
+       240
+      ],
+      "size": 380,
+      "name": "IONIC"
+     },
+     {
+      "icon": "🍬",
+      "glow": [
+       255,
+       150,
+       200
+      ],
+      "size": 380,
+      "name": "COVALENT"
+     }
+    ],
+    "vs": true
+   },
+   "captions": [
+    "ഉപ്പും പഞ്ചസാരയും **ഒരുപോലെ**?"
+   ],
+   "capAt": [
+    0
+   ],
+   "head": "IONIC VS COVALENT",
+   "dur": 2.5
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "cb",
+    "mode": "bulbs"
+   },
+   "captions": [
+    "ഉപ്പുവെള്ളം **കറന്റ്** കടത്തിവിടും",
+    "പഞ്ചസാര **കടത്തിവിടില്ല**!"
+   ],
+   "capAt": [
+    0.2,
+    2.8
+   ],
+   "head": "SALT VS SUGAR",
+   "dur": 5.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "❓",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "എന്താണ് **കാരണം**?",
+    "ഉത്തരം **അവസാനം**"
+   ],
+   "capAt": [
+    0.2,
+    2.6
+   ],
+   "head": "WHY?",
+   "dur": 3.8
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "cb",
+    "mode": "transfer"
+   },
+   "captions": [
+    "ഉപ്പിൽ ഇലക്ട്രോൺ **കൊടുക്കുന്നു**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SALT: NaCl",
+   "dur": 3.5
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "cb",
+    "mode": "attract"
+   },
+   "captions": [
+    "കൊടുത്തവൻ **+**, വാങ്ങിയവൻ **-**",
+    "**അയോണിക്** ബോണ്ട്"
+   ],
+   "capAt": [
+    0.2,
+    3.6
+   ],
+   "head": "IONIC BOND",
+   "dur": 7.0
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "cb",
+    "mode": "share"
+   },
+   "captions": [
+    "പഞ്ചസാരയിൽ **പങ്കുവയ്ക്കുന്നു**",
+    "**കോവാലന്റ്** ബോണ്ട്"
+   ],
+   "capAt": [
+    0.2,
+    3.6
+   ],
+   "head": "COVALENT BOND",
+   "dur": 7.0
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "cb",
+    "mode": "ions"
+   },
+   "captions": [
+    "ഉപ്പ് അലിഞ്ഞാൽ **അയോണുകൾ**",
+    "ചാർജ് **കറന്റ്** കടത്തിവിടും"
+   ],
+   "capAt": [
+    0.2,
+    3.0
+   ],
+   "head": "WHY SALT CONDUCTS",
+   "dur": 6.4
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "cb",
+    "mode": "neutral"
+   },
+   "captions": [
+    "പഞ്ചസാരയിൽ **ചാർജില്ല**",
+    "അതുകൊണ്ട് **കറന്റ് ഇല്ല**"
+   ],
+   "capAt": [
+    0.2,
+    3.2
+   ],
+   "head": "WHY SUGAR DOESN'T",
+   "dur": 6.9
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "ELECTRONS",
+      "GIVE",
+      "SHARE"
+     ],
+     [
+      "BOND",
+      "IONIC",
+      "COVALENT"
+     ],
+     [
+      "IN WATER",
+      "CURRENT",
+      "NO CURRENT"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**കൊടുത്താൽ** അയോണിക്",
+    "**പങ്കുവച്ചാൽ** കോവാലന്റ്"
+   ],
+   "capAt": [
+    0.2,
+    3.4
+   ],
+   "head": "REMEMBER",
+   "dur": 7.1
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 5.76
+  }
+ ]
+}
