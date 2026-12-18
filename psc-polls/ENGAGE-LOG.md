@@ -58,3 +58,6 @@ Last WRONG answer = C, so the 1 PM Guess caption starts with: C) ഒളിമ്
 1. 9:00 AM WHICH ONE IS WRONG | A) കബനി കിഴക്കോട്ട് ഒഴുകുന്നു B) പെരിയാർ ഇടുക്കിയിൽ ഉദ്ഭവം C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് D) കേരളത്തിൽ 44 നദികൾ | ANSWER C (longest river in Kerala is Periyar; Bharathapuzha is 2nd) | engage-images/2026-12-17-wrong-1.png | caption began C) 8 (UTs)
 Next 1 PM Guess caption starts with: C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് (wrong; Periyar is longest).
 Buffer (status scheduled): IG 6b2349e87f34d5a51fcd64f9, FB 6b2349e8df101201b0c95844. Google Sheet not attempted.
+## 2026-12-18 WRONG task (prepared 18 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) ദേശീയ പക്ഷി മയിൽ B) ദേശീയ മൃഗം സിംഹം C) ദേശീയ പുഷ്പം താമര D) ദേശീയ ഗീതം വന്ദേമാതരം | ANSWER B (national animal is the tiger, not lion) | engage-images/2026-12-18-wrong-1.png | caption began C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് (no 17 Dec Guess logged, last logged answer used) | Buffer IG 6b249c68c0c7ba1de1700ac5, FB 6b249c69c0c7ba1de1700ac7 (status scheduled).
+Next 1 PM Guess caption starts with: B) ദേശീയ മൃഗം സിംഹം (wrong; national animal is the tiger). Google Sheet not attempted.
