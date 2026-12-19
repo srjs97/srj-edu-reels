@@ -61,3 +61,6 @@ Buffer (status scheduled): IG 6b2349e87f34d5a51fcd64f9, FB 6b2349e8df101201b0c95
 ## 2026-12-18 WRONG task (prepared 18 Dec 8 AM run)
 1. 9:00 AM WHICH ONE IS WRONG | A) ദേശീയ പക്ഷി മയിൽ B) ദേശീയ മൃഗം സിംഹം C) ദേശീയ പുഷ്പം താമര D) ദേശീയ ഗീതം വന്ദേമാതരം | ANSWER B (national animal is the tiger, not lion) | engage-images/2026-12-18-wrong-1.png | caption began C) ഭാരതപ്പുഴ ഏറ്റവും നീളം കൂടിയത് (no 17 Dec Guess logged, last logged answer used) | Buffer IG 6b249c68c0c7ba1de1700ac5, FB 6b249c69c0c7ba1de1700ac7 (status scheduled).
 Next 1 PM Guess caption starts with: B) ദേശീയ മൃഗം സിംഹം (wrong; national animal is the tiger). Google Sheet not attempted.
+## 2026-12-19 WRONG task (prepared 19 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) ഹൃദയത്തിൽ 4 അറകൾ B) ഇൻസുലിൻ ഉണ്ടാക്കുന്നത് കരൾ C) മനുഷ്യന് 206 അസ്ഥികൾ D) ഏറ്റവും വലിയ അവയവം ത്വക്ക് | ANSWER B (insulin is made by the pancreas) | engage-images/2026-12-19-wrong-1.png | caption began B) ദേശീയ മൃഗം സിംഹം (no 18 Dec Guess logged, last logged answer used)
+Next Guess/next day caption starts with: B) ഇൻസുലിൻ ഉണ്ടാക്കുന്നത് കരൾ (wrong; pancreas makes insulin).
