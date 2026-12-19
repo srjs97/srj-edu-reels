@@ -113,3 +113,7 @@ Next run's caption starts with answer: A) Rajasthan. Note: no CA posts found in 
 ## 2026-12-18 12:30 PM IST (single daily slot; card 2026-12-18-ca-1230.png)
 Q: Total outlay of the GOBARdhan (national unified CBG) scheme approved by Union Cabinet? | Answer: B) ₹23,731 കോടി | Expl: Cabinet approved 6 Aug 2026, launched 1 Oct 2026, FY27-FY36; 16 Dec 2026 in-principle assistance Rs 993.25 cr for 59 CBG projects (single source for this last point). | Sources: PMIndia, Business Standard 6 Aug 2026, Deccan Herald, LegacyIAS PIB summary 16 Dec | Buffer IG 6b24cdcd4242b7afb62ef044, FB 6b24cdcd87fe2d6a446f277a
 Next run's caption starts with answer: B) ₹23,731 crore. Other candidates: IBC at 10 (MCA, 16 Dec), India-Belgium strategic partnership, Bhakra Dam dam-safety award (PIB 2349455), Vivek Vilasini Richard Mille Art Prize.
+
+## 2026-12-19 12:30 PM IST (single daily slot; card 2026-12-19-ca-1230.png)
+Q: Country in WHO South-East Asia Region certified malaria-free by WHO in Dec 2026? | Answer: B) ഭൂട്ടാൻ (Bhutan) | Expl: certified 16 Dec 2026; fourth in the region after Maldives, Sri Lanka, Timor-Leste; ~40,000 cases in 1994, last local case Nov 2021; needs 3+ years zero local transmission. (Sources disagree on global count, 48th vs 49th, so not asked.) | Sources: Newsonair 16 Dec 2026, Bol News 16 Dec 2026, C4S 19 Dec | Buffer IDs: see below
+Next run's caption starts with answer: B) Bhutan. Other candidates: Ganga floodplain SC order, Climate Finance Taxonomy (DEA 17 Dec), Samudra Prachet ICG vessel, India first World Team Squash medal.
