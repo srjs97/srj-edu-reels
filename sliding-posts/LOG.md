@@ -149,3 +149,10 @@ Facts: adopted 26 Nov 1949; enforced 26 Jan 1950 (Republic); 26 Nov = Constituti
 Dropped (one source): why 26 Jan = Purna Swaraj 1930 (sources conflict/absent), Law Day started 1979, Drafting Committee 29 Aug 1947.
 Sources: PIB factsheet 148584; Wikipedia "Constitution of India" and "Constitution Day (India)"; GKToday Article 394; Drishti IAS (Constitution Day pages); Vedantu enactment.
 Buffer: carousel IG 6b248744c0c7ba1de169aba6, FB 6b2487449ad967ec1ee1319a (created 6:37 AM for 7:30 AM).
+
+## Day 24 – Kerala Geography: Rivers of Kerala (lengths, ranks, east-flowing) (scheduled for 2026-12-19)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run.
+Sheet topic ("Palakkad largest district") duplicates Day 14 and is outdated, so rivers used instead.
+Facts: 44 rivers (41 west, 3 east); Periyar longest 244 km; Idukki Dam on Periyar; Bharathapuzha 209 km, 2nd, also Nila/Ponnani river, joins sea at Ponnani; Pamba 176 km, 3rd, Sabarimala on its banks, feeds Vembanad; top 5 Periyar, Bharathapuzha, Pamba, Chaliyar, Chalakudy; east-flowing Kabini, Bhavani, Pambar; Kallada irrigation project = Kerala's largest, Thenmala Dam.
+Dropped (one source/conflict): basin area (6,186 vs 6,810 km2), Kallada length (120 vs 121), Chaliyar origin, Periyar origin/mouth details, Chalakudy fish stat, Pambar joining Kaveri.
+Sources: Wikipedia List of rivers of Kerala, Periyar, Bharathappuzha, Pamba, Kallada, Pambar pages; Testbook Rivers in Kerala.
