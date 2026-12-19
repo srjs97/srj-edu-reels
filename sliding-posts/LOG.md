@@ -156,3 +156,4 @@ Sheet topic ("Palakkad largest district") duplicates Day 14 and is outdated, so 
 Facts: 44 rivers (41 west, 3 east); Periyar longest 244 km; Idukki Dam on Periyar; Bharathapuzha 209 km, 2nd, also Nila/Ponnani river, joins sea at Ponnani; Pamba 176 km, 3rd, Sabarimala on its banks, feeds Vembanad; top 5 Periyar, Bharathapuzha, Pamba, Chaliyar, Chalakudy; east-flowing Kabini, Bhavani, Pambar; Kallada irrigation project = Kerala's largest, Thenmala Dam.
 Dropped (one source/conflict): basin area (6,186 vs 6,810 km2), Kallada length (120 vs 121), Chaliyar origin, Periyar origin/mouth details, Chalakudy fish stat, Pambar joining Kaveri.
 Sources: Wikipedia List of rivers of Kerala, Periyar, Bharathappuzha, Pamba, Kallada, Pambar pages; Testbook Rivers in Kerala.
+Buffer: carousel IG 6b25d8d047b676a5063f72ca, FB 6b25d8d147b676a5063f72cc (created 6:37 AM for 7:30 AM).
