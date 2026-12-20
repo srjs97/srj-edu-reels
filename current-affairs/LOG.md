@@ -117,3 +117,7 @@ Next run's caption starts with answer: B) ₹23,731 crore. Other candidates: IBC
 ## 2026-12-19 12:30 PM IST (single daily slot; card 2026-12-19-ca-1230.png)
 Q: Country in WHO South-East Asia Region certified malaria-free by WHO in Dec 2026? | Answer: B) ഭൂട്ടാൻ (Bhutan) | Expl: certified 16 Dec 2026; fourth in the region after Maldives, Sri Lanka, Timor-Leste; ~40,000 cases in 1994, last local case Nov 2021; needs 3+ years zero local transmission. (Sources disagree on global count, 48th vs 49th, so not asked.) | Sources: Newsonair 16 Dec 2026, Bol News 16 Dec 2026, C4S 19 Dec | Buffer IG 6b261f7526775268ff2e8da3, FB 6b261f75d0c4ec9f2a3e786a
 Next run's caption starts with answer: B) Bhutan. Other candidates: Ganga floodplain SC order, Climate Finance Taxonomy (DEA 17 Dec), Samudra Prachet ICG vessel, India first World Team Squash medal.
+
+## 2026-12-20 12:30 PM IST (single daily slot; card 2026-12-20-ca-1230.png)
+Q: Which department published India's Climate Finance Taxonomy framework (17 Dec 2026)? | Answer: B) സാമ്പത്തിക കാര്യ വകുപ്പ് (DEA) | Expl: first-phase voluntary framework, "Adaptation First", Tier 1/Tier 2/Transition categories; inter-ministerial committee chaired by Chief Economic Adviser; sectoral annexes to follow. | Sources: The Hans India (IANS) 17 Dec 2026, The Policy Edge 17 Dec 2026 | Buffer IG 6b2770f18853afb10b0f9d11, FB 6b2770f28853afb10b0f9d94
+Next run's caption starts with answer: B) DEA. Other candidates: Samudra Prachet ICG vessel, India first World Team Squash medal, IBC at 10, Ganga floodplain SC order.
