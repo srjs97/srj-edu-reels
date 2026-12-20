@@ -163,4 +163,4 @@ Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the P
 Facts: IST based on 82°30′E; passes near Mirzapur (UP); 5 states UP, MP, Chhattisgarh, Odisha, AP; central meridian; GMT+5:30; 15°=1 hr, 1°=4 min (82.5×4=330 min); chosen 1905, in force 1 Jan 1906; Calcutta Time / Bombay Time (UTC+4:51) before; nationwide 1 Sept 1947; east-west gap about 2 hrs, one zone.
 Dropped (one source): Chaibagan time, NPL keeps IST, no DST except 1962/65/71 wars, Sri Lanka follows IST, Goldingham/Madras 1802, Tuni town on the line.
 Sources: Wikipedia "Time in India" and "Mirzapur"; Chegg India "Standard Meridian of India"; Byjus IAS questions; Tribune India "Clock that governs a billion lives"; ETV Bharat "Know all about Indian Standard Time".
-Buffer: (not yet scheduled)
+Buffer: carousel IG 6b272a63c7a6e541bdffba29, FB 6b272a63425e7504c47080ae (created 6:38 AM for 7:30 AM).
