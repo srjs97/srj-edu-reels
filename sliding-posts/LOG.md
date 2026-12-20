@@ -157,3 +157,10 @@ Facts: 44 rivers (41 west, 3 east); Periyar longest 244 km; Idukki Dam on Periya
 Dropped (one source/conflict): basin area (6,186 vs 6,810 km2), Kallada length (120 vs 121), Chaliyar origin, Periyar origin/mouth details, Chalakudy fish stat, Pambar joining Kaveri.
 Sources: Wikipedia List of rivers of Kerala, Periyar, Bharathappuzha, Pamba, Kallada, Pambar pages; Testbook Rivers in Kerala.
 Buffer: carousel IG 6b25d8d047b676a5063f72ca, FB 6b25d8d147b676a5063f72cc (created 6:37 AM for 7:30 AM).
+
+## Day 25 – Indian & World Geography: Indian Standard Time, 82°30′E, Mirzapur (scheduled for 2026-12-21)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-20.
+Facts: IST based on 82°30′E; passes near Mirzapur (UP); 5 states UP, MP, Chhattisgarh, Odisha, AP; central meridian; GMT+5:30; 15°=1 hr, 1°=4 min (82.5×4=330 min); chosen 1905, in force 1 Jan 1906; Calcutta Time / Bombay Time (UTC+4:51) before; nationwide 1 Sept 1947; east-west gap about 2 hrs, one zone.
+Dropped (one source): Chaibagan time, NPL keeps IST, no DST except 1962/65/71 wars, Sri Lanka follows IST, Goldingham/Madras 1802, Tuni town on the line.
+Sources: Wikipedia "Time in India" and "Mirzapur"; Chegg India "Standard Meridian of India"; Byjus IAS questions; Tribune India "Clock that governs a billion lives"; ETV Bharat "Know all about Indian Standard Time".
+Buffer: (not yet scheduled)
