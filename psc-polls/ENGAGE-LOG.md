@@ -68,3 +68,6 @@ Buffer (status scheduled): IG 6b25ede29707a66600619100, FB 6b25ede3f769fff11520d
 ## 2026-12-20 WRONG task (prepared 20 Dec 8 AM run)
 1. 9:00 AM WHICH ONE IS WRONG | A) ആദ്യ രാഷ്ട്രപതി രാജേന്ദ്രപ്രസാദ് B) ആദ്യ വനിതാ PM ഇന്ദിരാഗാന്ധി C) ആദ്യ ഉപഗ്രഹം ആര്യഭട്ട D) ആദ്യ ചാന്ദ്രദൗത്യം മംഗൾയാൻ | ANSWER D (Mangalyaan is the Mars mission; first lunar mission is Chandrayaan-1) | engage-images/2026-12-20-wrong-1.png | caption began B) ഇൻസുലിൻ ഉണ്ടാക്കുന്നത് കരൾ (19 Dec answer) | Buffer IG 6b273f59544619e160d95557, FB 6b273f59c7a6e541bd05a628 (status scheduled).
 Next day's caption starts with: D) ആദ്യ ചാന്ദ്രദൗത്യം മംഗൾയാൻ (wrong; Mangalyaan is Mars, Chandrayaan-1 is the first lunar mission). Google Sheet not attempted.
+## 2026-12-21 WRONG task (prepared 21 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) ലോക്സഭയിൽ 543 സീറ്റുകൾ B) രാജ്യസഭ സ്ഥിരം സഭ C) രാഷ്ട്രപതിയെ ജനം നേരിട്ട് തിരഞ്ഞെടുക്കുന്നു D) റിപ്പബ്ലിക് ആയത് 1950 | ANSWER C (President is elected indirectly by an electoral college) | engage-images/2026-12-21-wrong-1.png | caption began D) ആദ്യ ചാന്ദ്രദൗത്യം മംഗൾയാൻ (20 Dec answer)
+Next day's caption starts with: C) രാഷ്ട്രപതിയെ ജനം നേരിട്ട് തിരഞ്ഞെടുക്കുന്നു (wrong; elected indirectly by electoral college).
