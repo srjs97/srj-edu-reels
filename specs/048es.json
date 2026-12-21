@@ -1,0 +1,390 @@
+{
+ "style": "explainer",
+ "topicNo": 48,
+ "thingA": "EVAPORATION",
+ "thingB": "SUBLIMATION",
+ "colA": [
+  70,
+  150,
+  255
+ ],
+ "colB": [
+  150,
+  210,
+  255
+ ],
+ "voice": "voice/048.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "💧",
+      "glow": [
+       70,
+       150,
+       255
+      ],
+      "size": 380,
+      "name": "LIQUID"
+     },
+     {
+      "icon": "🧊",
+      "glow": [
+       150,
+       210,
+       255
+      ],
+      "size": 380,
+      "name": "SOLID"
+     }
+    ],
+    "vs": true
+   },
+   "captions": [
+    "ദ്രാവകമാകാതെ **വാതകം** ആകുമോ?"
+   ],
+   "capAt": [
+    0
+   ],
+   "head": "EVAPORATION VS SUBLIMATION",
+   "dur": 7.3
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "es",
+    "mode": "camphor"
+   },
+   "captions": [
+    "അലമാരയിലെ **കർപ്പൂരം** അപ്രത്യക്ഷമാകുന്നു"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "WHERE DID IT GO?",
+   "dur": 5.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "es",
+    "mode": "camphor",
+    "y": 830
+   },
+   "captions": [
+    "ഉരുകിയ **തുള്ളി** പോലുമില്ല!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "NO LIQUID!",
+   "dur": 2.6
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "❓",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "ഉത്തരം **അവസാനം**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "ANSWER AT THE END",
+   "dur": 2.5
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "💧",
+      "glow": [
+       70,
+       150,
+       255
+      ],
+      "size": 460
+     }
+    ]
+   },
+   "captions": [
+    "ആദ്യം **ബാഷ്പീകരണം**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "EVAPORATION",
+   "dur": 2.5
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "particles",
+    "boxes": [
+     {
+      "liquid": [
+       60,
+       120,
+       230
+      ],
+      "dot": [
+       150,
+       210,
+       255
+      ],
+      "speed": 1.3,
+      "steam": true,
+      "label": "LIQUID TO GAS"
+     }
+    ]
+   },
+   "captions": [
+    "നനഞ്ഞ തുണി **ഉണങ്ങുന്നു**",
+    "കുളത്തിലെ വെള്ളം **കുറയുന്നു**"
+   ],
+   "capAt": [
+    0.2,
+    2.4
+   ],
+   "head": "EVERYDAY EVAPORATION",
+   "dur": 4.25
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "💧",
+      "label": "LIQUID",
+      "glow": [
+       70,
+       150,
+       255
+      ]
+     },
+     {
+      "icon": "💨",
+      "label": "GAS",
+      "glow": [
+       200,
+       220,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "ദ്രാവകം **ഉപരിതലത്തിൽ** നിന്ന്",
+    "**വാതകമാകുന്നു**"
+   ],
+   "capAt": [
+    0.2,
+    2.0
+   ],
+   "head": "FROM THE SURFACE",
+   "dur": 3.45
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🌡️",
+      "glow": [
+       255,
+       150,
+       60
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "**ഏത് താപനിലയിലും** നടക്കും"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "ANY TEMPERATURE",
+   "dur": 2.1
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧊",
+      "glow": [
+       150,
+       210,
+       255
+      ],
+      "size": 460
+     }
+    ]
+   },
+   "captions": [
+    "ഇനി **സപ്ലിമേഷൻ**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SUBLIMATION",
+   "dur": 1.97
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "es",
+    "mode": "skip"
+   },
+   "captions": [
+    "**ഖരം** ദ്രാവകമാകാതെ",
+    "നേരിട്ട് **വാതകം**"
+   ],
+   "capAt": [
+    0.2,
+    2.8
+   ],
+   "head": "SKIPS THE LIQUID",
+   "dur": 5.63
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "⚪",
+      "glow": [
+       200,
+       200,
+       230
+      ],
+      "label": "CAMPHOR"
+     },
+     {
+      "icon": "⚫",
+      "glow": [
+       160,
+       160,
+       190
+      ],
+      "label": "MOTHBALL"
+     },
+     {
+      "icon": "🧊",
+      "glow": [
+       150,
+       210,
+       255
+      ],
+      "label": "DRY ICE"
+     }
+    ]
+   },
+   "captions": [
+    "**കർപ്പൂരം**, നാഫ്തലീൻ ഗുളിക",
+    "**ഉണങ്ങിയ ഐസ്**"
+   ],
+   "capAt": [
+    0.2,
+    2.6
+   ],
+   "head": "EXAMPLES",
+   "dur": 4.6
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "⚪",
+      "glow": [
+       200,
+       200,
+       230
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "അതാണ് **കർപ്പൂരത്തിന്റെ** രഹസ്യം!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "THE ANSWER",
+   "dur": 2.55
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "STARTS AS",
+      "LIQUID",
+      "SOLID"
+     ],
+     [
+      "PATH",
+      "LIQUID TO GAS",
+      "SOLID TO GAS"
+     ],
+     [
+      "EXAMPLE",
+      "WET CLOTH",
+      "CAMPHOR"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "ദ്രാവകത്തിൽ നിന്ന് = **ബാഷ്പീകരണം**",
+    "ഖരത്തിൽ നിന്ന് നേരിട്ട് = **സപ്ലിമേഷൻ**"
+   ],
+   "capAt": [
+    1.3,
+    4.0
+   ],
+   "head": "REMEMBER",
+   "dur": 6.52
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 3.63
+  }
+ ]
+}
