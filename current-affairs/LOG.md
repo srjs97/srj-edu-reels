@@ -134,3 +134,5 @@ Next run's caption starts with answer: B) DEA. Other candidates: Samudra Prachet
 9 75th Indian Pharmaceutical Congress inaugurated by Om Birla, New Delhi | Newsonair 18 Dec, UNI, Deccan Chronicle
 10 ICG second indigenous pollution control vessel Samudra Prachet inducted 17 Dec (Goa Shipyard, Chennai-based) | ThePrint, GKToday
 Dropped as unverified/contradictory: EU EUR90bn Ukraine loan (was Dec 2025), U19 Asia Cup, trade deficit (conflicting), RBI board (single source), Kohli ODI.
+
+Buffer 21 Dec 12:30 PM carousel (scheduled): IG 6b28c22f0a2e7b2b42c2c795, FB 6b28c22f544619e16065062f
