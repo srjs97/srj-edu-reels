@@ -164,3 +164,9 @@ Facts: IST based on 82°30′E; passes near Mirzapur (UP); 5 states UP, MP, Chha
 Dropped (one source): Chaibagan time, NPL keeps IST, no DST except 1962/65/71 wars, Sri Lanka follows IST, Goldingham/Madras 1802, Tuni town on the line.
 Sources: Wikipedia "Time in India" and "Mirzapur"; Chegg India "Standard Meridian of India"; Byjus IAS questions; Tribune India "Clock that governs a billion lives"; ETV Bharat "Know all about Indian Standard Time".
 Buffer: carousel IG 6b272a63c7a6e541bdffba29, FB 6b272a63425e7504c47080ae (created 6:38 AM for 7:30 AM).
+
+## Day 26 – General Science (Biology): DNA double helix, Watson & Crick 1953, Franklin (scheduled for 2026-12-21)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-21.
+Facts: Watson & Crick model in Nature 1953; Photo 51 by Franklin and student Gosling, shown by Wilkins to Watson; Nobel 1962 Watson/Crick/Wilkins; Franklin d. 1958 age 37, no posthumous Nobel; Chargaff A=T, G=C; A-T 2 H-bonds, G-C 3; sugar-phosphate backbone outside; antiparallel strands; ~10 bp/turn, 3.4 nm pitch, 2 nm width (textbook B-DNA values).
+Dropped (one source/conflict): Photo 51 exact date, Nature day (25 April), Chargaff exact year, pitch 3.32 nm variant.
+Sources: History.com Franklin article; Lumen Learning "Structure of DNA"; Wikipedia "Nucleic acid double helix" and "Chargaff's rules"; nobelprize.org 1962 Medicine.
