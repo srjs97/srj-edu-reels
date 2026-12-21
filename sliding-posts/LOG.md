@@ -170,3 +170,4 @@ Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the P
 Facts: Watson & Crick model in Nature 1953; Photo 51 by Franklin and student Gosling, shown by Wilkins to Watson; Nobel 1962 Watson/Crick/Wilkins; Franklin d. 1958 age 37, no posthumous Nobel; Chargaff A=T, G=C; A-T 2 H-bonds, G-C 3; sugar-phosphate backbone outside; antiparallel strands; ~10 bp/turn, 3.4 nm pitch, 2 nm width (textbook B-DNA values).
 Dropped (one source/conflict): Photo 51 exact date, Nature day (25 April), Chargaff exact year, pitch 3.32 nm variant.
 Sources: History.com Franklin article; Lumen Learning "Structure of DNA"; Wikipedia "Nucleic acid double helix" and "Chargaff's rules"; nobelprize.org 1962 Medicine.
+Buffer: carousel IG 6b287be269ca630ae263484f, FB 6b287be30a2e7b2b42ad38bf (created 6:38 AM for 7:30 AM).
