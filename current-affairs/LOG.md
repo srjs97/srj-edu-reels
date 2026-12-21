@@ -121,3 +121,16 @@ Next run's caption starts with answer: B) Bhutan. Other candidates: Ganga floodp
 ## 2026-12-20 12:30 PM IST (single daily slot; card 2026-12-20-ca-1230.png)
 Q: Which department published India's Climate Finance Taxonomy framework (17 Dec 2026)? | Answer: B) സാമ്പത്തിക കാര്യ വകുപ്പ് (DEA) | Expl: first-phase voluntary framework, "Adaptation First", Tier 1/Tier 2/Transition categories; inter-ministerial committee chaired by Chief Economic Adviser; sectoral annexes to follow. | Sources: The Hans India (IANS) 17 Dec 2026, The Policy Edge 17 Dec 2026 | Buffer IG 6b2770f18853afb10b0f9d11, FB 6b2770f28853afb10b0f9d94
 Next run's caption starts with answer: B) DEA. Other candidates: Samudra Prachet ICG vessel, India first World Team Squash medal, IBC at 10, Ganga floodplain SC order.
+
+## 2026-12-21 (carousel, 12:30 PM)
+1 INS Amini (+DSC A22) commissioned Visakhapatnam 18 Dec, GRSE-built ASW SWC | Newsonair 18 Dec, Deccan Chronicle, DD India
+2 Navy + Mauritius Coast Guard ~360 kg crystal meth (>Rs 500 cr), INS Ikshak | Newsonair 18 Dec, The Week, ThePrint
+3 Semicon 2.0 Design pillar launched by Ashwini Vaishnaw (40% global design workforce target) | Newsonair 18 Dec, Business Today
+4 India men's squash first World Team Championships bronze, Cheongju (lost semi to France 1-2) | Newsonair 18 Dec, Deccan Chronicle
+5 India-US Navy MoA on mutual submarine rescue support: USA | Newsonair 18 Dec, Deccan Chronicle
+6 Parliament Winter Session 21-30 Dec 2026 (Rijiju) | Deccan Chronicle, Deccan Herald, DTNext
+7 Kerala cabinet 16 Dec Attappadi package (infant mortality, malnutrition), CM V D Satheesan | Onmanorama, ThePrint, UNI
+8 Third Vande Bharat Jammu Tawi-Srinagar flagged off 17 Dec by Vaishnaw | Newsonair 17 Dec, Business Today
+9 75th Indian Pharmaceutical Congress inaugurated by Om Birla, New Delhi | Newsonair 18 Dec, UNI, Deccan Chronicle
+10 ICG second indigenous pollution control vessel Samudra Prachet inducted 17 Dec (Goa Shipyard, Chennai-based) | ThePrint, GKToday
+Dropped as unverified/contradictory: EU EUR90bn Ukraine loan (was Dec 2025), U19 Asia Cup, trade deficit (conflicting), RBI board (single source), Kohli ODI.
