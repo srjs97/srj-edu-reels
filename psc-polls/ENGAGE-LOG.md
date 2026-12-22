@@ -72,3 +72,6 @@ Next day's caption starts with: D) ആദ്യ ചാന്ദ്രദൗത�
 1. 9:00 AM WHICH ONE IS WRONG | A) ലോക്സഭയിൽ 543 സീറ്റുകൾ B) രാജ്യസഭ സ്ഥിരം സഭ C) രാഷ്ട്രപതിയെ ജനം നേരിട്ട് തിരഞ്ഞെടുക്കുന്നു D) റിപ്പബ്ലിക് ആയത് 1950 | ANSWER C (President is elected indirectly by an electoral college) | engage-images/2026-12-21-wrong-1.png | caption began D) ആദ്യ ചാന്ദ്രദൗത്യം മംഗൾയാൻ (20 Dec answer)
 Next day's caption starts with: C) രാഷ്ട്രപതിയെ ജനം നേരിട്ട് തിരഞ്ഞെടുക്കുന്നു (wrong; elected indirectly by electoral college).
 Buffer (status scheduled): IG 6b2890c969ca630ae26995be, FB 6b2890ca0a2e7b2b42b36eb9. Google Sheet not attempted.
+## 2026-12-22 WRONG task (prepared 22 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) റിപ്പബ്ലിക് ദിനം ജനുവരി 26 B) സ്വാതന്ത്ര്യദിനം ഓഗസ്റ്റ് 15 C) ഗാന്ധിജയന്തി ഒക്ടോബർ 12 D) ശിശുദിനം നവംബർ 14 | ANSWER C (Gandhi Jayanti is 2 October) | engage-images/2026-12-22-wrong-1.png | caption began C) രാഷ്ട്രപതിയെ ജനം നേരിട്ട് തിരഞ്ഞെടുക്കുന്നു (21 Dec answer) | Buffer IG 6b29e28057f52dcb11f23594, FB 6b29e280b73269c566167956 (status scheduled).
+Next day's caption starts with: C) ഗാന്ധിജയന്തി ഒക്ടോബർ 12 (wrong; it is 2 October). Google Sheet not attempted.
