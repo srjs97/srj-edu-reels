@@ -171,3 +171,9 @@ Facts: Watson & Crick model in Nature 1953; Photo 51 by Franklin and student Gos
 Dropped (one source/conflict): Photo 51 exact date, Nature day (25 April), Chargaff exact year, pitch 3.32 nm variant.
 Sources: History.com Franklin article; Lumen Learning "Structure of DNA"; Wikipedia "Nucleic acid double helix" and "Chargaff's rules"; nobelprize.org 1962 Medicine.
 Buffer: carousel IG 6b287be269ca630ae263484f, FB 6b287be30a2e7b2b42ad38bf (created 6:38 AM for 7:30 AM).
+
+## Day 27 – General Science (Physics): Mass vs Weight, Moon gravity 1/6 (scheduled for 2026-12-22)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-22.
+Facts: moon weight ~1/6 of Earth, mass unchanged; mass = kg (scalar); weight = N (vector); W = mg; Earth g 9.8; Moon g 1.62; 2 kg stone 19.6 N vs 3.2 N; beam balance (mass) vs spring balance (weight); weight higher at poles, lower at equator; mass constant, weight can be zero in free fall/space.
+Dropped (one source/not stated): weight direction to Earth centre (Day 17 covers vector), kgf conversions.
+Sources: Anantam IAS "Difference between mass and weight"; Vedantu "Mass vs Weight".
