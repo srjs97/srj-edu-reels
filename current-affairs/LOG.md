@@ -149,3 +149,4 @@ Buffer 21 Dec 12:30 PM carousel (scheduled): IG 6b28c22f0a2e7b2b42c2c795, FB 6b2
 9 Kerala water policy: Water Resources Minister Mons Joseph; CM Satheesan workshop 17 Dec | The South First 18 Dec, UNI/NewsBytes
 10 Goa Liberation Day 19 Dec: Operation Vijay 1961, 451 yrs Portuguese rule, statehood 30 May 1987 | AffairsCloud 19 Dec, C4S
 Not asked (single source): Arun-3 free-power share, Surya Ghar subsidy/target date, Kerala water policy rollout date.
+Buffer 22 Dec 12:30 PM carousel (scheduled): IG 6b2a138557f52dcb1103282b, FB 6b2a1386b73269c566270838
