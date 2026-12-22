@@ -136,3 +136,16 @@ Next run's caption starts with answer: B) DEA. Other candidates: Samudra Prachet
 Dropped as unverified/contradictory: EU EUR90bn Ukraine loan (was Dec 2025), U19 Asia Cup, trade deficit (conflicting), RBI board (single source), Kohli ODI.
 
 Buffer 21 Dec 12:30 PM carousel (scheduled): IG 6b28c22f0a2e7b2b42c2c795, FB 6b28c22f544619e16065062f
+
+## 2026-12-22 (carousel, 12:30 PM)
+1 PM Surya Ghar: new applications paused, 1 crore household target reached (MNRE, 18 Dec) | SolarQuarter 18 Dec, Swarajya, Trak
+2 Arun-3 (900 MW, Nepal) tripartite agreement: Investment Board Nepal, SJVN Arun-3 PDC, lenders (17 Dec) | Newsonair 17 Dec, Himalayan Times
+3 PRATHAM, first sovereign military LLM for Army (10B params, Neuralix AI, ADITI 2.0) | ThePrint, YourStory
+4 India to join Horizon Europe (25th associated country, from Jan 2027, EUR 93.5 bn) | Brussels Signal/Brussels Times, Innovation News Network, Lovguiden (EU)
+5 Nagen Saikia (Assamese litterateur) died 18 Dec aged 87 | ThePrint, The Week, Sentinel Assam
+6 G20 Miami/Doral summit 14-15 Dec; UK takes 2027 presidency | WRI, NewsInAmerica, White House Doral Declaration
+7 India hands BRICS 2027 chair to China, 4th Sherpa meet Jaipur 19 Dec | Newsonair 19 Dec, ThePrint, UNI
+8 IPL 2027 mini-auction Goa 16 Dec: Pathirana Rs 28 cr (MI), Sonny Baker Rs 24 cr (DC), total Rs 223.20 cr | Outlook India, Mykhel
+9 Kerala water policy: Water Resources Minister Mons Joseph; CM Satheesan workshop 17 Dec | The South First 18 Dec, UNI/NewsBytes
+10 Goa Liberation Day 19 Dec: Operation Vijay 1961, 451 yrs Portuguese rule, statehood 30 May 1987 | AffairsCloud 19 Dec, C4S
+Not asked (single source): Arun-3 free-power share, Surya Ghar subsidy/target date, Kerala water policy rollout date.
