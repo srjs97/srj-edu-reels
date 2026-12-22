@@ -177,3 +177,4 @@ Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the P
 Facts: moon weight ~1/6 of Earth, mass unchanged; mass = kg (scalar); weight = N (vector); W = mg; Earth g 9.8; Moon g 1.62; 2 kg stone 19.6 N vs 3.2 N; beam balance (mass) vs spring balance (weight); weight higher at poles, lower at equator; mass constant, weight can be zero in free fall/space.
 Dropped (one source/not stated): weight direction to Earth centre (Day 17 covers vector), kgf conversions.
 Sources: Anantam IAS "Difference between mass and weight"; Vedantu "Mass vs Weight".
+Buffer: carousel IG 6b29cd4557f52dcb11eacee0, FB 6b29cd45b3fbd43a63a21ae1 (created 6:37 AM for 7:30 AM).
