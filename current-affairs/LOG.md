@@ -163,3 +163,5 @@ Buffer 22 Dec 12:30 PM carousel (scheduled): IG 6b2a138557f52dcb1103282b, FB 6b2
 9 Indigenous 10-qubit quantum processor unveiled, Amaravati Quantum Valley, 21 Dec (Naidu) | ThePrint, ETV Bharat
 10 Kumartuli (Kolkata) clay idols get GI tag | ETV Bharat, Adda247
 Not asked: Nagauri Paan Methi GI, Karnataka flag bill, Pollard UN interim chief (proposal only), Nagarathna CJI (far future). Only 1 Kerala item (no verified fresh Kerala govt news found).
+
+Buffer 2026-12-23 12:30 PM IST carousel scheduled: IG 6b2b650ac966e5f43c1155df, FB 6b2b650ac966e5f43c1155e0
