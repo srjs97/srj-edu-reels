@@ -1,0 +1,361 @@
+{
+ "style": "explainer",
+ "topicNo": 49,
+ "thingA": "FILTRATION",
+ "thingB": "DISTILLATION",
+ "colA": [
+  255,
+  150,
+  60
+ ],
+ "colB": [
+  70,
+  150,
+  255
+ ],
+ "voice": "voice/049.wav",
+ "scenes": [
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🌊",
+      "glow": [
+       70,
+       150,
+       255
+      ],
+      "size": 380,
+      "name": "SALT WATER"
+     },
+     {
+      "icon": "🥛",
+      "glow": [
+       255,
+       150,
+       60
+      ],
+      "size": 380,
+      "name": "DRINKABLE?"
+     }
+    ],
+    "vs": true
+   },
+   "captions": [
+    "ഉപ്പുവെള്ളം **അരിച്ചാൽ** കുടിക്കാമോ?"
+   ],
+   "capAt": [
+    0
+   ],
+   "head": "FILTRATION VS DISTILLATION",
+   "dur": 4.9
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "❓",
+      "glow": [
+       255,
+       200,
+       60
+      ],
+      "size": 440
+     }
+    ]
+   },
+   "captions": [
+    "ഉത്തരം **അവസാനം** പറയാം"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "ANSWER AT THE END",
+   "dur": 3.2
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "df",
+    "mode": "filter",
+    "sand": false,
+    "salt": false
+   },
+   "captions": [
+    "ആദ്യം **ഫിൽട്ടറേഷൻ**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "FILTRATION",
+   "dur": 3.45
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "df",
+    "mode": "filter",
+    "salt": false
+   },
+   "captions": [
+    "മണൽ, പൊടി, ഇല പോലെ",
+    "**ലയിക്കാത്തവ** തടയും"
+   ],
+   "capAt": [
+    0.2,
+    2.4
+   ],
+   "head": "INSOLUBLE STOPPED",
+   "dur": 4.85
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🍵",
+      "glow": [
+       255,
+       170,
+       70
+      ],
+      "size": 440
+     }
+    ]
+   },
+   "captions": [
+    "ചായ അരിക്കുന്നത് **ഫിൽട്ടറേഷൻ**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "TEA STRAINER",
+   "dur": 2.57
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "df",
+    "mode": "filter",
+    "sand": false
+   },
+   "captions": [
+    "അലിഞ്ഞ **ഉപ്പ്** കടന്നുപോകും"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SALT PASSES",
+   "dur": 3.63
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🧂",
+      "glow": [
+       255,
+       255,
+       255
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "ഉപ്പ് **പോകില്ല**!"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "SALT STAYS",
+   "dur": 2.65
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🔥",
+      "glow": [
+       255,
+       120,
+       50
+      ],
+      "size": 400
+     }
+    ]
+   },
+   "captions": [
+    "ഇനി **ഡിസ്റ്റിലേഷൻ**"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "DISTILLATION",
+   "dur": 1.48
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "hero",
+    "items": [
+     {
+      "icon": "🌡️",
+      "glow": [
+       255,
+       150,
+       60
+      ],
+      "size": 420
+     }
+    ]
+   },
+   "captions": [
+    "**തിളനിലയിലെ** വ്യത്യാസം"
+   ],
+   "capAt": [
+    0.2
+   ],
+   "head": "BOILING POINT",
+   "dur": 2.91
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "df",
+    "mode": "still"
+   },
+   "captions": [
+    "വെള്ളം **നീരാവിയാകും**",
+    "ഉപ്പ് **പാത്രത്തിൽ**"
+   ],
+   "capAt": [
+    0.2,
+    2.2
+   ],
+   "head": "BOIL IT",
+   "dur": 4.46
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "flow",
+    "items": [
+     {
+      "icon": "💨",
+      "label": "STEAM",
+      "glow": [
+       200,
+       220,
+       255
+      ]
+     },
+     {
+      "icon": "💧",
+      "label": "PURE WATER",
+      "glow": [
+       70,
+       150,
+       255
+      ]
+     }
+    ]
+   },
+   "captions": [
+    "നീരാവി **തണുപ്പിച്ചാൽ**",
+    "**ശുദ്ധജലം**"
+   ],
+   "capAt": [
+    0.2,
+    2.2
+   ],
+   "head": "COOL THE STEAM",
+   "dur": 4.36
+  },
+  {
+   "bg": "light",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "WORKS ON",
+      "UNDISSOLVED",
+      "DISSOLVED"
+     ],
+     [
+      "NEEDS",
+      "BARRIER",
+      "BOILING"
+     ],
+     [
+      "EXAMPLE",
+      "TEA STRAINER",
+      "SALT WATER"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "**ലയിക്കാത്തവ** = ഫിൽട്ടറേഷൻ",
+    "**ലയിച്ചവ** = ഡിസ്റ്റിലേഷൻ"
+   ],
+   "capAt": [
+    0.2,
+    2.6
+   ],
+   "head": "ANSWER",
+   "dur": 5.04
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "table",
+    "rows": [
+     [
+      "REMOVES",
+      "GRAINS",
+      "SALT"
+     ],
+     [
+      "HOW",
+      "STRAIN",
+      "BOIL"
+     ]
+    ],
+    "y": 520
+   },
+   "captions": [
+    "അരിച്ചാൽ **തരി** പോകും",
+    "തിളപ്പിച്ചാൽ **ഉപ്പ്** പോകും"
+   ],
+   "capAt": [
+    0.2,
+    2.8
+   ],
+   "head": "REMEMBER",
+   "dur": 5.4
+  },
+  {
+   "bg": "dark",
+   "visual": {
+    "type": "outro1"
+   },
+   "captions": [
+    "കൂടുതൽ അറിവുകൾക്കായി **SRJ EDU APP** ഫോളോ ചെയ്യൂ!"
+   ],
+   "capAt": [
+    0
+   ],
+   "dur": 3.69
+  }
+ ]
+}
