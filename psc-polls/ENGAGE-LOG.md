@@ -78,3 +78,4 @@ Next day's caption starts with: C) ഗാന്ധിജയന്തി ഒക�
 ## 2026-12-23 WRONG task (prepared 23 Dec 8 AM run)
 1. 9:00 AM WHICH ONE IS WRONG | A) ഓണം ചിങ്ങമാസത്തിൽ B) കഥകളി കേരളത്തിന്റെ കല C) മോഹിനിയാട്ടം ഗുജറാത്തിൽ D) വള്ളംകളി ആലപ്പുഴയിൽ പ്രശസ്തം | ANSWER C (Mohiniyattam is Kerala's classical dance) | engage-images/2026-12-23-wrong-1.png | caption began C) ഗാന്ധിജയന്തി ഒക്ടോബർ 12 (22 Dec answer)
 Next day's caption starts with: C) മോഹിനിയാട്ടം ഗുജറാത്തിൽ (wrong; Mohiniyattam is from Kerala). Google Sheet not attempted.
+Buffer (status scheduled): IG 6b2b33d1c966e5f43cffdaf8, FB 6b2b33d1a7f3c17585b05628.
