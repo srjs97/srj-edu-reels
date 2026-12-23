@@ -150,3 +150,16 @@ Buffer 21 Dec 12:30 PM carousel (scheduled): IG 6b28c22f0a2e7b2b42c2c795, FB 6b2
 10 Goa Liberation Day 19 Dec: Operation Vijay 1961, 451 yrs Portuguese rule, statehood 30 May 1987 | AffairsCloud 19 Dec, C4S
 Not asked (single source): Arun-3 free-power share, Surya Ghar subsidy/target date, Kerala water policy rollout date.
 Buffer 22 Dec 12:30 PM carousel (scheduled): IG 6b2a138557f52dcb1103282b, FB 6b2a1386b73269c566270838
+
+## 2026-12-23 (carousel, 12:30 PM)
+1 ICGS Aparajit FPV (Adamya class) commissioned 21 Dec: Goa Shipyard Ltd | MarineInsight, ANI, Defense Post
+2 IAF inducts HTT-40 Ankur at AFS Tambaram 22 Dec: HAL | ANI, ETV Bharat
+3 Praful Patel AIFF president 2026-30, unopposed (Chaubey withdrew) | Inshorts, KhelNow, MatrixNews
+4 India win ACC Women's U19 Asia Cup final vs Sri Lanka by 65 runs, Dubai 20 Dec | ANI, DailyNews.lk, Daily Pioneer
+5 Sarah Peluse (Stanford) 2026 SASTRA Ramanujan Prize | Stanford Math, GKToday
+6 Indoreonectes kadarensis loach, Chalakudy river, named for Kadar community (Zootaxa) | Zootaxa/mapress, AffairsCloud
+7 RBI allows Kotak Mahindra Bank up to 9.99% of IndusInd Bank (letter 18 Dec) | Free Press Journal, News Karnataka
+8 Core sector growth Nov 2026 4.55%, six-month low (Oct 11.6%) | The Wire, SteelOrbis
+9 Indigenous 10-qubit quantum processor unveiled, Amaravati Quantum Valley, 21 Dec (Naidu) | ThePrint, ETV Bharat
+10 Kumartuli (Kolkata) clay idols get GI tag | ETV Bharat, Adda247
+Not asked: Nagauri Paan Methi GI, Karnataka flag bill, Pollard UN interim chief (proposal only), Nagarathna CJI (far future). Only 1 Kerala item (no verified fresh Kerala govt news found).
