@@ -185,3 +185,5 @@ Facts: 3 sectors; primary = raw materials (agriculture, fishing, forestry, minin
 Dropped (one source/conflict): exact 55.3/50.6, secondary 25%, quinary definition (sources differ), Fisher 1935 term origin, 46.1% employment (ambiguous).
 Sources: Legacy IAS "Primary, Secondary & Tertiary Sectors"; Drishti IAS Economic Survey 2024-25; PRS Economic Survey 2024-25 summary; Wikipedia "Sector (economics)".
 Buffer: not yet created.
+
+Buffer IDs (Day 28, 7:30 AM 2026-12-23): IG 6b2b1ea00e2d6912ecbf922e, FB 6b2b1ea0a7f3c17585a85bf0 (scheduled)
