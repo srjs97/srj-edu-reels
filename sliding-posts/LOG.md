@@ -178,3 +178,10 @@ Facts: moon weight ~1/6 of Earth, mass unchanged; mass = kg (scalar); weight = N
 Dropped (one source/not stated): weight direction to Earth centre (Day 17 covers vector), kgf conversions.
 Sources: Anantam IAS "Difference between mass and weight"; Vedantu "Mass vs Weight".
 Buffer: carousel IG 6b29cd4557f52dcb11eacee0, FB 6b29cd45b3fbd43a63a21ae1 (created 6:37 AM for 7:30 AM).
+
+## Day 28 – Economy: Primary, Secondary, Tertiary sectors (scheduled for 2026-12-23)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-23.
+Facts: 3 sectors; primary = raw materials (agriculture, fishing, forestry, mining); secondary = manufacturing, construction; cotton to cloth, iron ore to steel; tertiary = services (banking, transport, IT, health, tourism); services ~55% of GVA (2024-25), up from ~51% (2013-14); primary employs 40%+ of workforce; agriculture GDP share under a fifth (16-18%); GDP biggest = tertiary, jobs biggest = primary.
+Dropped (one source/conflict): exact 55.3/50.6, secondary 25%, quinary definition (sources differ), Fisher 1935 term origin, 46.1% employment (ambiguous).
+Sources: Legacy IAS "Primary, Secondary & Tertiary Sectors"; Drishti IAS Economic Survey 2024-25; PRS Economic Survey 2024-25 summary; Wikipedia "Sector (economics)".
+Buffer: not yet created.
