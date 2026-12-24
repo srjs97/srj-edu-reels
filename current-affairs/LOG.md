@@ -165,3 +165,16 @@ Buffer 22 Dec 12:30 PM carousel (scheduled): IG 6b2a138557f52dcb1103282b, FB 6b2
 Not asked: Nagauri Paan Methi GI, Karnataka flag bill, Pollard UN interim chief (proposal only), Nagarathna CJI (far future). Only 1 Kerala item (no verified fresh Kerala govt news found).
 
 Buffer 2026-12-23 12:30 PM IST carousel scheduled: IG 6b2b650ac966e5f43c1155df, FB 6b2b650ac966e5f43c1155e0
+
+## 2026-12-24 (carousel, 12:30 PM)
+1 Azim Premji wins 2026 Indira Gandhi Prize for Peace, Disarmament and Development (Rs 1 cr; jury chair Shivshankar Menon) | ANI 22 Dec, Tribune, The Wire
+2 Kerala cabinet Rs 1,902.83 cr for December welfare pensions (CM V D Satheesan, 23 Dec) | UNI, Malabar News, Sathyam
+3 Shreyas Iyer India ODI captain vs Zimbabwe (Kishan VC; 3/6/9 Jan Kolkata/Hyderabad/Mumbai) | Sentinel Assam, India.com, Yahoo Sports
+4 UNSC recommends Catherine Pollard as interim UN Secretary-General till end Feb 2027 | Al Jazeera 22 Dec, ABC, ANI
+5 National Policy for Rare Diseases expanded 63 to 68 conditions | PIB, Zeebiz, India TV
+6 WII gharial hatching survey: 510 nests (MP 240) at NBWL standing committee | Deccan Herald, Indian Express (via NextIAS)
+7 PMFBY new risks: wild animal attack (optional add-on), paddy inundation | PIB (via LegacyIAS), Drishti IAS, Zeebiz
+8 H5N1 confirmed at Jagdalpur govt poultry farm, Chhattisgarh, 600+ chickens died, shops shut 21 days | India TV, Daily Pioneer, Hans India
+9 Two Manipur MLAs (Sheikh Noorul Hassan, Sapam Nishikanta) join BJP | ANI, UNI, Sentinel Assam
+10 Matak and Moran autonomous council polls 9 Jan 2027, counting 11 Jan | ANI, Sentinel Assam, OrissaPOST
+Dropped: Gaganyaan G1 date (Q1 vs April 2027 conflict), EU EUR90bn Ukraine (earlier mis-dated), ADGP Ajith Kumar (political), Modi trade-deal claims.
