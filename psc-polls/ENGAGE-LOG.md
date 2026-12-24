@@ -79,3 +79,6 @@ Next day's caption starts with: C) ഗാന്ധിജയന്തി ഒക�
 1. 9:00 AM WHICH ONE IS WRONG | A) ഓണം ചിങ്ങമാസത്തിൽ B) കഥകളി കേരളത്തിന്റെ കല C) മോഹിനിയാട്ടം ഗുജറാത്തിൽ D) വള്ളംകളി ആലപ്പുഴയിൽ പ്രശസ്തം | ANSWER C (Mohiniyattam is Kerala's classical dance) | engage-images/2026-12-23-wrong-1.png | caption began C) ഗാന്ധിജയന്തി ഒക്ടോബർ 12 (22 Dec answer)
 Next day's caption starts with: C) മോഹിനിയാട്ടം ഗുജറാത്തിൽ (wrong; Mohiniyattam is from Kerala). Google Sheet not attempted.
 Buffer (status scheduled): IG 6b2b33d1c966e5f43cffdaf8, FB 6b2b33d1a7f3c17585b05628.
+## 2026-12-24 WRONG task (prepared 24 Dec 8 AM run)
+1. 9:00 AM WHICH ONE IS WRONG | A) തലസ്ഥാനം ഡൽഹി B) വലിയ സംസ്ഥാനം രാജസ്ഥാൻ C) നീളമേറിയ നദി യമുന D) ഉയരം കൂടിയ കൊടുമുടി കാഞ്ചൻജംഗ | ANSWER C (longest river in India is the Ganga, not Yamuna) | engage-images/2026-12-24-wrong-1.png | caption began C) മോഹിനിയാട്ടം ഗുജറാത്തിൽ (23 Dec answer) | Buffer IG 6b2c858c19ced2050a88af65, FB 6b2c858db187c1e57c92b0ca (status scheduled).
+Next day's caption starts with: C) നീളമേറിയ നദി യമുന (wrong; Ganga is the longest). Google Sheet not attempted.
