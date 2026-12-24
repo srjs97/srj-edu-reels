@@ -187,3 +187,11 @@ Sources: Legacy IAS "Primary, Secondary & Tertiary Sectors"; Drishti IAS Economi
 Buffer: not yet created.
 
 Buffer IDs (Day 28, 7:30 AM 2026-12-23): IG 6b2b1ea00e2d6912ecbf922e, FB 6b2b1ea0a7f3c17585a85bf0 (scheduled)
+
+## Day 29 – Malayalam Grammar: ശുദ്ധപദം / അശുദ്ധപദം (scheduled for 2026-12-24)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-24.
+Sheet topic (Sanyasi/Sannyasi, Ujjwalam) dropped: not in any of the three spelling lists, so unverifiable.
+Facts (right vs wrong): ചെലവ് (ചിലവ്); തിരഞ്ഞെടുപ്പ് (തെരഞ്ഞെടുപ്പ്); കുടിശ്ശിക (കുടിശിഖ); ചങ്ങാത്തം (ചെങ്ങാത്തം); ഐച്ഛികം (ഐശ്ചികം); ശൃംഖല (ശൃംഘല); ശിപാർശ (ശുപാർശ); സ്രഷ്ടാവ് (സൃഷ്ടാവ്); കണ്ടുപിടിത്തം (കണ്ടുപിടുത്തം); യാദൃച്ഛികം (യാദൃശ്ചികം).
+Each pair is in all 3 sources. No poll (poll stopped 2026-12-16).
+Sources: Kerala govt Official Language dept glossary "തെറ്റും ശരിയും" (glossary.kerala.gov.in/t_and_f.php); pscpqsonline.com "മലയാള പദങ്ങളും അവയുടെ ശരി രൂപങ്ങളും"; lpsahelper.in "തെറ്റും ശരിയും".
+Buffer: not yet created.
