@@ -178,3 +178,5 @@ Buffer 2026-12-23 12:30 PM IST carousel scheduled: IG 6b2b650ac966e5f43c1155df, 
 9 Two Manipur MLAs (Sheikh Noorul Hassan, Sapam Nishikanta) join BJP | ANI, UNI, Sentinel Assam
 10 Matak and Moran autonomous council polls 9 Jan 2027, counting 11 Jan | ANI, Sentinel Assam, OrissaPOST
 Dropped: Gaganyaan G1 date (Q1 vs April 2027 conflict), EU EUR90bn Ukraine (earlier mis-dated), ADGP Ajith Kumar (political), Modi trade-deal claims.
+
+Buffer 2026-12-24 12:30 PM IST carousel: IG 6b2cb73cf4651c6202daba09, FB 6b2cb73dfbf01ead73f3b67d (scheduled)
