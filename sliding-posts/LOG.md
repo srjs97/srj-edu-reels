@@ -184,7 +184,7 @@ Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the P
 Facts: 3 sectors; primary = raw materials (agriculture, fishing, forestry, mining); secondary = manufacturing, construction; cotton to cloth, iron ore to steel; tertiary = services (banking, transport, IT, health, tourism); services ~55% of GVA (2024-25), up from ~51% (2013-14); primary employs 40%+ of workforce; agriculture GDP share under a fifth (16-18%); GDP biggest = tertiary, jobs biggest = primary.
 Dropped (one source/conflict): exact 55.3/50.6, secondary 25%, quinary definition (sources differ), Fisher 1935 term origin, 46.1% employment (ambiguous).
 Sources: Legacy IAS "Primary, Secondary & Tertiary Sectors"; Drishti IAS Economic Survey 2024-25; PRS Economic Survey 2024-25 summary; Wikipedia "Sector (economics)".
-Buffer: not yet created.
+Buffer: carousel IG 6b2c704ffd474052d293a19a, FB 6b2c7050fd474052d293a19b (scheduled 6:38 AM for 7:30 AM).
 
 Buffer IDs (Day 28, 7:30 AM 2026-12-23): IG 6b2b1ea00e2d6912ecbf922e, FB 6b2b1ea0a7f3c17585a85bf0 (scheduled)
 
@@ -194,4 +194,4 @@ Sheet topic (Sanyasi/Sannyasi, Ujjwalam) dropped: not in any of the three spelli
 Facts (right vs wrong): ചെലവ് (ചിലവ്); തിരഞ്ഞെടുപ്പ് (തെരഞ്ഞെടുപ്പ്); കുടിശ്ശിക (കുടിശിഖ); ചങ്ങാത്തം (ചെങ്ങാത്തം); ഐച്ഛികം (ഐശ്ചികം); ശൃംഖല (ശൃംഘല); ശിപാർശ (ശുപാർശ); സ്രഷ്ടാവ് (സൃഷ്ടാവ്); കണ്ടുപിടിത്തം (കണ്ടുപിടുത്തം); യാദൃച്ഛികം (യാദൃശ്ചികം).
 Each pair is in all 3 sources. No poll (poll stopped 2026-12-16).
 Sources: Kerala govt Official Language dept glossary "തെറ്റും ശരിയും" (glossary.kerala.gov.in/t_and_f.php); pscpqsonline.com "മലയാള പദങ്ങളും അവയുടെ ശരി രൂപങ്ങളും"; lpsahelper.in "തെറ്റും ശരിയും".
-Buffer: not yet created.
+Buffer: carousel IG 6b2c704ffd474052d293a19a, FB 6b2c7050fd474052d293a19b (scheduled 6:38 AM for 7:30 AM).
