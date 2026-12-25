@@ -195,3 +195,9 @@ Facts (right vs wrong): ചെലവ് (ചിലവ്); തിരഞ്ഞെ
 Each pair is in all 3 sources. No poll (poll stopped 2026-12-16).
 Sources: Kerala govt Official Language dept glossary "തെറ്റും ശരിയും" (glossary.kerala.gov.in/t_and_f.php); pscpqsonline.com "മലയാള പദങ്ങളും അവയുടെ ശരി രൂപങ്ങളും"; lpsahelper.in "തെറ്റും ശരിയും".
 Buffer: carousel IG 6b2c704ffd474052d293a19a, FB 6b2c7050fd474052d293a19b (scheduled 6:38 AM for 7:30 AM).
+
+## Day 30 – English Grammar: Question Tag traps (scheduled for 2026-12-25)
+Carousel only, 7:30 AM IST on Instagram and Facebook; Buffer posts made by the POST run. Built 2026-12-25.
+Facts (new vs Days 10/20): everything/nothing → it; none of them → did they; ought to → oughtn't; ought not to → ought we; used to → didn't; had better → hadn't; must → mustn't; hardly/seldom/never → positive tag; negative imperative (Don't ...) → will you.
+Dropped (one source/conflict): need/needn't tag, usedn't (sources conflict), negative had better tag, few/little rule.
+Sources: 99learners.in "Question tag rules"; english-grammar.app "Tag Questions"; polseguera.org Question tags p.2; vkstudy.com Question tags rules.
