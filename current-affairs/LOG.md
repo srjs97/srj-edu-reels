@@ -180,3 +180,16 @@ Buffer 2026-12-23 12:30 PM IST carousel scheduled: IG 6b2b650ac966e5f43c1155df, 
 Dropped: Gaganyaan G1 date (Q1 vs April 2027 conflict), EU EUR90bn Ukraine (earlier mis-dated), ADGP Ajith Kumar (political), Modi trade-deal claims.
 
 Buffer 2026-12-24 12:30 PM IST carousel: IG 6b2cb73cf4651c6202daba09, FB 6b2cb73dfbf01ead73f3b67d (scheduled)
+
+## 2026-12-25 (carousel, 12:30 PM)
+1 Barabar–Nagarjuni caves (Jehanabad, Bihar) added to UNESCO tentative list, total 82 | Deccan Herald 22 Dec, ThePrint, GKToday
+2 Supreme Court full strength 38 after Ashwani Kumar Mishra, K.M. Nataraj sworn in 22 Dec by CJI Surya Kant | Bar & Bench, The Week 22 Dec, Free Press Journal
+3 SEBI board 22 Dec: SME IPO minimum application Rs 2 lakh to Rs 1 lakh | Newsonair 22 Dec, Business Today, Deccan Herald
+4 Coir Vikas Yojana continued to FY31, Rs 459.03 cr, MSME/Coir Board | Hans India 22 Dec, NewKerala 23 Dec, Social News XYZ
+5 Khelo India Youth Games 2026 (Telangana, 11-22 Dec): Maharashtra 4th straight title | Newsonair 22 Dec, Deccan Chronicle, Mykhel
+6 Sharat Chauhan Delhi Chief Secretary from 1 Jan 2027; Ashish Chandra Verma Puducherry | ThePrint, Greater Kashmir, GKToday
+7 Sabarimala Mandala Pooja 27 Dec; reopens 30 Dec 5 PM for Makaravilakku | LiveLaw 22 Dec, Deccan Herald (Kerala HC spot-booking order)
+8 National Mathematics Day 22 Dec, Ramanujan 139th birth anniversary | Adda247, Sentinel Assam, AffairsCloud
+9 Starship Flight 16 (21 Dec): 24 Starlink V3 satellites, booster caught | Engadget, SatNews, AffairsCloud
+10 ISRO 3 awards at Sentinel Asia 11th JPTM, Tokyo, 16 Dec (disaster risk reduction) | ISRO site (22 Dec), AffairsCloud 24 Dec
+Dropped: Sabarimala spot-booking end date (sources say 25 Dec vs 30 Dec), Kerala ADGP suspension (political), Clint Eastwood death (single source), ship catch on Starship (conflicting). Only 1 Kerala item (Sabarimala); no other verified fresh Kerala govt news. Items 8 is evergreen-dated 22 Dec.
