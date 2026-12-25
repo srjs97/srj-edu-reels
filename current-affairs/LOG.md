@@ -193,3 +193,5 @@ Buffer 2026-12-24 12:30 PM IST carousel: IG 6b2cb73cf4651c6202daba09, FB 6b2cb73
 9 Starship Flight 16 (21 Dec): 24 Starlink V3 satellites, booster caught | Engadget, SatNews, AffairsCloud
 10 ISRO 3 awards at Sentinel Asia 11th JPTM, Tokyo, 16 Dec (disaster risk reduction) | ISRO site (22 Dec), AffairsCloud 24 Dec
 Dropped: Sabarimala spot-booking end date (sources say 25 Dec vs 30 Dec), Kerala ADGP suspension (political), Clint Eastwood death (single source), ship catch on Starship (conflicting). Only 1 Kerala item (Sabarimala); no other verified fresh Kerala govt news. Items 8 is evergreen-dated 22 Dec.
+
+Buffer 2026-12-25 12:30 PM IST carousel: IG 6b2e0826b153ef714d0ae98c (scheduled); FB pending (blocked by auto mode)
