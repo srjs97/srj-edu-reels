@@ -209,3 +209,5 @@ Carousel only, no poll; hook = year trap (1805/1808/1809), last slide asks comme
 Facts: proclamation by Velu Thampi Dalawa, 11 Jan 1809, Kundara (Kollam); 1805 subsidiary treaty; Resident Colin Macaulay; ally Paliath Achan; Dec 1808 attack on Resident at Cochin; Quilon garrison held; Mannadi suicide 1809.
 Dropped (one source): Rs 8 lakh tribute, Kannammoola hanging, St Leger, Napier Museum sword, birthplace (conflict).
 Sources: GKToday "Velu Thampi Revolt in Travancore"; Vajiram "Velu Thampi Dalawa".
+
+Buffer IDs (Day 31, 3:30 PM 2026-12-26): IG 6b2f840b1190b2fe84f5197b, FB 6b2f840c9150bd720a9c7d01 (scheduled 2:38 PM)
