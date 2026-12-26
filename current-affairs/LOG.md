@@ -195,3 +195,6 @@ Buffer 2026-12-24 12:30 PM IST carousel: IG 6b2cb73cf4651c6202daba09, FB 6b2cb73
 Dropped: Sabarimala spot-booking end date (sources say 25 Dec vs 30 Dec), Kerala ADGP suspension (political), Clint Eastwood death (single source), ship catch on Starship (conflicting). Only 1 Kerala item (Sabarimala); no other verified fresh Kerala govt news. Items 8 is evergreen-dated 22 Dec.
 
 Buffer 2026-12-25 12:30 PM IST carousel: IG 6b2e0826b153ef714d0ae98c (scheduled); FB pending (blocked by auto mode)
+
+## 2026-12-26 (reel, 12:30 PM)
+1 GST Amendment Bills (CGST/IGST/UTGST) passed by Lok Sabha 24 Dec: prosecution threshold Rs 1 cr -> Rs 5 cr (answer C) | ANI, BusinessToday, The Wire, Free Press Journal
