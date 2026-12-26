@@ -199,3 +199,4 @@ Buffer 2026-12-25 12:30 PM IST carousel: IG 6b2e0826b153ef714d0ae98c (scheduled)
 ## 2026-12-26 (reel, 12:30 PM)
 1 GST Amendment Bills (CGST/IGST/UTGST) passed by Lok Sabha 24 Dec: prosecution threshold Rs 1 cr -> Rs 5 cr (answer C) | ANI, BusinessToday, The Wire, Free Press Journal
 Buffer 2026-12-26 12:30 PM IST reel: IG 6b2f598e6a8dfd2bf716acd6, FB 6b2f598d6a8dfd2bf716acd4 (scheduled)
+Reel v2 (Suraj ask): Q1 answered on screen + viewer question: GST notice minimum threshold Rs 10,000 (answer C; Sitharaman, Business Today, CrackTarget). Answer goes in the first caption of the next CA post.
