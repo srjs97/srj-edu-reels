@@ -203,3 +203,9 @@ Dropped (one source/conflict): need/needn't tag, usedn't (sources conflict), neg
 Sources: 99learners.in "Question tag rules"; english-grammar.app "Tag Questions"; polseguera.org Question tags p.2; vkstudy.com Question tags rules.
 
 Buffer IDs (Day 30, 7:30 AM 2026-12-25): IG 6b2dc1e09150bd720a0d3d31, FB 6b2dc1e0b153ef714df84571 (scheduled 6:38 AM for 7:30 AM)
+
+## Day 31 – Kerala History: Kundara Proclamation 11 Jan 1809 (scheduled for 2026-12-26, 3:30 PM IST)
+Carousel only, no poll; hook = year trap (1805/1808/1809), last slide asks comment + save.
+Facts: proclamation by Velu Thampi Dalawa, 11 Jan 1809, Kundara (Kollam); 1805 subsidiary treaty; Resident Colin Macaulay; ally Paliath Achan; Dec 1808 attack on Resident at Cochin; Quilon garrison held; Mannadi suicide 1809.
+Dropped (one source): Rs 8 lakh tribute, Kannammoola hanging, St Leger, Napier Museum sword, birthplace (conflict).
+Sources: GKToday "Velu Thampi Revolt in Travancore"; Vajiram "Velu Thampi Dalawa".
