@@ -204,3 +204,4 @@ Reel v2 (Suraj ask): Q1 answered on screen + viewer question: GST notice minimum
 ## 2026-12-27 (reel, 12:30 PM)
 Q1 BSNL new CMD Tarun Chhabra (ex-Nokia India head), 3 yrs from 1 Jan 2027, succeeds A. Robert J. Ravi (answer C) | Business Today 23 Dec, GKToday, Daijiworld, AffairsCloud 25 Dec
 Q2 Tarun Chhabra earlier headed Nokia India (answer B Nokia). Answer goes in the first caption of the next CA post.
+Buffer 2026-12-27 12:30 PM IST reel: IG 6b30ab11eecc05c0d3d5a8bf, FB 6b30ab12b240e18b87463636 (scheduled). Q2 answer for 28 Dec caption: B Nokia.
