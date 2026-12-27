@@ -211,3 +211,9 @@ Dropped (one source): Rs 8 lakh tribute, Kannammoola hanging, St Leger, Napier M
 Sources: GKToday "Velu Thampi Revolt in Travancore"; Vajiram "Velu Thampi Dalawa".
 
 Buffer IDs (Day 31, 3:30 PM 2026-12-26): IG 6b2f840b1190b2fe84f5197b, FB 6b2f840c9150bd720a9c7d01 (scheduled 2:38 PM)
+
+## Day 32 – Indian History: Dholavira, Harappan UNESCO site in Gujarat (scheduled for 2026-12-27, 3:30 PM IST)
+Carousel only, no poll; hook = "Harappa/Mohenjo-daro are not in India, which Harappan UNESCO city is?"; last slide asks comment + save.
+Facts: Khadir Bet, Rann of Kutch, Gujarat; found by J.P. Joshi (ASI) 1967-68; excavated by R.S. Bisht 1990-2005; local name Kotada timba (dropped from slides); 3 divisions (citadel, middle, lower town); 16+ reservoirs, dams on Manhar/Mansar; mostly stone-built; signboard 10 gypsum signs, undeciphered; UNESCO July 2021, India's 40th.
+Dropped (one source): cenotaphs, reservoir sizes, "two-part usual" claim, 'first IVC site' wording.
+Sources: UNESCO WHC 1645; Wikipedia "Dholavira"; Anantam IAS "Dholavira".
