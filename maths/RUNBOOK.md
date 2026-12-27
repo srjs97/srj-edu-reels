@@ -85,3 +85,11 @@ Never delete or move other posts. Never use `shareNow`.
 Set the topic's `status` to `scheduled YYYY-MM-DD 21:00 (YT+IG+FB)` (list only the channels scheduled), commit,
 push. Report in 2-3 short Manglish lines: topic, channels scheduled for 9 PM, anything skipped and why.
 If any step fails, stop, leave `status` empty, and say exactly which step failed and why.
+
+
+## Instagram collaborator (Suraj, 2026-12-27) - MANDATORY
+On the Instagram channel (srj_edu_app) post, set metadata.instagram.collaborators = ["srj_edu_app_maths"] in create_post (automatic scheduling, not trial reels). Verified working. Facebook/YouTube: no change.
+
+
+## Science carousel/reel (Suraj, 2026-12-27)
+Science carousels and science reels: Instagram metadata.instagram.collaborators = ["srj_edu_app_science"]. Maths reels: srj_edu_app_maths (see maths/RUNBOOK.md).

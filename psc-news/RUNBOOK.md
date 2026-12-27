@@ -55,3 +55,7 @@ Set up 2026-12-01 at Suraj's request. Suraj approved auto-scheduling for this sl
 9. **Tracker**: append one row to Google Sheet MASTER TRACKER (id 1CrtGdllAutSYPUEAPgZ4y2cRIY2iY4-PpipS4MOtWa8, range `MASTER TRACKER!A:O`): Date `DD Mon YYYY`, `SRJ Education`, `PSC News`, Topic (headline), `Instagram + Facebook`, `Written`, `Ready`, Schedule Date, Publish Status `Scheduled` only if verified (else `Not Scheduled`), Post Link blank, Notes (summary, official URL, caption, Buffer IDs, skipped channels), `SCHEDULED`/`READY` (or `READY`/`DRAFT` if not scheduled), `IG + FB 10:00 PM`, `psc-news/LOG.md (repo srj-edu-reels)`.
 10. **LOG.md**: append the entry (date, tag, headline, official URL, why selected, Buffer IDs/status), commit + push.
 11. **Final message** (short internal report, plain text): Date; News selected; Official source link; Why selected; Caption; Publishing status (Buffer verified / skipped channels / skipped day and why); Scheduled date and time. Attach nothing else.
+
+
+## Instagram collaborator (Suraj, 2026-12-27) - MANDATORY
+On the Instagram channel (srj_edu_app) post, set metadata.instagram.collaborators = ["srj_edu_app_current_affairs"] in create_post (automatic scheduling, not trial reels). Verified working. Facebook/YouTube: no change.

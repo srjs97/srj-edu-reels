@@ -18,3 +18,7 @@ Posts go to Instagram AND Facebook (Suraj, 2026-12-14). Nothing for YouTube.
 8. Verify with get_post/list_posts: status scheduled, right dueAt. Then update the sheet row: O=SCHEDULED, N=date, X=image URL, Y=Buffer FB id. Only claim scheduled after verification.
 9. Top-up: if fewer than 6 BANK rows remain for any difficulty, generate 8 new ones (new unique IDs, no hash duplicates, Python-verified answers, Malayalam explanation + shortcut, Source "Original (SRJ)") using tools/bank_build.py style checks, and append to the sheet.
 10. Failures: after the slot time, check list_posts status=error and retry with edit_post shareNow (Meta outages happen). Report only problems in the final message, in 2-3 lines.
+
+
+## Instagram collaborator (Suraj, 2026-12-27) - MANDATORY
+On the Instagram channel (srj_edu_app) post, set metadata.instagram.collaborators = ["srj_edu_app_maths"] in create_post (automatic scheduling, not trial reels). Verified working. Facebook/YouTube: no change.

@@ -28,3 +28,7 @@ D = today's date in IST (`TZ=Asia/Kolkata date +%F`).
 - Never claim anything was published; Buffer posts are only scheduled.
 - Never invent news. Answers must match the sources.
 - The older single-question card renderer (`tools/render_cards.js`) is kept but no longer used.
+
+
+## Instagram collaborator (Suraj, 2026-12-27) - MANDATORY
+On the Instagram channel (srj_edu_app) post, set metadata.instagram.collaborators = ["srj_edu_app_current_affairs"] in create_post (automatic scheduling, not trial reels). Verified working. Facebook/YouTube: no change.
