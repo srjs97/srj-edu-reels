@@ -217,3 +217,5 @@ Carousel only, no poll; hook = "Harappa/Mohenjo-daro are not in India, which Har
 Facts: Khadir Bet, Rann of Kutch, Gujarat; found by J.P. Joshi (ASI) 1967-68; excavated by R.S. Bisht 1990-2005; local name Kotada timba (dropped from slides); 3 divisions (citadel, middle, lower town); 16+ reservoirs, dams on Manhar/Mansar; mostly stone-built; signboard 10 gypsum signs, undeciphered; UNESCO July 2021, India's 40th.
 Dropped (one source): cenotaphs, reservoir sizes, "two-part usual" claim, 'first IVC site' wording.
 Sources: UNESCO WHC 1645; Wikipedia "Dholavira"; Anantam IAS "Dholavira".
+
+Buffer IDs (Day 32, 3:30 PM 2026-12-27): IG 6b30d5b7ac880bf91b67a597, FB 6b30d5b7cd21efd2627adf59 (scheduled 2:39 PM)
