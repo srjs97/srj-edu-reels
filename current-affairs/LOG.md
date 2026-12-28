@@ -218,3 +218,4 @@ Buffer 2026-12-27 12:30 PM IST reel: IG 6b30ab11eecc05c0d3d5a8bf, FB 6b30ab12b24
 9 Good Governance Day 25 Dec, Vajpayee 102nd birth anniv | Vedantu, Adda247, AffairsCloud
 10 Mohan Parasaran (ex-Solicitor General 2013-14) dies | Deccan Herald, Business Standard
 Dropped as repeats: core sector Nov, Pollard, rare diseases, quantum processor. No verified fresh Kerala item found.
+Buffer 2026-12-28 12:30 PM IST carousel: IG 6b31fccbff2c8162dabb869a, FB 6b31fccb65381f754b8e32a5 (scheduled)
