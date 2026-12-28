@@ -219,3 +219,9 @@ Dropped (one source): cenotaphs, reservoir sizes, "two-part usual" claim, 'first
 Sources: UNESCO WHC 1645; Wikipedia "Dholavira"; Anantam IAS "Dholavira".
 
 Buffer IDs (Day 32, 3:30 PM 2026-12-27): IG 6b30d5b7ac880bf91b67a597, FB 6b30d5b7cd21efd2627adf59 (scheduled 2:39 PM)
+
+## Day 33 – Indian Polity: Drafting Committee, 7 members, chairman Ambedkar (scheduled for 2026-12-28, 3:30 PM IST)
+Carousel only, no poll; hook = "7 or 9 members?"; last slide asks comment (who replaced Khaitan) + save.
+Facts: set up 29 Aug 1947; chairman Ambedkar; 7 members (Ambedkar, N. Gopalaswami Ayyangar, Alladi Krishnaswami Ayyar, K.M. Munshi, Saadulla, N. Madhava Rau, T.T. Krishnamachari); B.L. Mitter resigned (ill health) -> Madhava Rau; D.P. Khaitan died 1948 -> T.T. Krishnamachari; first draft published 21 Feb 1948; making took 2y 11m 18d.
+Dropped (one source): 315 articles in first draft, Rau as adviser (Day 43 topic).
+Sources: Vajiram "Drafting Committee"; theindianconstitution.com "Drafting Committee".
