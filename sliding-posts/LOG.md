@@ -225,3 +225,5 @@ Carousel only, no poll; hook = "7 or 9 members?"; last slide asks comment (who r
 Facts: set up 29 Aug 1947; chairman Ambedkar; 7 members (Ambedkar, N. Gopalaswami Ayyangar, Alladi Krishnaswami Ayyar, K.M. Munshi, Saadulla, N. Madhava Rau, T.T. Krishnamachari); B.L. Mitter resigned (ill health) -> Madhava Rau; D.P. Khaitan died 1948 -> T.T. Krishnamachari; first draft published 21 Feb 1948; making took 2y 11m 18d.
 Dropped (one source): 315 articles in first draft, Rau as adviser (Day 43 topic).
 Sources: Vajiram "Drafting Committee"; theindianconstitution.com "Drafting Committee".
+
+Buffer IDs (Day 33, 3:30 PM 2026-12-28): IG 6b322724566862e1b5b98933, FB 6b32272edb0813d082bcaa27 (scheduled 2:39 PM)
