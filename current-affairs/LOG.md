@@ -205,3 +205,16 @@ Reel v2 (Suraj ask): Q1 answered on screen + viewer question: GST notice minimum
 Q1 BSNL new CMD Tarun Chhabra (ex-Nokia India head), 3 yrs from 1 Jan 2027, succeeds A. Robert J. Ravi (answer C) | Business Today 23 Dec, GKToday, Daijiworld, AffairsCloud 25 Dec
 Q2 Tarun Chhabra earlier headed Nokia India (answer B Nokia). Answer goes in the first caption of the next CA post.
 Buffer 2026-12-27 12:30 PM IST reel: IG 6b30ab11eecc05c0d3d5a8bf, FB 6b30ab12b240e18b87463636 (scheduled). Q2 answer for 28 Dec caption: B Nokia.
+
+## 2026-12-28 (carousel, 12:30 PM)
+1 NITI Aayog first IRTS report (31 institutions): IIT Bombay top HEI, IISc also top | ETV Bharat, Careers360, Elets
+2 National PESA Day 24 Dec, 30 yrs of PESA Act 1996, stamp + app | Daijiworld, PIB, Adda247
+3 CCEA NH-65 Hyderabad-Vijayawada six-laning Rs 10,287.08 cr, 226.30 km, BOT toll | Telangana Today, Zeebiz
+4 India-Qatar prisoner transfer pact (2015) in force | Madhyamam, DD News
+5 Telecom Manufacturing Zone Gwalior foundation stone by Amit Shah | CommunicationsToday, Asianet
+6 Asian Youth Archery Ch. Sharjah: India top, 19 medals (10 gold), first time | Adda247, Logical Indian
+7 Karnataka first Directorate of Consumer Affairs (National Consumer Day 24 Dec) | Deccan Chronicle, Hans India
+8 Kenya declares Ebola (Bundibugyo) outbreak over, 23 Dec | Al Jazeera, health.go.ke
+9 Good Governance Day 25 Dec, Vajpayee 102nd birth anniv | Vedantu, Adda247, AffairsCloud
+10 Mohan Parasaran (ex-Solicitor General 2013-14) dies | Deccan Herald, Business Standard
+Dropped as repeats: core sector Nov, Pollard, rare diseases, quantum processor. No verified fresh Kerala item found.
