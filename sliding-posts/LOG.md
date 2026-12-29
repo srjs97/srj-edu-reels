@@ -233,3 +233,5 @@ Carousel only, no poll; hook = "first NP is Periyar? No, Eravikulam 1978"; last 
 Facts: 6 NPs; Eravikulam first 1978 (Idukki, Nilgiri tahr, Anamudi); Periyar 1982; Silent Valley 1984 (Palakkad, lion-tailed macaque); Mathikettan + Anamudi Shola 2003; smallest Pampadum Shola 1.32 sq km; most parks Idukki.
 Dropped (sources conflict): areas, Pampadum year (2003/2004), Periyar 1950, Alappuzha 'no forest' (21 sq km vs none; kept for later), Anamudi height.
 Sources: Wikipedia List of protected areas of Kerala + Eravikulam; pscarivukal.com National Parks of Kerala; adda247 list.
+
+Buffer IDs (Day 34, 3:30 PM 2026-12-29): IG 6b3378f3f01cea63a0eb5c8f, FB 6b3378f45a6ad1030a37933e (scheduled 2:40 PM)
