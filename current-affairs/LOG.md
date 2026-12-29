@@ -232,3 +232,4 @@ Buffer 2026-12-28 12:30 PM IST carousel: IG 6b31fccbff2c8162dabb869a, FB 6b31fcc
 9 DRDO HEAUV deep-dive trials, Arabian Sea (~6 t) | Newsonair, Outlook, Swarajya
 10 Siddha Day 21 Dec, 10th edition Chennai, Sage Agathiyar | Newsonair, Drishti, Adda247
 Dropped: Iniyan (unverified), marginal farmers report, SGB redemption, NRI debt (single source).
+Buffer 2026-12-29 12:30 PM IST carousel: IG 6b334e3df01cea63a0da9964, FB 6b334e3e13c76ae0622299f8 (scheduled)
