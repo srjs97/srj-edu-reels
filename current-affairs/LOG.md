@@ -219,3 +219,16 @@ Buffer 2026-12-27 12:30 PM IST reel: IG 6b30ab11eecc05c0d3d5a8bf, FB 6b30ab12b24
 10 Mohan Parasaran (ex-Solicitor General 2013-14) dies | Deccan Herald, Business Standard
 Dropped as repeats: core sector Nov, Pollard, rare diseases, quantum processor. No verified fresh Kerala item found.
 Buffer 2026-12-28 12:30 PM IST carousel: IG 6b31fccbff2c8162dabb869a, FB 6b31fccb65381f754b8e32a5 (scheduled)
+
+## 2026-12-29 (carousel, 12:30 PM)
+1 PM Rashtriya Bal Puraskar 2026: 22 children, 26 Dec Veer Baal Diwas | Deccan Herald, Deccan Chronicle, Newsonair
+2 Nagauri Paan Methi GI tag (Rajasthan) | ICAR, Down To Earth, Adda247
+3 Kerala PSC notify 140 posts on 31 Dec (LD Clerk, SI) | Onmanorama 22 Dec, Kerala Kaumudi/Asianet
+4 Kerala PSC clerical/last grade upper age limit 36->40 | Onmanorama, Entri
+5 AMCA 5 prototypes: Bharat Forge-led consortium L1, ~Rs 15,000 cr | Business Today, Deccan Herald, Defence Post
+6 RBI Payment Systems (Misc) Directions 2026: offline Rs 500/txn, Rs 2,000 total | RBI, CAclubindia, TaxGuru
+7 BRICS Artists' Registry pilot (Ministry of Culture, India BRICS chair 2026) | Newsonair, PIB, GKToday
+8 Railways (Amendment) Bill 2026: Rs 3,000 fine stone pelting, Rs 2,000 linen theft | Deccan Herald, Business Today, DTNext
+9 DRDO HEAUV deep-dive trials, Arabian Sea (~6 t) | Newsonair, Outlook, Swarajya
+10 Siddha Day 21 Dec, 10th edition Chennai, Sage Agathiyar | Newsonair, Drishti, Adda247
+Dropped: Iniyan (unverified), marginal farmers report, SGB redemption, NRI debt (single source).
