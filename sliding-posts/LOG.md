@@ -227,3 +227,9 @@ Dropped (one source): 315 articles in first draft, Rau as adviser (Day 43 topic)
 Sources: Vajiram "Drafting Committee"; theindianconstitution.com "Drafting Committee".
 
 Buffer IDs (Day 33, 3:30 PM 2026-12-28): IG 6b322724566862e1b5b98933, FB 6b32272edb0813d082bcaa27 (scheduled 2:39 PM)
+
+## Day 34 – Kerala GK: National Parks of Kerala (scheduled for 2026-12-29, 3:30 PM IST)
+Carousel only, no poll; hook = "first NP is Periyar? No, Eravikulam 1978"; last slide asks comment (lion-tailed macaque park) + save.
+Facts: 6 NPs; Eravikulam first 1978 (Idukki, Nilgiri tahr, Anamudi); Periyar 1982; Silent Valley 1984 (Palakkad, lion-tailed macaque); Mathikettan + Anamudi Shola 2003; smallest Pampadum Shola 1.32 sq km; most parks Idukki.
+Dropped (sources conflict): areas, Pampadum year (2003/2004), Periyar 1950, Alappuzha 'no forest' (21 sq km vs none; kept for later), Anamudi height.
+Sources: Wikipedia List of protected areas of Kerala + Eravikulam; pscarivukal.com National Parks of Kerala; adda247 list.
