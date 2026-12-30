@@ -246,3 +246,4 @@ Buffer 2026-12-29 12:30 PM IST carousel: IG 6b334e3df01cea63a0da9964, FB 6b334e3
 9 WTTC Global Summit 2027 New Delhi, first in 22 yrs | Newsonair, Hospitality Net, Adda247
 10 International Day of Epidemic Preparedness 27 Dec (UNGA A/RES/75/27) | AffairsCloud (single source, well-known UN day)
 No fresh verified Kerala item found. Dropped: seafood exports (record was June 2026), Karnataka symbols bill (~21 Dec), BAI president (unclear).
+Buffer 2026-12-30 12:00 PM IST carousel: IG 6b3495cb57756705bf9b6a7a, FB 6b3495cb131484acae567bfa (scheduled)
