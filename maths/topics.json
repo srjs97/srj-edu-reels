@@ -480,6 +480,16 @@
    "wow": "digit insert + carry",
    "ending": "64 x 11?",
    "status": "voice reel built 2026-12-29; scheduling 18:00 IG+FB+YT"
+  },
+  {
+   "n": 49,
+   "slug": "sq_ending5_voice",
+   "title": "Square of numbers ending in 5",
+   "fact": "(10a+5)^2 = a(a+1) then 25; 35^2=1225, 65^2=4225",
+   "hook": "35x35 in 3 seconds",
+   "wow": "3x4=12 then 25",
+   "ending": "65x65",
+   "status": "voice reel built 2026-12-30"
   }
  ]
 }
