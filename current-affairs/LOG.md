@@ -233,3 +233,16 @@ Buffer 2026-12-28 12:30 PM IST carousel: IG 6b31fccbff2c8162dabb869a, FB 6b31fcc
 10 Siddha Day 21 Dec, 10th edition Chennai, Sage Agathiyar | Newsonair, Drishti, Adda247
 Dropped: Iniyan (unverified), marginal farmers report, SGB redemption, NRI debt (single source).
 Buffer 2026-12-29 12:30 PM IST carousel: IG 6b334e3df01cea63a0da9964, FB 6b334e3e13c76ae0622299f8 (scheduled)
+
+## 2026-12-30 (carousel, 12 PM)
+1 Cabinet approves revamped Model BIT (replaces 2015 model) | ThePrint, The Week, Adda247
+2 Sourav Kothari wins Asian Billiards Ch. Bangkok, 4-2 v Min Sithu Tun | Newsonair, ThePrint, Daijiworld
+3 Shafali Verma first woman 1,000 T20I runs in a calendar year | Outlook, CricTracker
+4 7th National Water Awards, President Murmu, 28 Dec, 69 winners | GKToday, Newsonair
+5 Gandhinagar first tehsil with PNG in all 58 villages (Amit Shah) | Swarajya, Asianet, DeshGujarat
+6 PM Modi unveils Charan Singh statue, Hapur (23 Dec), 125th anniv. | ThePrint, Deccan Chronicle
+7 IIP Nov 2026 growth 2.8% (MoSPI, 28 Dec) | ThePrint, Deccan Herald, DD News
+8 Mann Ki Baat 141st episode, 27 Dec | PIB/PMIndia, Adda247
+9 WTTC Global Summit 2027 New Delhi, first in 22 yrs | Newsonair, Hospitality Net, Adda247
+10 International Day of Epidemic Preparedness 27 Dec (UNGA A/RES/75/27) | AffairsCloud (single source, well-known UN day)
+No fresh verified Kerala item found. Dropped: seafood exports (record was June 2026), Karnataka symbols bill (~21 Dec), BAI president (unclear).
