@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:B;src:url(baloo.ttf)}@font-face{font-family:H;src:url(bebas.ttf)}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:radial-gradient(circle at 50% 40%,#0f7a45,#064424 60%,#03301a);font-family:B;color:#fff;text-align:center;position:relative;overflow:hidden}
+.logo{position:absolute;left:450px;top:60px;width:180px;height:180px;border-radius:50%;background:#fff url(srj-logo.jpg) center/cover;border:3px solid #eee}
+.pill{position:absolute;left:395px;top:250px;width:290px;height:70px;border-radius:35px;background:#fff;color:#064424;font-size:36px;font-weight:700;line-height:70px}
+.big{position:absolute;left:0;right:0;top:340px;font-family:H;color:#ffd24a;text-shadow:0 10px 0 #b8860b;line-height:1;letter-spacing:4px}
+.ml{position:absolute;left:30px;right:30px;top:770px;font-size:104px;font-weight:800;line-height:1.25}
+.sub{position:absolute;left:60px;right:60px;top:1050px;font-size:48px;font-weight:700;color:#d6ffe6;line-height:1.5}
+.en{position:absolute;left:0;right:0;top:1235px;font-size:36px;font-weight:700;color:#ffd24a;letter-spacing:2px}
+.d{position:absolute;border-radius:50%;background:#ffd24a}
+</style><body><div class=logo></div><div class=pill>SRJ EDU APP</div><div class=big id=big></div><div class=ml id=ml></div><div class=sub id=sub></div><div class=en id=en></div>
+<div class=d style="left:120px;top:400px;width:22px;height:22px"></div><div class=d style="left:940px;top:480px;width:14px;height:14px"></div><div class=d style="left:990px;top:760px;width:16px;height:16px"></div><div class=d style="left:900px;top:1000px;width:26px;height:26px"></div><div class=d style="left:80px;top:700px;width:12px;height:12px"></div>
+<script>const D=JSON.parse(new URLSearchParams(location.search).get('d'));
+for(const k of['big','ml','sub','en'])document.getElementById(k).innerHTML=D[k]||'';
+const b=document.getElementById('big');b.style.cssText+=';top:340px;height:420px;display:flex;align-items:center;justify-content:center;white-space:nowrap';
+const w=document.createElement('span');w.innerHTML=b.innerHTML;b.innerHTML='';b.appendChild(w);
+let f=D.big.length<=5?520:400;w.style.fontSize=f+'px';while(w.getBoundingClientRect().width>960&&f>60){f-=6;w.style.fontSize=f+'px'}
+const m=document.getElementById('ml');let g=104;while(m.scrollHeight>270&&g>50){g-=4;m.style.fontSize=g+'px'}</script>
