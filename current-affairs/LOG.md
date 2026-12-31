@@ -247,3 +247,16 @@ Buffer 2026-12-29 12:30 PM IST carousel: IG 6b334e3df01cea63a0da9964, FB 6b334e3
 10 International Day of Epidemic Preparedness 27 Dec (UNGA A/RES/75/27) | AffairsCloud (single source, well-known UN day)
 No fresh verified Kerala item found. Dropped: seafood exports (record was June 2026), Karnataka symbols bill (~21 Dec), BAI president (unclear).
 Buffer 2026-12-30 12:00 PM IST carousel: IG 6b3495cb57756705bf9b6a7a, FB 6b3495cb131484acae567bfa (scheduled)
+
+## 2026-12-31 (carousel, 12 PM)
+1 Vaibhav Sooryavanshi (15) first teenager 100 T20 sixes in a year, Pune v SL | Outlook, CricTracker, Bankersadda
+2 Banking Corporate Governance Reforms Bill 2026: PSB FDI 20%->49%, to standing committee | Deccan Herald, Devdiscourse, Business World
+3 Sixth National Conference of Chief Secretaries, 26-27 Dec (first 2022 Dharamshala) | Bankersadda, Mahendras
+4 Karnataka first online TDR exchange (Shivakumar) | Business Standard, ThePrint, Deccan Herald
+5 CISF e-Sanchay, e-Samiksha apps + airport website, 73 airports | Bankersadda, AffairsCloud, C4S
+6 47th IND-INDO CORPAT 15-21 Dec, INS Kirch | AffairsCloud, C4S
+7 CLSA first foreign broker single-stock futures on NSE IX | AffairsCloud, C4S
+8 BHARAT-EU green hydrogen, IIT Madras + Politecnico di Milano | AffairsCloud, C4S
+9 Willowsia jaswanti springtail, Tawang | AffairsCloud, C4S
+10 Bhadrak Palua Ladu GI tag (Odisha) | AffairsCloud, C4S
+No fresh verified Kerala item found. Dropped: Karnataka symbols bill, seafood exports, jute CVD (single source).
