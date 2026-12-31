@@ -1,0 +1,2 @@
+# Daily 9 AM PSC exam question log
+1. 2026-12-31 (Thu, English) | Which Article of the Indian Constitution abolishes untouchability? | A) Article 14 B) Article 15 C) Article 17 D) Article 21 | ANSWER C) Article 17 (Art. 17 abolishes untouchability and forbids its practice) | exam-images/2026-12-31-exam.png | Buffer IG 6b35bd720ddb17bb3e314dc3 (scheduled 9:00 IST, collab srj_edu_app_mal_eng); FB skipped (Suraj 30 Dec: FB reels only) | no previous-answer line (first post)
