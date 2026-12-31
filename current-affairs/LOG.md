@@ -260,3 +260,4 @@ Buffer 2026-12-30 12:00 PM IST carousel: IG 6b3495cb57756705bf9b6a7a, FB 6b3495c
 9 Willowsia jaswanti springtail, Tawang | AffairsCloud, C4S
 10 Bhadrak Palua Ladu GI tag (Odisha) | AffairsCloud, C4S
 No fresh verified Kerala item found. Dropped: Karnataka symbols bill, seafood exports, jute CVD (single source).
+Buffer 2026-12-31 12:00 PM IST carousel: IG 6b35e78ebb0f54f22db01e50 (scheduled, collab srj_edu_app_current_affairs); FB skipped (FB reels-only rule 2026-12-30)
