@@ -274,3 +274,4 @@ Buffer 2026-12-31 12:00 PM IST carousel: IG 6b35e78ebb0f54f22db01e50 (scheduled,
 9 National Anti-Doping (Amendment) Bill: base penalty up to 5 yrs, 10 for minors | Newsonair, Deccan Herald, Legacy IAS
 10 West Bengal Atal Krishak Samman Nidhi, Rs 1,610 cr, ~33 lakh farmers | C4S, AffairsCloud
 No fresh verified Kerala item beyond CMFRI Kochi.
+Buffer 2027-01-01 12:00 PM IST carousel: IG 6b3738f37dc5efb2730d52f4 (scheduled, collab srj_edu_app_current_affairs); FB skipped (FB reels-only rule 2026-12-30)
