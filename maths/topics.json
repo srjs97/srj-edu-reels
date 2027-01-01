@@ -490,6 +490,16 @@
    "wow": "3x4=12 then 25",
    "ending": "65x65",
    "status": "voice reel built 2026-12-30"
+  },
+  {
+   "n": 50,
+   "slug": "times_eleven_34_67_voice",
+   "title": "x11 trick (34, 67 carry; ask 53)",
+   "fact": "34x11=374, 67x11=737, 53x11=583",
+   "hook": "calculator needed?",
+   "wow": "carry",
+   "ending": "53 x 11?",
+   "status": "voice reel built 2027-01-01; scheduled 10:00 IG+FB"
   }
  ]
 }
