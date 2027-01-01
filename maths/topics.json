@@ -500,6 +500,16 @@
    "wow": "carry",
    "ending": "53 x 11?",
    "status": "voice reel built 2027-01-01; scheduled 10:00 IG+FB"
+  },
+  {
+   "n": 51,
+   "slug": "successive_discount_voice",
+   "title": "Successive discounts 20+20=36 (ask 30+20)",
+   "fact": "100*.8*.8=64; a+b-ab/100; 30+20-6=44",
+   "hook": "20% + 20% = 40%?",
+   "wow": "36 not 40",
+   "ending": "30%+20%?",
+   "status": "voice reel built 2027-01-01; scheduled 11:30 IG+FB"
   }
  ]
 }
