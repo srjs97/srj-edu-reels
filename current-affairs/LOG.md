@@ -261,3 +261,16 @@ Buffer 2026-12-30 12:00 PM IST carousel: IG 6b3495cb57756705bf9b6a7a, FB 6b3495c
 10 Bhadrak Palua Ladu GI tag (Odisha) | AffairsCloud, C4S
 No fresh verified Kerala item found. Dropped: Karnataka symbols bill, seafood exports, jute CVD (single source).
 Buffer 2026-12-31 12:00 PM IST carousel: IG 6b35e78ebb0f54f22db01e50 (scheduled, collab srj_edu_app_current_affairs); FB skipped (FB reels-only rule 2026-12-30)
+
+## 2027-01-01 (carousel, 12 PM)
+1 DRDO tests advanced Pinaka LRGR, Chandipur, 29 Dec | Newsonair, Swarajya, Organiser
+2 Coast Guard FPVs Parakram & Prashast (first 2 of 14), MDL | PIB, Business Today, DD News
+3 GI Amendment Bill 2026 passed Rajya Sabha 29 Dec | Deccan Herald, GKToday, UNI
+4 Atal Pension Yojana crosses 10 crore | PIB, Newsonair, OneIndia
+5 First ST HDR: Sikkim 0.89, Mizoram 0.88, Manipur 0.87, MP 0.66 | C4S, AffairsCloud
+6 Bathua Aam + Malbhog rice (Bihar) GI tags; Bihar 20 GI | C4S, AffairsCloud
+7 8th Economic Census, VISTAR, 9 months | Devdiscourse, Asianet, DD News
+8 ICAR-CMFRI climate project Kochi, 3 yrs Rs 75 lakh, 12 value chains | C4S, AffairsCloud
+9 National Anti-Doping (Amendment) Bill: base penalty up to 5 yrs, 10 for minors | Newsonair, Deccan Herald, Legacy IAS
+10 West Bengal Atal Krishak Samman Nidhi, Rs 1,610 cr, ~33 lakh farmers | C4S, AffairsCloud
+No fresh verified Kerala item beyond CMFRI Kochi.
