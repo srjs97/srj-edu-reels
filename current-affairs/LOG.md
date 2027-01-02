@@ -275,3 +275,15 @@ Buffer 2026-12-31 12:00 PM IST carousel: IG 6b35e78ebb0f54f22db01e50 (scheduled,
 10 West Bengal Atal Krishak Samman Nidhi, Rs 1,610 cr, ~33 lakh farmers | C4S, AffairsCloud
 No fresh verified Kerala item beyond CMFRI Kochi.
 Buffer 2027-01-01 12:00 PM IST carousel: IG 6b3738f37dc5efb2730d52f4 (scheduled, collab srj_edu_app_current_affairs); FB skipped (FB reels-only rule 2026-12-30)
+
+## 2027-01-02 (carousel, 12 PM)
+1 Rajnath Singh longest-serving Defence Minister (30 Dec) | Tribune, Outlook, Adda247
+2 Justice Satish Chandra Sharma Delimitation Commission chair | ANI, Deccan Herald, ETV Bharat
+3 UNSC new members 2027-28: Austria, Kyrgyzstan, Portugal, T&T, Zimbabwe | Bernama, Adda247, UN
+4 IMD: 2026 warmest year since 1901 (+0.67C) | Business Standard, ETV Bharat, Nat. Herald
+5 Gross GST Dec 2026 Rs 2.16 lakh cr (+24%) | Tribune, ANI, Asianet
+6 MNRE SAHAS green hydrogen Rs 1,206 cr | Newsonair, Energetica, SolarQuarter
+7 UPI Dec 2026 record 25.85 bn, Rs 32.37 lakh cr | Business Standard, Deccan Herald, Entrackr
+8 Gulab Chand Kataria additional charge Haryana Governor (1 Jan) | ANI, Federal, Hans India
+9 Law Commission Report No. 290 sentencing, 35 guidelines | Tribune, Adda247, Perivis
+10 94th Sivagiri pilgrimage, Sivagiri Varkala Thiruvananthapuram | Particle, Daily Jagran (static fact)
