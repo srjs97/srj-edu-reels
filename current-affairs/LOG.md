@@ -287,3 +287,4 @@ Buffer 2027-01-01 12:00 PM IST carousel: IG 6b3738f37dc5efb2730d52f4 (scheduled,
 8 Gulab Chand Kataria additional charge Haryana Governor (1 Jan) | ANI, Federal, Hans India
 9 Law Commission Report No. 290 sentencing, 35 guidelines | Tribune, Adda247, Perivis
 10 94th Sivagiri pilgrimage, Sivagiri Varkala Thiruvananthapuram | Particle, Daily Jagran (static fact)
+Buffer 2027-01-02 12:00 PM IST carousel: IG 6b388a616f411e80c7df28d3 (scheduled, collab srj_edu_app_current_affairs); FB skipped (FB reels-only rule 2026-12-30)
